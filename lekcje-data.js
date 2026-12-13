@@ -12,6 +12,7 @@ window.LEKCJE = {
      "short": "Czasownik na 2. pozycji",
      "sub": "Zdanie oznajmujące",
      "goal": "Po lekcji ustawisz czasownik na 2. pozycji w zdaniu oznajmującym, także gdy zdanie zaczyna się od czasu albo miejsca.",
+     "can_do": "Umiesz ustawić czasownik na 2. pozycji, także gdy zdanie zaczyna się od czasu albo miejsca.",
      "min": 9,
      "lesson": {
       "id": "szyk-zdania-01-miejsce-czasownika",
@@ -412,6 +413,7 @@ window.LEKCJE = {
      "short": "Der, die, das",
      "sub": "Rodzaj po końcówce",
      "goal": "Po lekcji poznasz trzy rodzajniki i odgadniesz rodzaj rzeczownika po jego końcówce.",
+     "can_do": "Znasz der, die i das i po końcówce odgadniesz rodzaj wielu rzeczowników.",
      "min": 10,
      "lesson": {
       "id": "rodzajniki-01-der-die-das",
