@@ -5,7 +5,6 @@ window.FISZKI = {
   {
    "id": "a1-1",
    "name": "A1.1",
-   "subtitle": "Einfach gut! Deutsch für die Integration A1.1",
    "lessons": [
     {
      "id": "1",
@@ -2952,7 +2951,6 @@ window.FISZKI = {
   {
    "id": "a1-2",
    "name": "A1.2",
-   "subtitle": "Einfach gut! Deutsch für die Integration A1.2",
    "lessons": [
     {
      "id": "7",
@@ -5771,7 +5769,6 @@ window.FISZKI = {
   {
    "id": "a2-1",
    "name": "A2.1",
-   "subtitle": "Einfach gut! Deutsch für die Integration A2.1",
    "lessons": [
     {
      "id": "1",
@@ -8375,7 +8372,6 @@ window.FISZKI = {
   {
    "id": "a2-2",
    "name": "A2.2",
-   "subtitle": "Auf jeden Fall! A2.2",
    "lessons": [
     {
      "id": "7",
@@ -10315,7 +10311,6 @@ window.FISZKI = {
   {
    "id": "b1-1",
    "name": "B1.1",
-   "subtitle": "Auf jeden Fall! B1.1",
    "lessons": [
     {
      "id": "1",
@@ -12321,7 +12316,6 @@ window.FISZKI = {
   {
    "id": "b1-2",
    "name": "B1.2",
-   "subtitle": "Einfach gut! Deutsch für die Integration B1.2",
    "lessons": [
     {
      "id": "7",
@@ -14549,7 +14543,6 @@ window.FISZKI = {
   {
    "id": "b2-1",
    "name": "B2.1",
-   "subtitle": "Einfach besser! Deutsch für Berufssprachkurse B2",
    "lessons": [
     {
      "id": "1",
@@ -16499,7 +16492,6 @@ window.FISZKI = {
   {
    "id": "b2-2",
    "name": "B2.2",
-   "subtitle": "Einfach besser! Deutsch für Berufssprachkurse B2",
    "lessons": [
     {
      "id": "10",
