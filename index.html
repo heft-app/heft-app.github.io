@@ -25,7 +25,7 @@
 --fz-color-article-der-text:#2563c9;--fz-color-article-der-surface:#f2f7ff;--fz-color-article-die-text:#b82986;--fz-color-article-die-surface:#fff3f9;--fz-color-article-das-text:#0d6b3d;--fz-color-article-das-surface:#e4ffec;
 --fz-color-text:#141414;--fz-color-text-secondary:#605754;--fz-color-text-tertiary:#756c6a;--fz-color-text-disabled:#aca29f;--fz-color-text-link:#953712;--fz-color-border:#141414;--fz-color-border-subtle:#e3dac5;--fz-color-border-focus:#b84313;
 --fz-shadow-sm:2px 2px 0 0 #141414;--fz-shadow-card:3px 4px 0 0 #141414;--fz-shadow-raised:4px 6px 0 0 #141414;--fz-shadow-modal:6px 8px 0 0 #141414;
---fz-motion-easing-standard:cubic-bezier(.2,0,0,1);--fz-font-display:"Bricolage Grotesque",system-ui,sans-serif;--fz-font-body:"DM Sans",system-ui,sans-serif}
+--fz-motion-easing-standard:cubic-bezier(.2,0,0,1);--fz-opacity-dimmed:.8;--fz-font-display:"Bricolage Grotesque",system-ui,sans-serif;--fz-font-body:"DM Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
 body{font:400 16px/1.5 var(--fz-font-body);color:var(--fz-color-text);background:var(--fz-color-bg);-webkit-tap-highlight-color:transparent}
@@ -365,6 +365,45 @@ a.btn,a.tab,a.more{text-decoration:none;color:inherit}
 }
 @media (max-width:899px){.sgrid{display:flex;flex-direction:column}}
 
+
+/* ---------- Moja ścieżka: zygzak tematów (telefon: ekran startowy; desktop: panel na Starcie) ---------- */
+.sr{position:absolute;left:-9999px}
+.lv{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.lv.done:not(.on){background:var(--fz-color-bg-fill-accent)}
+.lv .icon{width:18px;height:18px}
+.phead .levels{scrollbar-width:none}.phead .levels::-webkit-scrollbar{display:none}
+.body.mpath{padding-top:0;gap:0}
+.phead{position:sticky;top:0;z-index:3;display:flex;flex-direction:column;gap:12px;margin:0 -16px;padding:56px 16px 12px;background:var(--fz-color-bg);border-bottom:2px solid var(--fz-color-border)}
+.ppath{position:relative;display:flex;flex-direction:column;gap:44px;padding:28px 4px 45vh}
+.plinks{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+.plinks path{fill:none;stroke:var(--fz-color-border);stroke-width:2;stroke-dasharray:6 7;stroke-linecap:round}
+.ptopic{position:relative;z-index:1;width:76%;display:flex;flex-direction:column;gap:10px;padding:16px;text-align:left;transition:opacity .25s var(--fz-motion-easing-standard)}
+.ptopic.l{align-self:flex-start}.ptopic.r{align-self:flex-end}
+.ptopic.dim{opacity:var(--fz-opacity-dimmed)}
+.pdesc{font-size:14px;line-height:1.45;color:var(--fz-color-text-secondary)}
+.pdone{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 6px;border:2px solid var(--fz-color-border);border-radius:999px;background:var(--fz-color-bg-fill-accent);font:700 13px var(--fz-font-body)}
+.pdone .icon{width:16px;height:16px}
+.pmeta{display:flex;justify-content:space-between;gap:8px;font:500 13px var(--fz-font-body);color:var(--fz-color-text-secondary)}
+.pmeta b{color:var(--fz-color-text);font-weight:700}
+.ptopic.cur{width:88%;padding:20px;gap:12px;border-width:3px;box-shadow:var(--fz-shadow-modal)}
+.ptopic.cur .t3{font:800 22px/1.2 var(--fz-font-display)}
+.ptopic.cur .pdesc{font-size:15px}
+.ptopic.cur .bar{height:16px}
+.now{font:800 12px/1.3 var(--fz-font-display);letter-spacing:.08em;text-transform:uppercase;color:var(--fz-color-text-link)}
+.pempty{padding-top:20px}
+.ppanel{flex:none;display:grid;grid-template-columns:264px minmax(0,1fr);height:560px;overflow:hidden}
+.pmenu{display:flex;flex-direction:column;gap:8px;padding:24px;border-right:2px solid var(--fz-color-border);overflow-y:auto}
+.pml{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border:2px solid var(--fz-color-border);border-radius:12px;background:var(--fz-color-bg-surface);text-align:left}
+.pml span{display:flex;flex-direction:column}
+.pml b{font:700 14px/1.3 var(--fz-font-body)}
+.pml small{font:500 13px/1.3 var(--fz-font-body);color:var(--fz-color-text-secondary)}
+.pml.done:not(.on){background:var(--fz-color-bg-fill-accent)}
+.pml.on{background:var(--fz-color-bg-fill-inverse);color:#fff}
+.pml.on small{color:#fff}
+.parea{overflow-y:auto;overflow-x:hidden;padding:0 72px;background-color:var(--fz-color-bg);background-image:linear-gradient(var(--fz-color-bg-pattern) 1px,transparent 1px),linear-gradient(90deg,var(--fz-color-bg-pattern) 1px,transparent 1px);background-size:24px 24px}
+.parea .ppath{padding:28px 0 240px;gap:40px}
+.parea .ptopic{width:320px}.parea .ptopic.cur{width:380px}
+
 /* ---------- konto ucznia ---------- */
 .kbar{display:flex;justify-content:flex-end;margin:-40px 0 -4px}
 .kchip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:2px solid var(--fz-color-border);border-radius:999px;background:var(--fz-color-bg-surface);box-shadow:var(--fz-shadow-sm);text-align:left;position:relative;z-index:31}
@@ -432,6 +471,7 @@ const ICONS={
  rosette:'<circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7 20l5-2.5 5 2.5-1.8-6.5"/>',bulb:'<path d="M9 17h6M10 20.5h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.7.5 1.1v.5h6V15c0-.4.2-.8.5-1.1A6 6 0 0012 3z"/>',
  pencil:'<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5z"/><path d="M13.5 7l3 3"/>',
  user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0115 0"/>',
+ route:'<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 000-7H8a3.5 3.5 0 010-7h7.5"/>',checkc:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/>'
 };
 const I=(n,c="icon")=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
@@ -507,13 +547,13 @@ function route(){
     else{S.bankLv=l?l.id:null;S.view=l?"level":"bank";if(l)try{localStorage.setItem("slowa:poziom",l.id)}catch(e){}}
   }
   else if(p[0]&&lvById(p[0]))return go("/slowa/"+p.slice(0,2).join("/"),true); /* stare adresy fiszek: #/a1-1/3 */
-  else S.view=D?"home":"path";
+  else S.view=D?"home":"mpath";
   render();top();
 }
 function show(){const pos=prog(S.lesson).pos;FB=null;
   if(pos.phase==="theory")S.view="theory";else if(pos.phase==="exIntro")S.view="exIntro";else openWork();
   render();top()}
-function top(){const b=app.querySelector(".screen .body");if(b&&!document.getElementById("act"))b.scrollTop=0}
+function top(){const b=app.querySelector(".screen .body");if(b&&!b.classList.contains("pscroll")&&!document.getElementById("act"))b.scrollTop=0}
 
 /* ---------- dźwięk ---------- */
 /* głos: najpierw zwykły de-DE (bez głosów-zabawek typu Grandpa/Rocko), potem dowolny niemiecki */
@@ -524,7 +564,7 @@ function toast(m){TOAST=m;render();setTimeout(()=>{TOAST=null;render()},2200)}
 
 /* ---------- elementy ---------- */
 const sec=k=>`<span class="sec ${k}">${k==="prac"?"Praktyka":"Teoria"}</span>`;
-const tabs=on=>`<nav class="tabs"><a class="tab ${on==="lessons"?"on":""}" href="#/sciezka">${I("school")}Lekcje</a><a class="tab ${on==="bank"?"on":""}" href="#/slowa">${I("cards")}Bank słów</a></nav>`;
+const tabs=on=>`<nav class="tabs"><a class="tab ${on==="mpath"?"on":""}" href="#/">${I("route")}Moja ścieżka</a><a class="tab ${on==="lessons"?"on":""}" href="#/sciezka">${I("school")}Lekcje</a><a class="tab ${on==="bank"?"on":""}" href="#/slowa">${I("cards")}Bank słów</a></nav>`;
 const hdr=on=>`<header class="hdr"><a class="logo" href="#/" aria-label="Heft, ekran główny"><i aria-hidden="true"></i>Heft</a><nav class="nav"><a class="${on==="start"?"on":""}" href="#/">Start</a><a class="${on==="lessons"?"on":""}" href="#/sciezka">${I("school")}Lekcje</a><a class="${on==="bank"?"on":""}" href="#/slowa">${I("cards")}Bank słów</a></nav></header>`;
 const bar=(i,n)=>`<div class="bar"><i style="width:${n?Math.round(i/n*100):0}%"></i></div>`;
 const lbar=(i,n)=>`<header class="lbar"><button class="x" data-a="exit" aria-label="Wyjdź i zapisz postęp">${I("x")}</button>${bar(i,n)}<b>${i}/${n}</b></header>`;
@@ -576,21 +616,58 @@ function lessonRow(x,i,desk){const p=prog(x.lesson.id),ok=isDone(p);
   const meta=desk?`${x.sub?esc(x.sub)+" · ":""}ok. ${x.min} min${p.status!=="new"?" · "+statusText(p):""}`:`ok. ${x.min} min · ${statusText(p)}`;
   return `<button class="card lrow" data-a="start" data-v="${x.lesson.id}"><span class="num ${L(x.lesson.id).t.level.toLowerCase()} ${p.status==="pass"?"done":""}">${p.status==="pass"?I("check"):i+1}</span><div><div class="t3">${desk?`${i+1} · `:""}${esc(x.short)}</div><div class="foot-n">${meta}${p.score!=null&&ok?` · wynik ${p.score}%`:""}</div></div>${I("chev")}</button>`}
 
+
+/* ---------- Moja ścieżka: zygzak ---------- */
+const lvTs=l=>TOPICS.filter(t=>t.level===l);
+const topicDone=t=>t.lessons.length>0&&t.lessons.every(x=>isDone(prog(x.lesson.id)));
+const lvDone=l=>{const ts=lvTs(l);return ts.length>0&&ts.every(topicDone)};
+function topicScore(t){const s=t.lessons.map(x=>prog(x.lesson.id).score).filter(v=>v!=null);return s.length?Math.round(s.reduce((a,b)=>a+b,0)/s.length):null}
+/* aktualny temat: ten z przerwaną lekcją, inaczej pierwszy nieukończony */
+function curTopic(ts){const c=contInfo();if(c&&ts.includes(c.t))return c.t;return ts.find(t=>!topicDone(t))||null}
+function pathCard(t,i,cur){const n=t.lessons.length,done=t.lessons.filter(x=>isDone(prog(x.lesson.id))).length,side=i%2?"r":"l";
+  if(topicDone(t)){const sc=topicScore(t);return `<button class="card ptopic ${side}" data-a="topic" data-v="${t.id}" data-st="done"><div class="t3">${esc(t.title)}</div><span class="pdone">${I("checkc")}Ukończone</span><div class="pmeta"><span>${n}/${n} lekcji</span>${sc!=null?`<span>Wynik: <b>${sc}%</b></span>`:""}</div></button>`}
+  const isCur=t===cur;
+  return `<button class="card ptopic ${isCur?"cur":""} ${side}" data-a="topic" data-v="${t.id}" ${isCur?'aria-current="step"':""}>${isCur?`<span class="now">Twój aktualny temat</span>`:""}<div><div class="t3">${esc(t.title)}</div><div class="pdesc">${esc(t.desc)}</div></div><div class="prog">${bar(done,n)}<span>${done}/${n} lekcji</span></div></button>`}
+function pathList(){const ts=levelTopics();if(!ts.length)return `<div class="pempty">${soon()}</div>`;const cur=curTopic(ts);
+  return `<div class="ppath" id="ppath"><svg class="plinks" aria-hidden="true"></svg>${ts.map((t,i)=>pathCard(t,i,cur)).join("")}</div>`}
+const pathLevels=()=>`<div class="levels" role="tablist" aria-label="Poziom">${LEVELS.map(l=>{const d=lvDone(l),on=l===S.level;return `<button class="lv ${on?"on":""} ${d?"done":""}" data-a="plevel" data-v="${l}" role="tab" aria-selected="${on}">${d?I("checkc"):""}${lvName(l)}${d?'<span class="sr"> (ukończony)</span>':""}</button>`}).join("")}</div>`;
+function vMPath(){if(D)return vHome();
+  return `<section class="screen"><div class="body mpath pscroll"><div class="phead">${kbar()}<h1 class="t1">Moja ścieżka</h1>${pathLevels()}<span class="lbl">${lvTopics(S.level)}</span></div>${pathList()}</div>${tabs("mpath")}</section>`}
+function pathPanel(){
+  return `<div class="card ppanel"><div class="pmenu"><div class="cap brand">Gramatyka</div><h2 class="t2">Moja ścieżka</h2><p class="foot-n" style="margin:0 0 8px">Wybierz poziom</p>${LEVELS.map(l=>{const n=lvTs(l).length,d=lvDone(l),on=l===S.level;return `<button class="pml ${on?"on":""} ${d?"done":""}" data-a="plevel" data-v="${l}" aria-pressed="${on}"><span><b>${lvName(l)}</b><small>${n?`${n} ${plural(n,"temat","tematy","tematów")}`:"W przygotowaniu"}</small></span>${d?I("checkc")+'<span class="sr"> (ukończony)</span>':""}</button>`}).join("")}</div><div class="parea pscroll">${pathList()}</div></div>`}
+/* łuki między kartami, środek ekranu na aktualnym temacie; 100%: aktualny temat (zawsze), ukończone i karta na środku */
+let PSC={};
+function bindPath(){const p=document.getElementById("ppath");if(!p)return;const sc=p.closest(".pscroll"),hd=sc.querySelector(".phead");
+  const links=()=>{const cs=[...p.querySelectorAll(".ptopic")];let d="";for(let i=0;i<cs.length-1;i++){const a=cs[i],b=cs[i+1];
+    const x1=a.offsetLeft+a.offsetWidth/2,y1=a.offsetTop+a.offsetHeight+5,x2=b.offsetLeft+b.offsetWidth/2,y2=b.offsetTop-3,m=(y2-y1)/2;
+    d+=`<path d="M${x1} ${y1} C ${x1} ${y1+m+14}, ${x2} ${y2-m-14}, ${x2} ${y2}"/>`}p.querySelector(".plinks").innerHTML=d};
+  const mid=()=>{const hh=hd?hd.offsetHeight:0;return hh+(sc.clientHeight-hh)/2};
+  const yOf=c=>c.getBoundingClientRect().top-sc.getBoundingClientRect().top+c.offsetHeight/2;
+  const focus=()=>{const m=mid(),cs=[...p.querySelectorAll(".ptopic")];let best=null,bd=1e9;cs.forEach(c=>{const d=Math.abs(yOf(c)-m);if(d<bd){bd=d;best=c}});cs.forEach(c=>c.classList.toggle("dim",c!==best&&c.dataset.st!=="done"&&!c.classList.contains("cur")))};
+  links();
+  const key=(D?"d":"m")+S.level;
+  if(PSC.key===key)sc.scrollTop=PSC.top;else{const cur=p.querySelector(".cur");sc.scrollTop=cur?Math.max(0,yOf(cur)-mid()):0;PSC={key,top:sc.scrollTop}}
+  focus();
+  let raf=0;sc.addEventListener("scroll",()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{PSC.top=sc.scrollTop;focus()})},{passive:true});
+  if(document.fonts&&document.fonts.status!=="loaded")document.fonts.ready.then(()=>{if(p.isConnected){links();focus()}});
+}
+addEventListener("resize",()=>{const p=document.getElementById("ppath");if(p)bindPath()});
+
 /* ---------- ekrany: przeglądanie ---------- */
 function vHome(){const ts=levelTopics(),passed=ts.reduce((n,t)=>n+t.lessons.filter(x=>prog(x.lesson.id).status==="pass").length,0),c=contInfo(),f=fiszkiStats();
-  return `<section class="screen browse">${hdr("start")}<div class="body top"><div class="khome"><div><h1 class="t1">Cześć! Co dziś ćwiczymy?</h1><p class="muted" style="margin:6px 0 0">${c?`Dokończ ${esc(c.t.title)} (ok. ${minutesLeft(c.x,c.p.pos)} min) albo wybierz coś nowego.`:"Wybierz sekcję i zaczynamy."}</p>${rhythm()}</div>${`<div class="kwrap">${accChip()}${accPop()}</div>`}</div>${c?contCard(c):""}
+  return `<section class="screen browse">${hdr("start")}<div class="body top"><div class="khome"><div><h1 class="t1">Cześć! Co dziś ćwiczymy?</h1><p class="muted" style="margin:6px 0 0">${c?`Dokończ ${esc(c.t.title)} (ok. ${minutesLeft(c.x,c.p.pos)} min) albo wybierz coś nowego.`:"Wybierz sekcję i zaczynamy."}</p>${rhythm()}</div>${`<div class="kwrap">${accChip()}${accPop()}</div>`}</div>${c?contCard(c):""}${pathPanel()}
   <div class="home-sec"><div class="card scard"><div class="row"><span class="ic">${I("school")}</span><div><div class="cap brand">Gramatyka</div><h2 class="t1">Lekcje</h2></div></div><p class="muted">Krótka teoria na kartach, potem ćwiczenia. Jedna lekcja to ok. 10 minut.</p><div class="chips"><span class="chip">${lvChip(S.level)}</span><span class="chip">${ts.length} ${plural(ts.length,"temat","tematy","tematów")}</span><span class="chip">${passed} ${plural(passed,"zaliczona","zaliczone","zaliczonych")}</span></div><a class="btn primary" href="#/sciezka">Otwórz Moją ścieżkę</a></div>
   <div class="card scard"><div class="row"><span class="ic bank">${I("cards")}</span><div><div class="cap brand">Słownictwo</div><h2 class="t1">Bank słów</h2></div></div><p class="muted">Fiszki ze słówkami od A1 do B2. Nieznane słowa wracają, aż je zapamiętasz.</p><div class="chips"><span class="chip">${f.cards} ${plural(f.cards,"fiszka","fiszki","fiszek")}</span><span class="chip">${f.levels} ${plural(f.levels,"poziom","poziomy","poziomów")}</span></div><a class="btn primary" href="#/slowa">Ucz się słówek</a></div></div>
-  ${ts.length?`<div class="row-between"><h2 class="t2">Moja ścieżka · ${lvName(S.level)}</h2><a class="more" href="#/sciezka">Wszystkie tematy${I("chev")}</a></div><div class="tgrid">${ts.map(t=>topicCard(t)).join("")}</div>`:""}${legal()}</div></section>`}
+  ${legal()}</div></section>`}
 function vPath(){
   if(D)return vSplit();
   const c=contInfo(),ts=levelTopics();
   const list=ts.length?ts.map(t=>topicCard(t)).join("")+(S.level==="A0"?"":`<p class="foot-n" style="margin:0">Kolejne tematy są w przygotowaniu.</p>`):soon();
-  return `<section class="screen"><div class="body top">${kbar()}<h1 class="t1">Moja ścieżka</h1>${levelsBar()}${c?contCard(c):""}<span class="lbl">${lvTopics(S.level)}</span>${list}${legal()}</div>${tabs("lessons")}</section>`}
+  return `<section class="screen"><div class="body top">${kbar()}<h1 class="t1">Lekcje</h1>${levelsBar()}${c?contCard(c):""}<span class="lbl">${lvTopics(S.level)}</span>${list}${legal()}</div>${tabs("lessons")}</section>`}
 function vTopic(){
   if(D)return vSplit();
   const t=T(S.topic);
-  return `<section class="screen"><div class="body top"><button class="back" data-a="nav" data-v="/sciezka">${I("left")}Moja ścieżka</button><span class="badge">${lvName(t.level)}</span><h1 class="t1">${esc(t.title)}</h1><p class="muted" style="margin:0">${esc(t.long)}</p><span class="lbl">Lekcje</span>${t.lessons.map((x,i)=>lessonRow(x,i,false)).join("")}</div>${tabs("lessons")}</section>`}
+  return `<section class="screen"><div class="body top">${S.from==="mpath"?`<button class="back" data-a="nav" data-v="/">${I("left")}Moja ścieżka</button>`:`<button class="back" data-a="nav" data-v="/sciezka">${I("left")}Lekcje</button>`}<span class="badge">${lvName(t.level)}</span><h1 class="t1">${esc(t.title)}</h1><p class="muted" style="margin:0">${esc(t.long)}</p><span class="lbl">Lekcje</span>${t.lessons.map((x,i)=>lessonRow(x,i,false)).join("")}</div>${tabs(S.from==="mpath"?"mpath":"lessons")}</section>`}
 function topicAction(t){
   for(const [i,x] of t.lessons.entries()){const p=prog(x.lesson.id);if(p.status==="active"&&p.pos)return{a:"resume",id:x.lesson.id,label:`Wznów lekcję ${i+1}`}}
   for(const [i,x] of t.lessons.entries())if(!isDone(prog(x.lesson.id)))return{a:"begin",id:x.lesson.id,label:`Zacznij lekcję ${i+1}`};
@@ -857,11 +934,11 @@ function vModal(){if(!MODAL)return"";const les=L(S.lesson).x.lesson;const cards=
   return `<div class="modal" data-a="closeModal"><div class="panel" role="dialog" aria-modal="true" aria-label="Karta z teorii"><div class="body">${cards.map(c=>theoryCard(les,c)).join("")}</div><div class="foot"><button class="btn primary" data-a="closeModal">Wróć do zadania</button></div></div></div>`}
 
 function render(){
-  const v={bank:vBank,level:vLevel,study:vStudy,home:vHome,path:vPath,topic:vTopic,start:vStart,theory:vTheory,exIntro:vExIntro,ex:vExercise,result:vResult,topicDone:vTopicDone}[S.view]||vPath;
+  const v={mpath:vMPath,bank:vBank,level:vLevel,study:vStudy,home:vHome,path:vPath,topic:vTopic,start:vStart,theory:vTheory,exIntro:vExIntro,ex:vExercise,result:vResult,topicDone:vTopicDone}[S.view]||vPath;
   app.innerHTML=v()+vModal()+vAcc()+(TOAST?`<div class="toast" role="status">${esc(TOAST)}</div>`:"");
   const a=document.getElementById("act");if(a)a.scrollIntoView({block:"center",behavior:"smooth"});
   const sh=app.querySelector(".sheet");if(sh){const b=app.querySelector(".screen .body");if(b)b.style.paddingBottom=(sh.offsetHeight+16)+"px"}
-  bindDrag();bindSwipe();bindStudySwipe();
+  bindDrag();bindSwipe();bindStudySwipe();bindPath();
   const ci=S.work&&S.work.vals&&!FB&&!ACC&&!MODAL?document.getElementById("cin"+(S.work.on||0)):null;if(ci&&document.activeElement!==ci){ci.focus({preventScroll:true});const n=ci.value.length;try{ci.setSelectionRange(n,n)}catch(e){}}
   const ti=document.getElementById("tin");if(ti&&!FB&&!ACC&&!MODAL&&document.activeElement!==ti){ti.focus({preventScroll:true});const n=ti.value.length;try{ti.setSelectionRange(n,n)}catch(e){}}
   const ki=document.getElementById("accin");if(ki&&document.activeElement!==ki){ki.focus();const n=ki.value.length;try{ki.setSelectionRange(n,n)}catch(e){}}
@@ -893,7 +970,8 @@ function curEx(){const les=L(S.lesson).x.lesson;return les.exercises[prog(les.id
 const acts={
   nav:v=>go(v),
   level:v=>{setLevel(v);if(S.view==="topic")go("/sciezka")},
-  topic:v=>go("/temat/"+v),
+  topic:v=>{S.from=S.view==="mpath"?"mpath":"path";go("/temat/"+v)},
+  plevel:v=>{setLevel(v)},
   start:v=>go("/lekcja/"+v),
   begin:v=>{S.lesson=v;const p=prog(v);p.res=[];delete p.last;setPos({phase:"theory",card:0,ex:0,item:0});go("/lekcja/"+v+"/nauka")},
   resume:v=>go("/lekcja/"+v+"/nauka"),
