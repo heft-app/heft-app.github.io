@@ -124,7 +124,7 @@ h1,h2,h3{margin:0;font-family:var(--fz-font-display)}
 .ukey{min-width:48px;height:44px;padding:0 10px;border:2px solid var(--fz-color-border);border-radius:12px;background:var(--fz-color-bg-surface);box-shadow:var(--fz-shadow-sm);font:700 20px var(--fz-font-body)}
 .ukey:active{transform:translate(2px,2px);box-shadow:none}
 .yours{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.yours s{font:600 17px var(--fz-font-body);color:var(--fz-color-text-critical)}
-.why{display:inline-flex;align-items:center;padding:4px 10px;border:2px solid var(--fz-color-border);border-radius:999px;background:var(--fz-color-bg-surface);font:700 13px var(--fz-font-body)}
+.why{display:inline-flex;align-items:center;padding:4px 10px;border:2px solid var(--fz-color-border);border-radius:16px;background:var(--fz-color-bg-surface);font:700 13px var(--fz-font-body)}
 .sv{display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;font:700 24px/1.3 var(--fz-font-body)}
 .sv .vb{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--fz-color-bg-fill-brand);text-underline-offset:5px}
 .slot{width:34px;height:40px;border:2px dashed var(--fz-color-text-disabled);border-radius:10px;background:transparent;padding:0}
@@ -168,6 +168,8 @@ h1,h2,h3{margin:0;font-family:var(--fz-font-display)}
 .bub .de{font:600 16px/1.35 var(--fz-font-body)}.bub .pl{font:400 13px/1.4 var(--fz-font-body);color:var(--fz-color-text-secondary)}
 .bub .audio{position:absolute;right:2px;top:50%;transform:translateY(-50%)}
 .gtable{border:2px solid var(--fz-color-border);border-radius:14px;overflow:auto}.gtable table{border-collapse:collapse;width:100%;font-size:15px}.gtable th{font:700 12px var(--fz-font-body);text-transform:uppercase;letter-spacing:.04em;text-align:left;background:var(--fz-color-bg-surface-note);border-bottom:2px solid var(--fz-color-border)}.gtable th,.gtable td{padding:8px 10px;vertical-align:top}.gtable tr+tr td{border-top:1px solid var(--fz-color-border)}
+/* tabela za szeroka na ekran (telefon): wiersze jeden pod drugim, nazwa kolumny przy każdej wartości */
+.gtable.stack thead{display:none}.gtable.stack table,.gtable.stack tbody,.gtable.stack tr{display:block}.gtable.stack tr{padding:8px 12px}.gtable.stack tr+tr{border-top:1px solid var(--fz-color-border)}.gtable.stack td{display:flex;gap:10px;padding:2px 0;border:0}.gtable.stack td::before{content:attr(data-l);flex:0 0 38%;font:700 11px/1.9 var(--fz-font-body);text-transform:uppercase;letter-spacing:.04em;color:var(--fz-color-text-secondary)}.gtable.stack tr td:first-child{font-weight:700}
 .artcol h3{font:800 22px var(--fz-font-display)}
 .artcol h3 span{font:500 14px var(--fz-font-body);color:var(--fz-color-text-secondary)}
 .artcol ul{margin:6px 0 0;padding-left:18px}
@@ -191,14 +193,18 @@ h1,h2,h3{margin:0;font-family:var(--fz-font-display)}
 .tile.bad{border-color:var(--fz-color-text-critical);color:var(--fz-color-text-critical)}
 .noun{align-self:center;display:flex;flex-direction:column;align-items:center;gap:4px;padding:22px 34px;margin:8px 0 4px;box-shadow:var(--fz-shadow-raised);touch-action:none;user-select:none;cursor:grab;position:relative;z-index:2}
 .noun.drag{cursor:grabbing;transition:none;box-shadow:var(--fz-shadow-modal)}
-.noun .w{font:800 32px/1.1 var(--fz-font-display)}
+.noun .w{font:800 32px/1.1 var(--fz-font-display);text-align:center}
+.noun{max-width:100%}.noun.phrase{padding:22px 20px}.noun.phrase .w{font-size:24px;line-height:1.25}
+.noun .w .fill{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--fz-color-bg-fill-brand);text-underline-offset:5px}
 .bins{margin-top:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .bin{border:2px solid var(--fz-color-border);border-radius:20px;padding:16px 8px 12px;min-height:190px;display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:var(--fz-shadow-card);transition:transform .12s var(--fz-motion-easing-standard)}
 .bin.der{background:var(--fz-color-article-der-surface)}.bin.die{background:var(--fz-color-article-die-surface)}.bin.das{background:var(--fz-color-article-das-surface)}.bin.plain{background:var(--fz-color-bg-surface)}.bin.plain b{font-size:20px}
 .bin b{font:800 26px/1 var(--fz-font-display)}
 .bin.over{transform:translateY(-4px) scale(1.03);box-shadow:var(--fz-shadow-raised)}
 .bin.correct{outline:3px solid var(--fz-color-bg-fill-accent);outline-offset:3px}
-.bin ol{list-style:none;margin:0;padding:0;font:500 12px/1.5 var(--fz-font-body);color:var(--fz-color-text-secondary);text-align:center}
+.bin ol{list-style:none;margin:0;padding:0;font:500 12px/1.5 var(--fz-font-body);color:var(--fz-color-text-secondary);text-align:center;max-width:100%;overflow-wrap:break-word;hyphens:auto}
+.bin li+li{margin-top:6px}
+@media (max-width:480px){.bins.four{gap:7px}.bins.four .bin{padding-left:2px;padding-right:2px}.bins.four .bin ol{font-size:11px}}
 .story{padding:18px;font:400 17px/2.15 var(--fz-font-body);box-shadow:var(--fz-shadow-raised)}
 .gap{display:inline-flex;align-items:center;justify-content:center;min-width:58px;height:32px;padding:0 10px;margin:0 2px;border:2px dashed var(--fz-color-text-disabled);border-radius:999px;font:700 16px var(--fz-font-body);vertical-align:middle;line-height:1}
 .gap.act{border:2px solid var(--fz-color-border);background:var(--fz-color-bg-surface-selected);box-shadow:var(--fz-shadow-sm);animation:pulse .7s var(--fz-motion-easing-standard) 2}
@@ -512,8 +518,14 @@ const isStory=ex=>xt(ex)==="choose_form"&&!!ex.text;
 const normA=v=>String(v||"").trim().replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
 const foldU=(v,ae)=>v.replace(/[äöü]/g,c=>ae?{ä:"ae",ö:"oe",ü:"ue"}[c]:{ä:"a",ö:"o",ü:"u"}[c]).replace(/ß/g,"ss");
 /* wielka/mała litera nie odbiera punktu: odpowiedź się liczy, a aplikacja tylko zwraca uwagę (note) */
+/* wyjątek: Sie/Ihnen/Ihr… (forma grzecznościowa) kontra sie/ihnen/ihr… – tu litera zmienia znaczenie, więc błąd odbiera punkt (nie dotyczy początku zdania) */
+const FORMAL=/^(sie|ihnen|ihr(e|en|em|er|es)?)$/i;
+const gapStarts=s=>{const b=String(s||"").split(/_{2,}/)[0].trim();return !b||/[.!?:–][“”"]?$/.test(b)};
+function caseMeaning(t,c,it){if(!FORMAL.test(c)||t[0]===c[0]||gapStarts(it.sentence))return null;
+  return c[0]==="I"||c[0]==="S"?`Forma grzecznościowa (Pan, Pani, Państwo) zawsze wielką literą: ${c}. Małą literą „${c.toLowerCase()}” znaczy coś innego.`:`Tutaj małą literą: ${c}. Wielką literą „${cap1(c)}” to forma grzecznościowa (Pan, Pani, Państwo).`}
 function checkTyped(typed,it){const t=normA(typed),ok=[it.answer,...(it.accepted||[])].map(normA);if(ok.includes(t))return {ok:true};
   const same=ok.find(c=>c.toLowerCase()===t.toLowerCase());
+  if(same){const why=caseMeaning(t,same,it);if(why)return {ok:false,why}}
   if(same)return {ok:true,note:`Uwaga na wielkość liter: ${same}`};
   let why=null;for(const c of ok){
     const lt=t.toLowerCase(),lc=c.toLowerCase();
@@ -594,7 +606,7 @@ function theoryCard(les,c){
   }else if(c.kind==="summary"&&c.dialogue&&!c.table){
     inner=(c.text_pl?`<p style="margin:0">${nb(esc(c.text_pl))}</p>`:"")+dialogue(c.dialogue);
   }else if(c.kind==="summary"&&c.table&&c.table.columns){
-    inner=(c.text_pl||c.text_de?`<p style="margin:0">${nb(esc(c.text_de||c.text_pl))}</p>`:"")+`<div class="gtable"><table><thead><tr>${c.table.columns.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${(c.table.rows||[]).map(r=>`<tr>${r.map(x=>`<td>${nb(esc(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`+(c.tip?`<div class="tip"><div class="kind">${I("bulb")}<span class="cap brand">Wskazówka</span></div><p style="margin:6px 0 0">${esc(c.tip)}</p></div>`:"");
+    inner=(c.text_pl||c.text_de?`<p style="margin:0">${nb(esc(c.text_de||c.text_pl))}</p>`:"")+`<div class="gtable"><table><thead><tr>${c.table.columns.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${(c.table.rows||[]).map(r=>`<tr>${r.map((x,k)=>`<td data-l="${esc(c.table.columns[k]||"")}">${nb(esc(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`+(c.tip?`<div class="tip"><div class="kind">${I("bulb")}<span class="cap brand">Wskazówka</span></div><p style="margin:6px 0 0">${esc(c.tip)}</p></div>`:"");
   }else{
     const txt=c.text_de?`<p style="margin:0;font-weight:500">${nb(esc(c.text_de))}</p>${c.text_pl?`<p class="small muted" style="margin:0">${nb(esc(c.text_pl))}</p>`:""}`:`<p style="margin:0">${nb(esc(c.text_pl))}</p>`;
     const xs=c.examples||[];
@@ -884,12 +896,18 @@ function vSentence(les,pos,ex,it){
   return `<section class="screen lesson mid">${exHead(les,pos,ex,join?esc(ex.title):"Ułóż zdanie")}<h2 class="${join?"gsent":"plprompt"}">${esc(it.translation_pl||it.prompt_pl)}</h2><div class="answer" aria-label="Twoja odpowiedź">${placed}</div><div class="pool">${pool}</div><p class="foot-n" style="margin:0">${D?"Kliknij kafelek":"Dotknij kafelka"}, aby go przenieść.${(it.distractor_tiles||[]).length?" Jeden kafelek jest zbędny.":""}${it.start_with?` „${esc(cap1(it.start_with))}” jest przypięte na początku.`:""}</p></div><div class="foot"><span class="keys"><kbd>⌫</kbd> cofnij kafelek · <kbd>Enter</kbd> sprawdź</span><button class="btn primary" data-a="check" ${full&&!FB?"":"disabled"}>Sprawdź</button></div>${sheet(les,it)}</section>`}
 function sortWord(it){const p=String(it.prompt),m=p.match(/^(der|die|das) (.+)$/);
   return m&&it.gender?`<span class="art-${m[1]}">${m[1]}</span> ${deHL(m[2],it.highlight)}`:deHL(p,it.highlight)}
+/* G1 z luką w haśle: po odpowiedzi słowo wchodzi w lukę (forma z audio_text, np. kein/keine), bez strzałki */
+function gapFill(it){const m=String(it.prompt).split(/_{2,}/);if(m.length!==2)return null;const [a,b]=m,f=String(it.audio_text||"");
+  const mid=f.length>a.length+b.length&&f.startsWith(a)&&f.endsWith(b)?f.slice(a.length,f.length-b.length):bucketOf(it);return {a,mid,b}}
+const sortFull=it=>{const g=gapFill(it);return g?`${esc(g.a)}<span class="fill">${esc(g.mid)}</span>${esc(g.b)}`:null};
+/* co widać w boksie: bin_text "before_gap" = sam czasownik; luka na początku = reszta frazy; inaczej całe hasło z uzupełnioną luką */
+const binWord=(ex,it)=>{const g=gapFill(it);if(!g)return it.prompt;return ex.bin_text==="before_gap"?g.a.trim():g.a.trim()?g.a+g.mid+g.b:g.b.trim()};
 function vSort(les,pos,ex,it){
   const W=S.work,art=isArtSort(ex),bk=bucketsOf(ex),ans=bucketOf(it);
-  const shown=w=>art?`<span class="art-${ans}">${ans}</span> ${esc(w)}`:`${sortWord(it)} <span class="muted">→ ${esc(ans)}</span>`;
-  const bins=bk.map(a=>`<button class="bin ${art?a:"plain"} ${FB&&ans===a?"correct":""}" data-a="sort" data-v="${esc(a)}" data-bin="${esc(a)}" ${FB?"disabled":""}><b class="${art?"art-"+a:""}">${esc(a)}</b><ol>${(W.bins[a]||[]).slice(-4).map(w=>`<li>${esc(w)}</li>`).join("")}</ol></button>`).join("");
+  const shown=w=>art?`<span class="art-${ans}">${ans}</span> ${esc(w)}`:sortFull(it)||`${sortWord(it)} <span class="muted">→ ${esc(ans)}</span>`;
+  const bins=bk.map(a=>`<button class="bin ${art?a:"plain"} ${FB&&ans===a?"correct":""}" data-a="sort" data-v="${esc(a)}" data-bin="${esc(a)}" ${FB?"disabled":""}><b class="${art?"art-"+a:""}">${esc(a)}</b><ol>${[...new Set(W.bins[a]||[])].slice(-4).map(w=>`<li lang="de">${esc(w)}</li>`).join("")}</ol></button>`).join("");
   const what=art?"do rodzajnika":"do właściwej grupy",tap=art?"rodzajnik":"grupę";
-  return `<section class="screen lesson mid">${exHead(les,pos,ex,art?"Der, die czy das?":esc(ex.title))}<p class="small muted" style="margin:0">${FB?"&nbsp;":(art?`Przeciągnij słowo ${what} albo ${D?"kliknij":"dotknij"} ${tap}.`:`Przeciągnij ${what} lub ${D?"kliknij":"dotknij"} ${tap}.`)}</p>${FB?`<div class="card noun" style="cursor:default"><span class="w">${shown(it.prompt)}</span><span class="muted">${esc(it.translation_pl)}</span></div>`:`<div class="card noun" id="noun" role="img" aria-label="${esc(it.prompt)}"><span class="w">${sortWord(it)}</span>${ex.hide_translation_pl?"":`<span class="muted">${esc(it.translation_pl)}</span>`}</div>`}<div class="bins" style="grid-template-columns:repeat(${bk.length},minmax(0,1fr))">${bins}</div><p class="keys" style="margin:0;justify-content:center">${bk.map((a,k)=>`<kbd>${k+1}</kbd> ${esc(a)}`).join(" · ")}</p></div>${sheet(les,it)}</section>`}
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,art?"Der, die czy das?":esc(ex.title))}<p class="small muted" style="margin:0">${FB?"&nbsp;":(art?`Przeciągnij słowo ${what} albo ${D?"kliknij":"dotknij"} ${tap}.`:`Przeciągnij ${what} lub ${D?"kliknij":"dotknij"} ${tap}.`)}</p>${FB?`<div class="card noun ${gapFill(it)?"phrase":""}" style="cursor:default"><span class="w">${shown(it.prompt)}</span><span class="muted">${esc(it.translation_pl)}</span></div>`:`<div class="card noun ${gapFill(it)?"phrase":""}" id="noun" role="img" aria-label="${esc(it.prompt)}"><span class="w">${sortWord(it)}</span>${hidePl(ex,it)?"":`<span class="muted">${esc(it.translation_pl)}</span>`}</div>`}<div class="bins ${bk.length>3?"four":""}" style="grid-template-columns:repeat(${bk.length},minmax(0,1fr))">${bins}</div><p class="keys" style="margin:0;justify-content:center">${bk.map((a,k)=>`<kbd>${k+1}</kbd> ${esc(a)}`).join(" · ")}</p></div>${sheet(les,it)}</section>`}
 function vStory(les,pos,ex){
   const W=S.work;const html=esc(ex.text).replace(/\{(\d+)\}/g,(m,d)=>{const n=+d,item=ex.items[n-1],a=W.ans[n];
     if(a){const ok=a===item.answer;return `<span class="gap done ${ok?"":"wrong"}">${ok?"":`<s>${a}</s>`}<span class="art-${item.answer.toLowerCase()}">${item.answer}</span></span>`}
@@ -907,19 +925,22 @@ function vExercise(){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.
   if(xt(ex)==="conjugation_table")return vConj(les,pos,ex,ex.items[pos.item]);
   const it=exItems(les,pos.ex)[pos.item];
   return xt(ex)==="sentence_builder"?vSentence(les,pos,ex,it):vSort(les,pos,ex,it)}
-function gsent(sentence,slot,after=""){const [a,...b]=String(sentence).split(/_{2,}/);return `<h2 class="gsent">${esc(a)}${slot}${after}${esc(b.join("___"))}</h2>`}
+function gsent(sentence,slot,after=""){const [a,...b]=String(sentence).split(/_{2,}/);if(/^[.,!?;:]/.test(b.join("___")))after=after.replace(/\s+$/,""); /* „(umsteigen).” zamiast „(umsteigen) .” */return `<h2 class="gsent">${esc(a)}${slot}${after}${esc(b.join("___"))}</h2>`}
+/* hide_translation_pl (na ćwiczeniu albo zadaniu): tłumaczenie zdradza odpowiedź, więc pokazuje się dopiero po niej, w tym samym miejscu (miejsce jest zarezerwowane, układ nie skacze) */
+const hidePl=(ex,it)=>!FB&&!!(ex.hide_translation_pl||it.hide_translation_pl);
+const plLine=(ex,it)=>it.translation_pl?`<p class="plline"${hidePl(ex,it)?' style="visibility:hidden" aria-hidden="true"':""}>${esc(it.translation_pl)}</p>`:"";
 function vChoose(les,pos,ex,it){const o=it.options||[];
   const slot=FB?`<span class="fill">${esc(it.answer)}</span>`:`<span class="gap act" aria-label="Luka">?</span>`;
-  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wybierz formę")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Wybierz formę, która pasuje do zdania.")}</p>${gsent(it.sentence,slot)}${it.translation_pl?`<p class="plline">${esc(it.translation_pl)}</p>`:""}</div>${FB?"":`<div class="foot"><span class="keys">${o.map((_,k)=>`<kbd>${k+1}</kbd>`).join("")} wybierz</span><div class="choose" style="grid-template-columns:repeat(${o.some(a=>String(a).length>10)&&!D?1:o.length},minmax(0,1fr))">${o.map((a,k)=>`<button class="btn" data-a="pick" data-v="${k}">${esc(a)}</button>`).join("")}</div></div>`}${sheet(les,it)}</section>`}
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wybierz formę")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Wybierz formę, która pasuje do zdania.")}</p>${gsent(it.sentence,slot)}${plLine(ex,it)}</div>${FB?"":`<div class="foot"><span class="keys">${o.map((_,k)=>`<kbd>${k+1}</kbd>`).join("")} wybierz</span><div class="choose" style="grid-template-columns:repeat(${o.some(a=>String(a).length>10)&&!D?1:o.length},minmax(0,1fr))">${o.map((a,k)=>`<button class="btn" data-a="pick" data-v="${k}">${esc(a)}</button>`).join("")}</div></div>`}${sheet(les,it)}</section>`}
 function vGapFill(les,pos,ex,it){const W=S.work;
   const slot=`<input id="tin" class="gin ${FB&&!FB.ok?"bad":""}" type="text" value="${esc(W.typed)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="Twoja odpowiedź" ${FB?"disabled":""}>`;
   const base=it.base_form?` <span class="base">(${esc(it.base_form)})</span> `:" ";
-  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wpisz formę")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Wpisz właściwą formę słowa z nawiasu.")}</p>${gsent(it.sentence,slot,base)}${it.translation_pl?`<p class="plline">${esc(it.translation_pl)}</p>`:""}${FB?"":`<div class="ukeys" aria-label="Litery niemieckie">${["ä","ö","ü","ß"].map(c=>`<button class="ukey" data-a="uml" data-v="${c}" aria-label="Wstaw ${c}">${c}</button>`).join("")}</div>`}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>Enter</kbd> sprawdź</span><button class="btn primary" data-a="checkTyped" ${normA(W.typed)?"":"disabled"}>Sprawdź</button></div>`}${sheet(les,it)}</section>`}
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wpisz formę")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Wpisz właściwą formę słowa z nawiasu.")}</p>${gsent(it.sentence,slot,base)}${plLine(ex,it)}${FB?"":`<div class="ukeys" aria-label="Litery niemieckie">${["ä","ö","ü","ß"].map(c=>`<button class="ukey" data-a="uml" data-v="${c}" aria-label="Wstaw ${c}">${c}</button>`).join("")}</div>`}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>Enter</kbd> sprawdź</span><button class="btn primary" data-a="checkTyped" ${normA(W.typed)?"":"disabled"}>Sprawdź</button></div>`}${sheet(les,it)}</section>`}
 function vSep(les,pos,ex,it){const sp=sepSplit(it),W=S.work;if(!sp)return vNoEx(les,pos,ex);
   const out=[];sp.w.forEach((wd,i)=>{if(i>0){if(FB&&i===sp.at)out.push(`<span class="pref placed">${esc(sp.prefix)}</span>`);else if(!FB)out.push(`<button class="slot ${W.sel===i?"sel":""}" data-a="sep" data-v="${i}" aria-label="Wstaw „${esc(sp.prefix)}” po słowie ${esc(sp.w[i-1])}"></button>`)}
     out.push(`<span class="w ${it.verb&&wd===it.verb?"vb":""}">${esc(wd)}</span>`)});
   const n=sp.w.length;if(FB&&sp.at===n)out.push(`<span class="pref placed">${esc(sp.prefix)}</span>`);else if(!FB)out.push(`<button class="slot ${W.sel===n?"sel":""}" data-a="sep" data-v="${n}" aria-label="Wstaw „${esc(sp.prefix)}” na końcu zdania"></button>`);
-  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Przedrostek na koniec")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Dotknij luki, w którą pasuje przedrostek.")}</p>${it.infinitive?`<span class="infchip">Czasownik: <b>${esc(it.infinitive)}</b>${it.infinitive_pl?` · ${esc(it.infinitive_pl)}`:""}</span>`:""}<div class="sv">${out.join("")}<span class="w">${esc(sp.end)}</span></div>${it.translation_pl?`<p class="plline">${esc(it.translation_pl)}</p>`:""}${FB?"":`<div style="display:flex;justify-content:center;margin-top:8px"><span class="pref">${esc(sp.prefix)}</span></div>`}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>←</kbd><kbd>→</kbd> wybierz lukę · <kbd>Enter</kbd> wstaw</span></div>`}${sheet(les,it)}</section>`}
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Przedrostek na koniec")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Dotknij luki, w którą pasuje przedrostek.")}</p>${it.infinitive?`<span class="infchip">Czasownik: <b>${esc(it.infinitive)}</b>${it.infinitive_pl?` · ${esc(it.infinitive_pl)}`:""}</span>`:""}<div class="sv">${out.join("")}<span class="w">${esc(sp.end)}</span></div>${plLine(ex,it)}${FB?"":`<div style="display:flex;justify-content:center;margin-top:8px"><span class="pref">${esc(sp.prefix)}</span></div>`}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>←</kbd><kbd>→</kbd> wybierz lukę · <kbd>Enter</kbd> wstaw</span></div>`}${sheet(les,it)}</section>`}
 function vConj(les,pos,ex,it){const W=S.work,F=it.forms||[],all=W.vals.every(v=>normA(v));
   const rows=F.map((f,k)=>{const r=FB&&FB.rows[k];const cls=FB?(r.ok?"ok":"bad"):(W.on===k?"on":"");
     return `<div class="crow"><label class="pr" for="cin${k}">${esc(f.person)}</label><input id="cin${k}" class="gin ${cls}" type="text" value="${esc(W.vals[k])}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="${k<F.length-1?"next":"done"}" ${FB?"disabled":""}>${FB?`<span class="res ${r.ok?"ok":"bad"}">${I(r.ok?"check":"x")}</span>`:"<span></span>"}${FB&&!r.ok?`<div class="fix"><s>${esc(normA(W.vals[k]))}</s>${esc(f.answer)}${r.why?` <span class="why">${esc(r.why)}</span>`:""}</div>`:""}${FB&&r.ok&&r.note?`<div class="fix"><span class="why">${esc(r.note)}</span></div>`:""}</div>`}).join("");
@@ -939,6 +960,7 @@ function render(){
   const a=document.getElementById("act");if(a)a.scrollIntoView({block:"center",behavior:"smooth"});
   const sh=app.querySelector(".sheet");if(sh){const b=app.querySelector(".screen .body");if(b)b.style.paddingBottom=(sh.offsetHeight+16)+"px"}
   bindDrag();bindSwipe();bindStudySwipe();bindPath();
+  app.querySelectorAll(".gtable").forEach(g=>{g.classList.remove("stack");if(g.scrollWidth>g.clientWidth+1)g.classList.add("stack")});
   const ci=S.work&&S.work.vals&&!FB&&!ACC&&!MODAL?document.getElementById("cin"+(S.work.on||0)):null;if(ci&&document.activeElement!==ci){ci.focus({preventScroll:true});const n=ci.value.length;try{ci.setSelectionRange(n,n)}catch(e){}}
   const ti=document.getElementById("tin");if(ti&&!FB&&!ACC&&!MODAL&&document.activeElement!==ti){ti.focus({preventScroll:true});const n=ti.value.length;try{ti.setSelectionRange(n,n)}catch(e){}}
   const ki=document.getElementById("accin");if(ki&&document.activeElement!==ki){ki.focus();const n=ki.value.length;try{ki.setSelectionRange(n,n)}catch(e){}}
@@ -951,7 +973,7 @@ function openWork(){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.e
   if(xt(ex)==="sentence_builder"){const it=ex.items[pos.item];const idx=it.tiles.map((_,k)=>k);let pin=it.start_with?it.tiles.indexOf(it.start_with):-1;
     const free=idx.filter(k=>k!==pin);let order=shuffle(free,pos.item*31+5);if(order.length>1&&order.join()===free.join())order=order.reverse();
     S.work={order,line:pin>=0?[pin]:[],pin}}
-  else if(xt(ex)==="sort_by_rule"){const b={};bucketsOf(ex).forEach(k=>b[k]=[]);const items=exItems(les,pos.ex);for(let k=0;k<pos.item;k++){const x=items[k];(b[bucketOf(x)]||[]).push(x.prompt)}S.work={bins:b}}
+  else if(xt(ex)==="sort_by_rule"){const b={};bucketsOf(ex).forEach(k=>b[k]=[]);const items=exItems(les,pos.ex);for(let k=0;k<pos.item;k++){const x=items[k];(b[bucketOf(x)]||[]).push(binWord(ex,x))}S.work={bins:b}}
   else if(xt(ex)==="gap_fill")S.work={typed:""};
   else if(xt(ex)==="separable_verb_split")S.work={sel:null};
   else if(xt(ex)==="conjugation_table")S.work={vals:(ex.items[pos.item].forms||[]).map(()=>""),on:0};
@@ -1022,8 +1044,8 @@ const acts={
   afterResult:()=>{const {t,i}=L(S.lesson),nx=t.lessons[i+1];if(nx)go("/lekcja/"+nx.lesson.id);else go("/temat/"+t.id+"/ukonczony")}
 };
 function answerSort(a){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.exercises[pos.ex],it=exItems(les,pos.ex)[pos.item],ans=bucketOf(it);const ok=a===ans;
-  (S.work.bins[ans]||(S.work.bins[ans]=[])).push(it.prompt);
-  const shown=isArtSort(ex)?`<span class="art-${ans}">${ans}</span> ${esc(it.prompt)}`:`${esc(it.prompt)} → ${esc(ans)}`;
+  (S.work.bins[ans]||(S.work.bins[ans]=[])).push(binWord(ex,it));
+  const shown=isArtSort(ex)?`<span class="art-${ans}">${ans}</span> ${esc(it.prompt)}`:sortFull(it)||`${esc(it.prompt)} → ${esc(ans)}`;
   FB={ok,answer:shown,audio:it.audio_text,refs:it.card_refs};
   record(ok,`${it.prompt} (${it.translation_pl})`,shown,{n:pos.item});render()}
 app.addEventListener("click",e=>{const el=e.target.closest("[data-a]");if(!el||el.disabled)return;if(el.classList.contains("modal")&&e.target!==el)return;const f=acts[el.dataset.a];if(!f)return;const before=location.hash;const r=f(el.dataset.v);if(r!==false&&location.hash===before)render()});
