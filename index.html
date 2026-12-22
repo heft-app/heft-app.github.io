@@ -124,6 +124,13 @@ h1,h2,h3{margin:0;font-family:var(--fz-font-display)}
 .ukey{min-width:48px;height:44px;padding:0 10px;border:2px solid var(--fz-color-border);border-radius:12px;background:var(--fz-color-bg-surface);box-shadow:var(--fz-shadow-sm);font:700 20px var(--fz-font-body)}
 .ukey:active{transform:translate(2px,2px);box-shadow:none}
 .yours{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.yours s{font:600 17px var(--fz-font-body);color:var(--fz-color-text-critical)}
+.gin.sent{display:block;flex:none;width:100%;max-width:none;height:auto;margin:0;padding:10px 12px;font:600 19px/1.4 var(--fz-font-body);resize:none}
+.pickrow{display:flex;flex-direction:column;gap:8px}
+.pickrow .btn{min-height:48px;padding:0 8px;box-shadow:var(--fz-shadow-sm)}
+.pickrow .btn.sel{background:var(--fz-color-bg-surface-selected);box-shadow:none;transform:translate(2px,2px)}
+.scene{padding:16px;font:500 17px/1.45 var(--fz-font-body);display:flex;flex-direction:column;gap:6px}
+.model{display:flex;flex-direction:column;gap:4px}
+.model p{margin:0;font:500 16px/1.4 var(--fz-font-body)}.model b{font-weight:700}
 .why{display:inline-flex;align-items:center;padding:4px 10px;border:2px solid var(--fz-color-border);border-radius:16px;background:var(--fz-color-bg-surface);font:700 13px var(--fz-font-body)}
 .sv{display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;font:700 24px/1.3 var(--fz-font-body)}
 .sv .vb{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--fz-color-bg-fill-brand);text-underline-offset:5px}
@@ -507,7 +514,7 @@ const ARTS=["der","die","das"];
 const bucketsOf=ex=>ex.buckets||ARTS;
 const isArtSort=ex=>bucketsOf(ex).every(b=>ARTS.includes(b));
 const bucketOf=it=>it.bucket??it.answer;
-const exSupported=ex=>["sentence_builder","sort_by_rule","choose_form","gap_fill","separable_verb_split","conjugation_table"].includes(xt(ex));
+const exSupported=ex=>["sentence_builder","sort_by_rule","choose_form","gap_fill","separable_verb_split","conjugation_table","address_form","case_chooser","answer_by_model"].includes(xt(ex));
 /* liczba ocenianych odpowiedzi: w tabeli odmiany (G8) każda osoba to osobne zadanie */
 const itemCount=ex=>xt(ex)==="conjugation_table"?ex.items.reduce((n,it)=>n+(it.forms||[]).length,0):ex.items.length;
 /* G6: sentence = zdanie bez przedrostka, answer = pełne poprawne zdanie; przedrostek i jego pozycja wynikają z różnicy */
@@ -533,6 +540,20 @@ function checkTyped(typed,it){const t=normA(typed),ok=[it.answer,...(it.accepted
       if(/ß/.test(lc)&&!/ß/.test(lt)){why="Zamiast ss: ß";break}
       const m=[...lc].find((ch,i)=>"äöü".includes(ch)&&!lt.includes(ch));why=m?`Brakuje umlautu: ${{ä:"a",ö:"o",ü:"u"}[m]} → ${m}`:"Uwaga na umlauty";break}}
   return {ok:false,why}}
+/* G10: całe zdanie. Jak w checkTyped, a do tego: brak przecinka nie odbiera punktu (note), Sie/sie w środku zdania odbiera */
+const noComma=v=>v.replace(/\s*,\s*/g," ").replace(/\s+/g," ").trim();
+function checkSentence(typed,it){const t=normA(typed),ok=[it.answer,...(it.accepted||[])].map(normA);const raw=[it.answer,...(it.accepted||[])],hit=ok.indexOf(t);if(hit>=0)return {ok:true,shown:raw[hit]};
+  const T0=noComma(t),same=ok.find(c=>noComma(c).toLowerCase()===T0.toLowerCase());
+  if(same){const a=T0.split(" "),b=noComma(same).split(" "),d=b.filter((w,i)=>w!==a[i]);
+    for(let i=1;i<b.length;i++)if(a[i]!==b[i]){const why=caseMeaning(a[i],b[i],{sentence:"x ___"});if(why)return {ok:false,why}}
+    const n=[];if(d.length)n.push(`Uwaga na wielkość liter: ${d.join(", ")}`);if((same.match(/,/g)||[]).length!==(t.match(/,/g)||[]).length)n.push("Uwaga na przecinek");
+    return {ok:true,note:n.join(" · ")||null,shown:raw[ok.indexOf(same)]}}
+  const bag=v=>noComma(v).toLowerCase().split(" ").sort().join(" ");
+  if(ok.some(c=>bag(c)===bag(t)))return {ok:false,why:"Słowa się zgadzają, ale kolejność jest inna"};
+  return {ok:false,why:checkTyped(T0,{answer:noComma(ok[0]),accepted:ok.slice(1).map(noComma)}).why}}
+/* G3: dwie luki w zdaniu; pełne zdanie zawsze poprawne */
+const g3Verb=it=>it.forms[it.address];
+const g3Full=it=>cap1(String(it.sentence).replace("{verb}",g3Verb(it)).replace("{address}",it.address));
 const fillGap=(sentence,ans)=>String(sentence).replace(/_{2,}/,ans);
 const exItems=(les,ei)=>{const ex=les.exercises[ei];return xt(ex)==="sort_by_rule"?shuffle(ex.items,7):ex.items};
 const totalItems=les=>les.exercises.reduce((n,e)=>n+itemCount(e),0);
@@ -562,7 +583,13 @@ function route(){
   else S.view=D?"home":"mpath";
   render();top();
 }
-function show(){const pos=prog(S.lesson).pos;FB=null;
+/* lekcja zmieniła ćwiczenia, a uczeń przerwał ją w praktyce: zaczyna praktykę od nowa, bo stare odpowiedzi nie pasują do nowych zadań */
+const exSig=les=>les.exercises.map(e=>xt(e)+itemCount(e)).join();
+const NEWT=["address_form","case_chooser","answer_by_model"];
+function checkSig(){const les=L(S.lesson).x.lesson,p=prog(les.id);if(!p.pos||p.pos.phase==="theory")return;const s=exSig(les);
+  if(p.sig?p.sig!==s:les.exercises.some(e=>NEWT.includes(xt(e)))){p.res=[];p.pos={phase:"exIntro",ex:0,item:0,card:0}}
+  if(p.sig!==s){p.sig=s;save()}}
+function show(){checkSig();const pos=prog(S.lesson).pos;FB=null;
   if(pos.phase==="theory")S.view="theory";else if(pos.phase==="exIntro")S.view="exIntro";else openWork();
   render();top()}
 function top(){const b=app.querySelector(".screen .body");if(b&&!b.classList.contains("pscroll")&&!document.getElementById("act"))b.scrollTop=0}
@@ -923,6 +950,7 @@ function vExercise(){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.
   if(xt(ex)==="gap_fill")return vGapFill(les,pos,ex,ex.items[pos.item]);
   if(xt(ex)==="separable_verb_split")return vSep(les,pos,ex,ex.items[pos.item]);
   if(xt(ex)==="conjugation_table")return vConj(les,pos,ex,ex.items[pos.item]);
+  const nv={address_form:vAddress,case_chooser:vCase,answer_by_model:vModel}[xt(ex)];if(nv)return nv(les,pos,ex,ex.items[pos.item]);
   const it=exItems(les,pos.ex)[pos.item];
   return xt(ex)==="sentence_builder"?vSentence(les,pos,ex,it):vSort(les,pos,ex,it)}
 function gsent(sentence,slot,after=""){const [a,...b]=String(sentence).split(/_{2,}/);if(/^[.,!?;:]/.test(b.join("___")))after=after.replace(/\s+$/,""); /* „(umsteigen).” zamiast „(umsteigen) .” */return `<h2 class="gsent">${esc(a)}${slot}${after}${esc(b.join("___"))}</h2>`}
@@ -932,6 +960,26 @@ const plLine=(ex,it)=>it.translation_pl?`<p class="plline"${hidePl(ex,it)?' styl
 function vChoose(les,pos,ex,it){const o=it.options||[];
   const slot=FB?`<span class="fill">${esc(it.answer)}</span>`:`<span class="gap act" aria-label="Luka">?</span>`;
   return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wybierz formę")}<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||"Wybierz formę, która pasuje do zdania.")}</p>${gsent(it.sentence,slot)}${plLine(ex,it)}</div>${FB?"":`<div class="foot"><span class="keys">${o.map((_,k)=>`<kbd>${k+1}</kbd>`).join("")} wybierz</span><div class="choose" style="grid-template-columns:repeat(${o.some(a=>String(a).length>10)&&!D?1:o.length},minmax(0,1fr))">${o.map((a,k)=>`<button class="btn" data-a="pick" data-v="${k}">${esc(a)}</button>`).join("")}</div></div>`}${sheet(les,it)}</section>`}
+const pickRow=(label,opts,sel,act,lab=esc)=>`<div class="pickrow"><span class="lbl">${label}</span><div class="choose" style="grid-template-columns:repeat(${opts.length},minmax(0,1fr))">${opts.map((o,k)=>`<button class="btn ${sel===o?"sel":""}" aria-pressed="${sel===o}" data-a="${act}" data-v="${esc(o)}">${lab(o)}</button>`).join("")}</div></div>`;
+const instr=(ex,d)=>`<p class="small muted" style="margin:0">${FB?"&nbsp;":esc(ex.instruction&&ex.instruction.pl||d)}</p>`;
+const ukeys=()=>`<div class="ukeys" aria-label="Litery niemieckie">${["ä","ö","ü","ß"].map(c=>`<button class="ukey" data-a="uml" data-v="${c}" aria-label="Wstaw ${c}">${c}</button>`).join("")}</div>`;
+const qgap=`<span class="gap" aria-label="Luka">…</span>`;
+const artNoun=n=>{const m=String(n).match(/^(der|die|das) (.+)$/);return m?`<b><span class="art-${m[1]}">${m[1]}</span> ${esc(m[2])}</b>`:`<b>${esc(n)}</b>`};
+/* G3: sytuacja po polsku → du / ihr / Sie + forma czasownika */
+const G3A=["du","ihr","Sie"];
+const g3Verbs=(it,n)=>{const o=shuffle([...new Set(G3A.map(a=>it.forms[a]))],n*17+3);return o};
+/* kolejność rzędów (i klawiszy 1–6) = kolejność luk w zdaniu: co w zdaniu pierwsze, to wyżej */
+const g3Rows=(it,n)=>{const v={act:"g3b",key:"b",label:"Forma czasownika",name:"czasownik",opts:g3Verbs(it,n)},a={act:"g3a",key:"a",label:"Jak się zwracasz?",name:"zwrot",opts:G3A};
+  return String(it.sentence).indexOf("{verb}")<String(it.sentence).indexOf("{address}")?[v,a]:[a,v]};
+function vAddress(les,pos,ex,it){const W=S.work,R=g3Rows(it,pos.item);
+  const sent=FB?(()=>{const v=g3Verb(it),h=String(it.sentence).startsWith("{verb}")?cap1(v):v;return esc(it.sentence).replace("{verb}",`<span class="fill">${esc(h)}</span>`).replace("{address}",`<span class="fill">${esc(it.address)}</span>`)})():esc(it.sentence).replace("{verb}",qgap).replace("{address}",qgap);
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Du, ihr czy Sie?")}${instr(ex,"Przeczytaj sytuację. Wybierz formę czasownika i zwrot.")}<div class="card scene"><span class="cap">Sytuacja</span>${esc(it.scenario_pl)}</div><h2 class="gsent">${sent}</h2>${plLine(ex,it)}${FB?"":R.map(x=>pickRow(x.label,x.opts,W[x.key],x.act)).join("")}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> ${R[0].name} · <kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> ${R[1].name} · <kbd>Enter</kbd> sprawdź</span><button class="btn primary" data-a="checkG3" ${W.a&&W.b?"":"disabled"}>Sprawdź</button></div>`}${sheet(les,it)}</section>`}
+/* G4: rodzajnik w luce; podpowiedź (polski przypadek) schowana pod przyciskiem, decyzja właściciela 22.12 */
+function vCase(les,pos,ex,it){const o=it.options||[],slot=FB?`<span class="fill">${esc(it.answer)}</span>`:`<span class="gap act" aria-label="Luka">?</span>`;
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Wybierz przypadek")}${instr(ex,"Wybierz rodzajnik, który pasuje do zdania.")}<span class="infchip">${artNoun(it.noun)}${it.plural?" · liczba mnoga":""}</span>${gsent(it.sentence,slot)}${plLine(ex,it)}${FB||!it.hint_pl?"":`<button class="linkbtn" data-a="hint" aria-expanded="${!!S.work.hint}">${S.work.hint?"Ukryj podpowiedź":"Pokaż podpowiedź"}</button>`}${S.work.hint?`<p class="cnote">${esc(it.hint_pl)}</p>`:""}</div>${FB?"":`<div class="foot"><span class="keys">${o.map((_,k)=>`<kbd>${k+1}</kbd>`).join("")} wybierz</span><div class="choose" style="grid-template-columns:repeat(${o.length},minmax(0,1fr))">${o.map((a,k)=>`<button class="btn" data-a="pick" data-v="${k}">${esc(a)}</button>`).join("")}</div></div>`}${sheet(les,it)}</section>`}
+/* G10: wzór + pytanie + wskazówka → całe zdanie */
+function vModel(les,pos,ex,it){const W=S.work,m=ex.model;
+  return `<section class="screen lesson mid">${exHead(les,pos,ex,"Odpowiedz według wzoru")}${instr(ex,"Odpowiedz całym zdaniem, tak jak we wzorze.")}<div class="cnote model"><span class="cap">Wzór</span><p>${esc(m.question)} <span class="muted">(${esc(m.cue)})</span></p><p><b>${esc(m.answer)}</b></p></div><div><h2 class="gsent">${esc(it.question)}</h2>${plLine(ex,it)}</div><p class="base" style="margin:0">(${esc(it.cue)})</p>${FB?"":`<textarea id="tin" rows="2" class="gin sent" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="Twoja odpowiedź">${esc(W.typed)}</textarea>${ukeys()}`}</div>${FB?"":`<div class="foot"><span class="keys"><kbd>Enter</kbd> sprawdź</span><button class="btn primary" data-a="checkG10" ${normA(W.typed)?"":"disabled"}>Sprawdź</button></div>`}${sheet(les,it)}</section>`}
 function vGapFill(les,pos,ex,it){const W=S.work;
   const slot=`<input id="tin" class="gin ${FB&&!FB.ok?"bad":""}" type="text" value="${esc(W.typed)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="Twoja odpowiedź" ${FB?"disabled":""}>`;
   const base=it.base_form?` <span class="base">(${esc(it.base_form)})</span> `:" ";
@@ -968,13 +1016,14 @@ function render(){
 }
 
 /* ---------- przebieg lekcji ---------- */
-function setPos(pos){const p=prog(S.lesson);p.status="active";p.pos=pos;p.t=Date.now();save()}
+function setPos(pos){const p=prog(S.lesson);p.status="active";p.pos=pos;if(pos.phase!=="theory")p.sig=exSig(L(S.lesson).x.lesson);p.t=Date.now();save()}
 function openWork(){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.exercises[pos.ex];FB=null;
   if(xt(ex)==="sentence_builder"){const it=ex.items[pos.item];const idx=it.tiles.map((_,k)=>k);let pin=it.start_with?it.tiles.indexOf(it.start_with):-1;
     const free=idx.filter(k=>k!==pin);let order=shuffle(free,pos.item*31+5);if(order.length>1&&order.join()===free.join())order=order.reverse();
     S.work={order,line:pin>=0?[pin]:[],pin}}
   else if(xt(ex)==="sort_by_rule"){const b={};bucketsOf(ex).forEach(k=>b[k]=[]);const items=exItems(les,pos.ex);for(let k=0;k<pos.item;k++){const x=items[k];(b[bucketOf(x)]||[]).push(binWord(ex,x))}S.work={bins:b}}
-  else if(xt(ex)==="gap_fill")S.work={typed:""};
+  else if(xt(ex)==="gap_fill"||xt(ex)==="answer_by_model")S.work={typed:""};
+  else if(xt(ex)==="address_form"||xt(ex)==="case_chooser")S.work={a:null,b:null};
   else if(xt(ex)==="separable_verb_split")S.work={sel:null};
   else if(xt(ex)==="conjugation_table")S.work={vals:(ex.items[pos.item].forms||[]).map(()=>""),on:0};
   else if(xt(ex)==="choose_form"&&!isStory(ex))S.work={};
@@ -1010,6 +1059,13 @@ const acts={
   sort:v=>answerSort(v),
   pick:v=>{const pos=prog(S.lesson).pos,ex=curEx(),it=ex.items[pos.item],pick=(it.options||[])[+v];if(pick==null)return;const ok=pick===it.answer,full=fillGap(it.sentence,it.answer);
     FB={ok,answer:esc(full),audio:it.audio_text||full,refs:it.card_refs,yours:ok?null:pick};record(ok,it.sentence,esc(full),{n:pos.item})},
+  hint:()=>{S.work.hint=!S.work.hint},
+  g3a:v=>{S.work.a=v},
+  g3b:v=>{S.work.b=v},
+  checkG3:()=>{const pos=prog(S.lesson).pos,it=curEx().items[pos.item],W=S.work;if(!W.a||!W.b)return false;const v=g3Verb(it),bad=[W.a!==it.address&&W.a,W.b!==v&&W.b].filter(Boolean),ok=!bad.length,full=g3Full(it);
+    FB={ok,answer:esc(full),audio:it.audio_text||full,refs:it.card_refs,yours:ok?null:bad.join(" · ")};record(ok,it.scenario_pl,esc(full),{n:pos.item})},
+  checkG10:()=>{const pos=prog(S.lesson).pos,it=curEx().items[pos.item],typed=S.work.typed||"";if(!normA(typed))return false;const r=checkSentence(typed,it);
+    FB={ok:r.ok,answer:esc(r.shown||it.answer),audio:r.shown||it.audio_text||it.answer,refs:it.card_refs,yours:r.ok?null:normA(typed),why:r.why,note:r.note};record(r.ok,`${it.question} (${it.cue})`,esc(it.answer),{n:pos.item})},
   uml:v=>{const el=document.getElementById("tin")||document.getElementById("cin"+(S.work&&S.work.on||0));if(!el||FB)return false;const a=el.selectionStart??el.value.length,b=el.selectionEnd??a;el.value=el.value.slice(0,a)+v+el.value.slice(b);el.setSelectionRange(a+v.length,a+v.length);el.focus();typedChanged(el.value);return false},
   sep:v=>{const pos=prog(S.lesson).pos,ex=curEx(),it=ex.items[pos.item],sp=sepSplit(it);if(!sp)return;const ok=+v===sp.at,full=String(it.answer).trim();
     FB={ok,answer:esc(full),audio:full,refs:it.card_refs};record(ok,`${it.infinitive?it.infinitive+": ":""}${it.sentence}`,esc(full),{n:pos.item})},
@@ -1084,20 +1140,24 @@ document.addEventListener("keydown",e=>{
       if(e.shiftKey){if(k>0)focusConj(k-1);return}
       if(k<n-1&&!(W.vals.every(v=>normA(v))&&k===n-1)){focusConj(k+1);return}
       if(W.vals.every(v=>normA(v))){acts.checkConj();render()}else focusConj(W.vals.findIndex(v=>!normA(v)));return}
-    if(/^[1-9]$/.test(e.key)&&exSupported(ex)&&e.target.tagName!=="INPUT"){const k=+e.key-1;
+    if(/^[1-9]$/.test(e.key)&&exSupported(ex)&&!/^(INPUT|TEXTAREA)$/.test(e.target.tagName)){const k=+e.key-1;
+      if(xt(ex)==="address_form"){const n=prog(S.lesson).pos.item,o=g3Rows(ex.items[n],n).flatMap(x=>x.opts.map(v=>[x.act,v]))[k];if(o){acts[o[0]](o[1]);render()}return}
       if(xt(ex)==="sort_by_rule"&&bucketsOf(ex)[k]){answerSort(bucketsOf(ex)[k]);return}
-      if(xt(ex)==="choose_form"&&!isStory(ex)){const it=ex.items[prog(S.lesson).pos.item];if((it.options||[])[k]!=null){acts.pick(k);render()}return}
+      if((xt(ex)==="choose_form"&&!isStory(ex))||xt(ex)==="case_chooser"){const it=ex.items[prog(S.lesson).pos.item];if((it.options||[])[k]!=null){acts.pick(k);render()}return}
       const o=ex.options||ex.dropdown;if(isStory(ex)&&o&&o[k]){acts.gap(o[k]);render();return}}}
   if(e.key==="Enter"){const ae=document.activeElement;if(ae&&ae!==document.body&&ae.closest("button,a"))return;
     const b=app.querySelector(".sheet .btn.primary")||app.querySelector(".foot .btn.primary:not(:disabled)");if(b){e.preventDefault();b.click()}}
 });
-function typedChanged(v){if(!S.work)return;if(S.work.vals){const k=S.work.on||0;S.work.vals[k]=v;const b=app.querySelector('[data-a="checkConj"]');if(b)b.disabled=!S.work.vals.every(x=>normA(x));return}S.work.typed=v;const b=app.querySelector('[data-a="checkTyped"]');if(b)b.disabled=!normA(v)}
+function typedChanged(v){if(!S.work)return;if(S.work.vals){const k=S.work.on||0;S.work.vals[k]=v;const b=app.querySelector('[data-a="checkConj"]');if(b)b.disabled=!S.work.vals.every(x=>normA(x));return}S.work.typed=v;const b=app.querySelector('[data-a="checkTyped"],[data-a="checkG10"]');if(b)b.disabled=!normA(v)}
 app.addEventListener("mousedown",e=>{if(e.target.closest(".ukey"))e.preventDefault()}); /* klawiatura telefonu zostaje otwarta */
 function focusConj(k){if(!S.work||!S.work.vals)return;S.work.on=k;const el=document.getElementById("cin"+k);if(el){el.focus();const n=el.value.length;try{el.setSelectionRange(n,n)}catch(e){}}app.querySelectorAll(".crow .gin").forEach((x,i)=>x.classList.toggle("on",i===k))}
 app.addEventListener("focusin",e=>{if(/^cin\d+$/.test(e.target.id)&&S.work&&S.work.vals&&!FB){S.work.on=+e.target.id.slice(3);app.querySelectorAll(".crow .gin").forEach((x,i)=>x.classList.toggle("on",i===S.work.on))}});
 app.addEventListener("input",e=>{if(e.target.id==="tin"){typedChanged(e.target.value);return}
   if(/^cin\d+$/.test(e.target.id)&&S.work&&S.work.vals){S.work.vals[+e.target.id.slice(3)]=e.target.value;const b=app.querySelector('[data-a="checkConj"]');if(b)b.disabled=!S.work.vals.every(v=>normA(v));return}
   if(e.target.id==="accin"&&ACC){ACC.val=e.target.value;if(ACC.err){ACC.err=null;e.target.classList.remove("err")}}});
+/* G10: przy otwartej klawiaturze telefonu całe pole odpowiedzi zostaje widoczne */
+const showSent=()=>{const t=document.activeElement;if(t&&t.classList.contains("sent"))t.scrollIntoView({block:"nearest"})};
+app.addEventListener("focusin",showSent);window.addEventListener("resize",()=>setTimeout(showSent,60));
 window.addEventListener("hashchange",route);
 mq.addEventListener("change",route);
 route();

@@ -2420,7 +2420,7 @@ window.LEKCJE = {
      "sub": "du, ihr czy Sie?",
      "goal": "Po lekcji wybierzesz właściwy zaimek osobowy i powiesz du, ihr albo Sie do właściwej osoby.",
      "can_do": "Umiesz wybrać zaimek osobowy i wiesz, kiedy mówić du, ihr, a kiedy Sie.",
-     "min": 8,
+     "min": 10,
      "lesson": {
       "id": "zaimki-01-osobowe",
       "title": "Zaimki osobowe: ich, du, Sie",
@@ -2431,7 +2431,7 @@ window.LEKCJE = {
        "mobile",
        "desktop"
       ],
-      "estimated_minutes": 8,
+      "estimated_minutes": 10,
       "theory_cards": [
        {
         "id": "c1",
@@ -2786,6 +2786,150 @@ window.LEKCJE = {
           ],
           "feedback_pl": "„Panie Nowak” – mówisz oficjalnie, więc Sie.",
           "audio_text": "Herr Nowak, wo wohnen Sie?"
+         }
+        ]
+       },
+       {
+        "id": "e2",
+        "catalog_id": "G3",
+        "type": "address_form",
+        "tier": 1,
+        "title": "Du, ihr czy Sie?",
+        "instruction": {
+         "pl": "Przeczytaj sytuację. Wybierz formę czasownika i zwrot.",
+         "de": "Lies die Situation. Wähle die Verbform und die Anrede."
+        },
+        "estimated_minutes": 3,
+        "wrapper": null,
+        "hide_translation_pl": true,
+        "items": [
+         {
+          "id": 1,
+          "scenario_pl": "Na kursie poznajesz Tomka. Jest w twoim wieku. Pytasz, skąd jest.",
+          "sentence": "Woher {verb} {address}?",
+          "forms": {
+           "du": "kommst",
+           "ihr": "kommt",
+           "Sie": "kommen"
+          },
+          "address": "du",
+          "translation_pl": "Skąd jesteś?",
+          "feedback_pl": "Jedna osoba, na ty → du kommst.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 2,
+          "scenario_pl": "W urzędzie pierwszy raz rozmawiasz z panią Weber. Pytasz, skąd pochodzi.",
+          "sentence": "Woher {verb} {address}?",
+          "forms": {
+           "du": "kommst",
+           "ihr": "kommt",
+           "Sie": "kommen"
+          },
+          "address": "Sie",
+          "translation_pl": "Skąd Pani pochodzi?",
+          "feedback_pl": "Pani → Sie kommen.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 3,
+          "scenario_pl": "Piszesz do dwojga przyjaciół z kursu. Pytasz, gdzie mieszkają.",
+          "sentence": "Wo {verb} {address}?",
+          "forms": {
+           "du": "wohnst",
+           "ihr": "wohnt",
+           "Sie": "wohnen"
+          },
+          "address": "ihr",
+          "translation_pl": "Gdzie mieszkacie?",
+          "feedback_pl": "Kilka osób na ty → ihr wohnt, tak jak ihr kommt.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 4,
+          "scenario_pl": "Pracujesz w recepcji. Pytasz pana Wolfa, gdzie mieszka.",
+          "sentence": "Wo {verb} {address}?",
+          "forms": {
+           "du": "wohnst",
+           "ihr": "wohnt",
+           "Sie": "wohnen"
+          },
+          "address": "Sie",
+          "translation_pl": "Gdzie Pan mieszka?",
+          "feedback_pl": "Pan → Sie wohnen, tak jak Sie kommen.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 5,
+          "scenario_pl": "Dzwonisz do siostry. Pytasz, co robi.",
+          "sentence": "Was {verb} {address}?",
+          "forms": {
+           "du": "machst",
+           "ihr": "macht",
+           "Sie": "machen"
+          },
+          "address": "du",
+          "translation_pl": "Co robisz?",
+          "feedback_pl": "Rodzina, jedna osoba → du machst, tak jak du kommst.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 6,
+          "scenario_pl": "Rozmawiasz z dwiema koleżankami z kursu. Pytasz, czy uczą się też angielskiego.",
+          "sentence": "{verb} {address} auch Englisch?",
+          "forms": {
+           "du": "lernst",
+           "ihr": "lernt",
+           "Sie": "lernen"
+          },
+          "address": "ihr",
+          "translation_pl": "Czy uczycie się też angielskiego?",
+          "feedback_pl": "Kilka osób na ty → ihr lernt, tak jak ihr kommt.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 7,
+          "scenario_pl": "Na wycieczce poznajesz starsze małżeństwo. Pytasz oficjalnie, czy są z Berlina.",
+          "sentence": "{verb} {address} aus Berlin?",
+          "forms": {
+           "du": "kommst",
+           "ihr": "kommt",
+           "Sie": "kommen"
+          },
+          "address": "Sie",
+          "translation_pl": "Czy są Państwo z Berlina?",
+          "feedback_pl": "Państwo → też Sie, tak jak Pan i Pani: Sie kommen.",
+          "card_refs": [
+           "c4"
+          ]
+         },
+         {
+          "id": 8,
+          "scenario_pl": "Rozmawiasz z rodzicami. Pytasz, co dziś robią.",
+          "sentence": "Was {verb} {address} heute?",
+          "forms": {
+           "du": "machst",
+           "ihr": "macht",
+           "Sie": "machen"
+          },
+          "address": "ihr",
+          "translation_pl": "Co dziś robicie?",
+          "feedback_pl": "Rodzice to kilka osób na ty → ihr macht, tak jak ihr kommt.",
+          "card_refs": [
+           "c4"
+          ]
          }
         ]
        }
@@ -20226,170 +20370,205 @@ window.LEKCJE = {
        },
        {
         "id": "e2",
-        "catalog_id": "G7",
-        "type": "gap_fill",
-        "tier": 3,
-        "title": "Wpisz rodzajnik w celowniku",
+        "catalog_id": "G4",
+        "type": "case_chooser",
+        "tier": 1,
+        "title": "Jaki to przypadek?",
         "instruction": {
-         "pl": "Wpisz słowo z nawiasu w celowniku.",
-         "de": "Schreib die Form im Dativ."
+         "pl": "Wybierz rodzajnik, który pasuje do zdania.",
+         "de": "Wähle den passenden Artikel."
         },
         "estimated_minutes": 4,
         "wrapper": null,
         "items": [
          {
           "id": 1,
+          "noun": "der Hausmeister",
           "sentence": "Ich helfe ___ Hausmeister.",
-          "base_form": "der",
-          "answer": "dem",
-          "accepted": [
+          "options": [
+           "der",
+           "den",
            "dem"
           ],
+          "answer": "dem",
+          "hint_pl": "helfen – pomagać komu? czemu? → celownik (Dativ)",
           "translation_pl": "Pomagam dozorcy.",
+          "feedback_pl": "Komu? → celownik: der Hausmeister → dem Hausmeister.",
           "card_refs": [
-           "c2"
+           "c2",
+           "c4"
           ],
-          "feedback_pl": "der Hausmeister → dem Hausmeister.",
           "audio_text": "Ich helfe dem Hausmeister."
          },
          {
           "id": 2,
-          "sentence": "Die Lampe gehört ___ Mitbewohnerin.",
-          "base_form": "die",
-          "answer": "der",
-          "accepted": [
-           "der"
+          "noun": "der Ersatzschlüssel",
+          "sentence": "Ich gebe der Nachbarin ___ Ersatzschlüssel.",
+          "options": [
+           "der",
+           "den",
+           "dem"
           ],
+          "answer": "den",
+          "hint_pl": "geben – dawać kogo? co? → biernik (Akkusativ)",
+          "translation_pl": "Daję sąsiadce zapasowy klucz.",
+          "feedback_pl": "Komu? der Nachbarin (celownik). Co? → biernik: den Ersatzschlüssel.",
+          "card_refs": [
+           "c1"
+          ],
+          "audio_text": "Ich gebe der Nachbarin den Ersatzschlüssel."
+         },
+         {
+          "id": 3,
+          "noun": "die Mitbewohnerin",
+          "sentence": "Die Lampe gehört ___ Mitbewohnerin.",
+          "options": [
+           "die",
+           "der",
+           "den"
+          ],
+          "answer": "der",
+          "hint_pl": "gehören – po polsku „należeć do kogo?”, po niemiecku celownik (Dativ)",
           "translation_pl": "Lampa należy do współlokatorki.",
+          "feedback_pl": "gehören + celownik: die Mitbewohnerin → der Mitbewohnerin.",
           "card_refs": [
            "c2",
            "c4"
           ],
-          "feedback_pl": "die Mitbewohnerin → der Mitbewohnerin: w celowniku die zmienia się w der.",
           "audio_text": "Die Lampe gehört der Mitbewohnerin."
          },
          {
-          "id": 3,
-          "sentence": "Das Zimmer gefällt ___ Kind.",
-          "base_form": "das",
-          "answer": "dem",
-          "accepted": [
-           "dem"
+          "id": 4,
+          "noun": "das Zimmer",
+          "sentence": "___ Zimmer gefällt dem Kind.",
+          "options": [
+           "Dem",
+           "Das",
+           "Den"
           ],
+          "answer": "Das",
+          "hint_pl": "podoba się kto? co? → mianownik (Nominativ)",
           "translation_pl": "Pokój podoba się dziecku.",
+          "feedback_pl": "Co się podoba? → mianownik: das Zimmer. Komu? dem Kind.",
           "card_refs": [
+           "c4",
            "c2"
           ],
-          "feedback_pl": "das Kind → dem Kind.",
           "audio_text": "Das Zimmer gefällt dem Kind."
          },
          {
-          "id": 4,
+          "id": 5,
+          "noun": "die Gäste",
           "sentence": "Wir zeigen ___ Gästen die Wohnung.",
-          "base_form": "die",
-          "answer": "den",
-          "accepted": [
+          "options": [
+           "die",
+           "der",
            "den"
           ],
+          "answer": "den",
+          "hint_pl": "zeigen – pokazywać komu? czemu? → celownik (Dativ)",
           "translation_pl": "Pokazujemy gościom mieszkanie.",
+          "feedback_pl": "Liczba mnoga w celowniku: die Gäste → den Gästen (den + -n).",
           "card_refs": [
-           "c2"
+           "c2",
+           "c5"
           ],
-          "feedback_pl": "die Gäste (l.mn.) → den Gästen: den + -n.",
-          "audio_text": "Wir zeigen den Gästen die Wohnung."
-         },
-         {
-          "id": 5,
-          "sentence": "Ich gebe ___ Nachbarin den Ersatzschlüssel.",
-          "base_form": "die",
-          "answer": "der",
-          "accepted": [
-           "der"
-          ],
-          "translation_pl": "Daję sąsiadce zapasowy klucz.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "die Nachbarin → der Nachbarin.",
-          "audio_text": "Ich gebe der Nachbarin den Ersatzschlüssel."
+          "audio_text": "Wir zeigen den Gästen die Wohnung.",
+          "plural": true
          },
          {
           "id": 6,
-          "sentence": "Der Balkon gefällt ___ Freund.",
-          "base_form": "mein",
-          "answer": "meinem",
-          "accepted": [
-           "meinem"
+          "noun": "der Balkon",
+          "sentence": "Ich zeige den Gästen ___ Balkon.",
+          "options": [
+           "der",
+           "dem",
+           "den"
           ],
-          "translation_pl": "Balkon podoba się mojemu przyjacielowi.",
+          "answer": "den",
+          "hint_pl": "zeigen – pokazywać kogo? co? → biernik (Akkusativ)",
+          "translation_pl": "Pokazuję gościom balkon.",
+          "feedback_pl": "Komu? den Gästen (celownik). Co? → biernik: den Balkon.",
           "card_refs": [
-           "c3"
+           "c1"
           ],
-          "feedback_pl": "der Freund → meinem Freund.",
-          "audio_text": "Der Balkon gefällt meinem Freund."
+          "audio_text": "Ich zeige den Gästen den Balkon."
          },
          {
           "id": 7,
+          "noun": "meine Schwester",
           "sentence": "Am Wochenende helfe ich ___ Schwester.",
-          "base_form": "mein",
-          "answer": "meiner",
-          "accepted": [
-           "meiner"
+          "options": [
+           "meine",
+           "meiner",
+           "meinen"
           ],
+          "answer": "meiner",
+          "hint_pl": "helfen – pomagać komu? czemu? → celownik (Dativ)",
           "translation_pl": "W weekend pomagam mojej siostrze.",
+          "feedback_pl": "Komu? → celownik: meine Schwester → meiner Schwester.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "die Schwester → meiner Schwester.",
           "audio_text": "Am Wochenende helfe ich meiner Schwester."
          },
          {
           "id": 8,
-          "sentence": "Ich zeige ___ Kindern den Garten.",
-          "base_form": "mein",
-          "answer": "meinen",
-          "accepted": [
-           "meinen"
+          "noun": "der Vermieter",
+          "sentence": "Ich schreibe ___ Vermieter eine Mail.",
+          "options": [
+           "der",
+           "dem",
+           "den"
           ],
-          "translation_pl": "Pokazuję moim dzieciom ogród.",
+          "answer": "dem",
+          "hint_pl": "schreiben – pisać komu? (po polsku też: do kogo?) → celownik (Dativ)",
+          "translation_pl": "Piszę maila do właściciela mieszkania.",
+          "feedback_pl": "Piszesz komu? → celownik: der Vermieter → dem Vermieter.",
           "card_refs": [
-           "c3",
-           "c5"
+           "c2",
+           "c4"
           ],
-          "feedback_pl": "die Kinder (l.mn.) → meinen Kindern.",
-          "audio_text": "Ich zeige meinen Kindern den Garten."
+          "audio_text": "Ich schreibe dem Vermieter eine Mail."
          },
          {
           "id": 9,
-          "sentence": "Das Regal gehört ___ Freundin.",
-          "base_form": "ein",
-          "answer": "einer",
-          "accepted": [
-           "einer"
+          "noun": "der Garten",
+          "sentence": "___ Garten gefällt meinen Eltern.",
+          "options": [
+           "Den",
+           "Der",
+           "Dem"
           ],
-          "translation_pl": "Ten regał należy do koleżanki.",
+          "answer": "Der",
+          "hint_pl": "podoba się kto? co? → mianownik (Nominativ)",
+          "translation_pl": "Ogród podoba się moim rodzicom.",
+          "feedback_pl": "Co się podoba? → mianownik: der Garten. Komu? meinen Eltern.",
           "card_refs": [
-           "c3",
-           "c4"
+           "c4",
+           "c3"
           ],
-          "feedback_pl": "die Freundin → einer Freundin.",
-          "audio_text": "Das Regal gehört einer Freundin."
+          "audio_text": "Der Garten gefällt meinen Eltern."
          },
          {
           "id": 10,
-          "sentence": "Ich schreibe ___ Vermieter eine Mail.",
-          "base_form": "der",
-          "answer": "dem",
-          "accepted": [
-           "dem"
+          "noun": "meine Kinder",
+          "sentence": "Ich zeige ___ Kindern den Garten.",
+          "options": [
+           "meine",
+           "meinen",
+           "meiner"
           ],
-          "translation_pl": "Piszę maila do właściciela mieszkania.",
+          "answer": "meinen",
+          "hint_pl": "zeigen – pokazywać komu? czemu? → celownik (Dativ)",
+          "translation_pl": "Pokazuję moim dzieciom ogród.",
+          "feedback_pl": "Liczba mnoga w celowniku: meine Kinder → meinen Kindern.",
           "card_refs": [
-           "c2",
+           "c3",
            "c5"
           ],
-          "feedback_pl": "der Vermieter → dem Vermieter. Piszesz komu? – celownik, choć po polsku „do właściciela”.",
-          "audio_text": "Ich schreibe dem Vermieter eine Mail."
+          "audio_text": "Ich zeige meinen Kindern den Garten.",
+          "plural": true
          }
         ]
        }
@@ -20741,169 +20920,200 @@ window.LEKCJE = {
        },
        {
         "id": "e2",
-        "hide_translation_pl": true,
-        "catalog_id": "G2",
-        "type": "choose_form",
+        "catalog_id": "G4",
+        "type": "case_chooser",
         "tier": 1,
-        "title": "stellen czy stehen?",
+        "title": "Biernik czy celownik?",
         "instruction": {
-         "pl": "Wybierz formę, która pasuje do czasownika.",
-         "de": "Wähle die richtige Form."
+         "pl": "Wybierz rodzajnik. Spójrz na czasownik: ruch czy bez ruchu?",
+         "de": "Wähle den Artikel. Achte auf das Verb."
         },
-        "estimated_minutes": 3,
+        "estimated_minutes": 4,
         "wrapper": null,
+        "hide_translation_pl": true,
         "items": [
          {
           "id": 1,
-          "sentence": "Ich stelle das Sofa ___ Wohnzimmer.",
-          "options": [
-           "ins",
-           "im"
-          ],
-          "answer": "ins",
-          "translation_pl": "Wstawiam kanapę do salonu.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "stellen = ruch, wohin? → biernik: ins (in das).",
-          "audio_text": "Ich stelle das Sofa ins Wohnzimmer."
-         },
-         {
-          "id": 2,
-          "sentence": "Jetzt steht das Sofa ___ Wohnzimmer.",
-          "options": [
-           "im",
-           "ins"
-          ],
-          "answer": "im",
-          "translation_pl": "Teraz kanapa stoi w salonie.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "stehen = miejsce, wo? → celownik: im (in dem).",
-          "audio_text": "Jetzt steht das Sofa im Wohnzimmer."
-         },
-         {
-          "id": 3,
-          "sentence": "Ich lege den Teppich ___ Flur.",
-          "options": [
-           "in den",
-           "im"
-          ],
-          "answer": "in den",
-          "translation_pl": "Kładę dywan w przedpokoju.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "legen = ruch → biernik: in den Flur.",
-          "audio_text": "Ich lege den Teppich in den Flur."
-         },
-         {
-          "id": 4,
-          "sentence": "Der Teppich liegt ___ Flur.",
-          "options": [
-           "im",
-           "in den"
-          ],
-          "answer": "im",
-          "translation_pl": "Dywan leży w przedpokoju.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "liegen = miejsce → celownik: im Flur.",
-          "audio_text": "Der Teppich liegt im Flur."
-         },
-         {
-          "id": 5,
-          "sentence": "Ich hänge den Spiegel an ___ Wand.",
-          "options": [
-           "die",
-           "der"
-          ],
-          "answer": "die",
-          "translation_pl": "Wieszam lustro na ścianie.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "hängen + ruch (wieszam) → biernik: an die Wand.",
-          "audio_text": "Ich hänge den Spiegel an die Wand."
-         },
-         {
-          "id": 6,
-          "sentence": "Der Spiegel hängt an ___ Wand.",
+          "noun": "der Flur",
+          "sentence": "Ich lege den Teppich in ___ Flur.",
           "options": [
            "der",
-           "die"
-          ],
-          "answer": "der",
-          "translation_pl": "Lustro wisi na ścianie.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "hängen + miejsce (wisi) → celownik: an der Wand.",
-          "audio_text": "Der Spiegel hängt an der Wand."
-         },
-         {
-          "id": 7,
-          "sentence": "Wo ist mein Handy? – Es liegt auf ___ Bett.",
-          "options": [
-           "dem",
-           "das"
-          ],
-          "answer": "dem",
-          "translation_pl": "Gdzie jest mój telefon? – Leży na łóżku.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "liegen → wo? → celownik: auf dem Bett.",
-          "audio_text": "Wo ist mein Handy? – Es liegt auf dem Bett."
-         },
-         {
-          "id": 8,
-          "sentence": "Leg die Schlüssel bitte auf ___ Schreibtisch.",
-          "options": [
            "den",
            "dem"
           ],
           "answer": "den",
+          "hint_pl": "legen – kładę, coś przenoszę: wohin? (dokąd?) → biernik (Akkusativ)",
+          "translation_pl": "Kładę dywan w przedpokoju.",
+          "feedback_pl": "legen → wohin? → biernik: der Flur → in den Flur. Po polsku mówisz „w przedpokoju”, po niemiecku liczy się ruch.",
+          "card_refs": [
+           "c2"
+          ],
+          "audio_text": "Ich lege den Teppich in den Flur."
+         },
+         {
+          "id": 2,
+          "noun": "das Sofa",
+          "sentence": "Die Lampe steht neben ___ Sofa.",
+          "options": [
+           "das",
+           "den",
+           "dem"
+          ],
+          "answer": "dem",
+          "hint_pl": "stehen – stoi, nic się nie rusza: wo? (gdzie?) → celownik (Dativ)",
+          "translation_pl": "Lampa stoi obok kanapy.",
+          "feedback_pl": "stehen → wo? → celownik: das Sofa → neben dem Sofa.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Die Lampe steht neben dem Sofa."
+         },
+         {
+          "id": 3,
+          "noun": "die Wand",
+          "sentence": "Ich hänge den Spiegel an ___ Wand.",
+          "options": [
+           "der",
+           "die",
+           "den"
+          ],
+          "answer": "die",
+          "hint_pl": "hängen – wieszam, coś przenoszę: wohin? (dokąd?) → biernik (Akkusativ)",
+          "translation_pl": "Wieszam lustro na ścianie.",
+          "feedback_pl": "Wieszasz → wohin? → biernik: an die Wand.",
+          "card_refs": [
+           "c2"
+          ],
+          "audio_text": "Ich hänge den Spiegel an die Wand."
+         },
+         {
+          "id": 4,
+          "noun": "die Wand",
+          "sentence": "Der Spiegel hängt an ___ Wand.",
+          "options": [
+           "die",
+           "der",
+           "dem"
+          ],
+          "answer": "der",
+          "hint_pl": "hängen – wisi, nic się nie rusza: wo? (gdzie?) → celownik (Dativ)",
+          "translation_pl": "Lustro wisi na ścianie.",
+          "feedback_pl": "Wisi → wo? → celownik: die Wand → an der Wand.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Der Spiegel hängt an der Wand."
+         },
+         {
+          "id": 5,
+          "noun": "das Bett",
+          "sentence": "Dein Handy liegt auf ___ Bett.",
+          "options": [
+           "das",
+           "dem",
+           "den"
+          ],
+          "answer": "dem",
+          "hint_pl": "liegen – leży, nic się nie rusza: wo? (gdzie?) → celownik (Dativ)",
+          "translation_pl": "Twój telefon leży na łóżku.",
+          "feedback_pl": "liegen → wo? → celownik: das Bett → auf dem Bett.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Dein Handy liegt auf dem Bett."
+         },
+         {
+          "id": 6,
+          "noun": "der Schreibtisch",
+          "sentence": "Leg die Schlüssel bitte auf ___ Schreibtisch.",
+          "options": [
+           "dem",
+           "der",
+           "den"
+          ],
+          "answer": "den",
+          "hint_pl": "legen – kłaść, coś przenosisz: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "Połóż, proszę, klucze na biurko.",
+          "feedback_pl": "legen → wohin? → biernik: der Schreibtisch → auf den Schreibtisch.",
           "card_refs": [
            "c2",
            "c4"
           ],
-          "feedback_pl": "legen → wohin? → biernik: auf den Schreibtisch.",
           "audio_text": "Leg die Schlüssel bitte auf den Schreibtisch."
          },
          {
-          "id": 9,
-          "sentence": "Die Bücher stehen ___ Regal.",
+          "id": 7,
+          "noun": "das Fenster",
+          "sentence": "Ich stelle den Stuhl neben ___ Fenster.",
           "options": [
-           "im",
-           "ins"
+           "dem",
+           "das",
+           "den"
           ],
-          "answer": "im",
-          "translation_pl": "Książki stoją na regale.",
+          "answer": "das",
+          "hint_pl": "stellen – stawiam, coś przenoszę: wohin? (dokąd?) → biernik (Akkusativ)",
+          "translation_pl": "Stawiam krzesło obok okna.",
+          "feedback_pl": "stellen → wohin? → biernik: neben das Fenster.",
+          "card_refs": [
+           "c2"
+          ],
+          "audio_text": "Ich stelle den Stuhl neben das Fenster."
+         },
+         {
+          "id": 8,
+          "noun": "die Treppe",
+          "sentence": "Die Kartons stehen unter ___ Treppe.",
+          "options": [
+           "die",
+           "den",
+           "der"
+          ],
+          "answer": "der",
+          "hint_pl": "stehen – stoją, nic się nie rusza: wo? (gdzie?) → celownik (Dativ)",
+          "translation_pl": "Kartony stoją pod schodami.",
+          "feedback_pl": "stehen → wo? → celownik: die Treppe → unter der Treppe.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "stehen → wo? → celownik: im Regal.",
-          "audio_text": "Die Bücher stehen im Regal."
+          "audio_text": "Die Kartons stehen unter der Treppe."
+         },
+         {
+          "id": 9,
+          "noun": "der Schrank",
+          "sentence": "Ich lege die Handtücher in ___ Schrank.",
+          "options": [
+           "den",
+           "dem",
+           "der"
+          ],
+          "answer": "den",
+          "hint_pl": "legen – kładę, coś przenoszę: wohin? (dokąd?) → biernik (Akkusativ)",
+          "translation_pl": "Wkładam ręczniki do szafy.",
+          "feedback_pl": "legen → wohin? → biernik: der Schrank → in den Schrank.",
+          "card_refs": [
+           "c2"
+          ],
+          "audio_text": "Ich lege die Handtücher in den Schrank."
          },
          {
           "id": 10,
-          "sentence": "Ich stelle den Stuhl neben ___ Fenster.",
+          "noun": "die Stühle",
+          "sentence": "Die Bücher liegen auf ___ Stühlen.",
           "options": [
-           "das",
-           "dem"
+           "die",
+           "den",
+           "der"
           ],
-          "answer": "das",
-          "translation_pl": "Stawiam krzesło obok okna.",
+          "answer": "den",
+          "hint_pl": "liegen – leżą, nic się nie rusza: wo? (gdzie?) → celownik (Dativ)",
+          "translation_pl": "Książki leżą na krzesłach.",
+          "feedback_pl": "liegen → wo? → celownik, liczba mnoga: die Stühle → auf den Stühlen.",
           "card_refs": [
-           "c2",
+           "c3",
            "c5"
           ],
-          "feedback_pl": "stellen → wohin? → biernik: neben das Fenster.",
-          "audio_text": "Ich stelle den Stuhl neben das Fenster."
+          "audio_text": "Die Bücher liegen auf den Stühlen.",
+          "plural": true
          }
         ]
        }
@@ -21659,164 +21869,6 @@ window.LEKCJE = {
       "exercises": [
        {
         "id": "e1",
-        "catalog_id": "G1",
-        "type": "sort_by_rule",
-        "tier": 1,
-        "title": "Biernik czy celownik?",
-        "instruction": {
-         "pl": "Przesuń przyimek do przypadku, który po nim stoi.",
-         "de": "Akkusativ oder Dativ?"
-        },
-        "estimated_minutes": 3,
-        "wrapper": null,
-        "buckets": [
-         "biernik",
-         "celownik"
-        ],
-        "items": [
-         {
-          "id": 1,
-          "prompt": "für",
-          "bucket": "biernik",
-          "translation_pl": "dla, za",
-          "card_refs": [
-           "c5"
-          ],
-          "feedback_pl": "für + biernik: für den Chef (A2-01).",
-          "audio_text": "für"
-         },
-         {
-          "id": 2,
-          "prompt": "mit",
-          "bucket": "celownik",
-          "translation_pl": "z, czym",
-          "card_refs": [
-           "c2",
-           "c5"
-          ],
-          "feedback_pl": "mit + celownik: mit dem Bus.",
-          "audio_text": "mit"
-         },
-         {
-          "id": 3,
-          "prompt": "ohne",
-          "bucket": "biernik",
-          "translation_pl": "bez",
-          "card_refs": [
-           "c5"
-          ],
-          "feedback_pl": "ohne + biernik: ohne meinen Laptop.",
-          "audio_text": "ohne"
-         },
-         {
-          "id": 4,
-          "prompt": "bei",
-          "bucket": "celownik",
-          "translation_pl": "u, w",
-          "card_refs": [
-           "c2",
-           "c5"
-          ],
-          "feedback_pl": "bei + celownik: bei einer Firma, beim Arzt.",
-          "audio_text": "bei"
-         },
-         {
-          "id": 5,
-          "prompt": "aus",
-          "bucket": "celownik",
-          "translation_pl": "z (skąd)",
-          "card_refs": [
-           "c2",
-           "c5"
-          ],
-          "feedback_pl": "aus + celownik: aus der Ukraine.",
-          "audio_text": "aus"
-         },
-         {
-          "id": 6,
-          "prompt": "durch",
-          "bucket": "biernik",
-          "translation_pl": "przez",
-          "card_refs": [
-           "c5"
-          ],
-          "feedback_pl": "durch + biernik: durch den Tunnel.",
-          "audio_text": "durch"
-         },
-         {
-          "id": 7,
-          "prompt": "seit",
-          "bucket": "celownik",
-          "translation_pl": "od (jak długo)",
-          "card_refs": [
-           "c3",
-           "c5"
-          ],
-          "feedback_pl": "seit + celownik: seit einem Jahr.",
-          "audio_text": "seit"
-         },
-         {
-          "id": 8,
-          "prompt": "um",
-          "bucket": "biernik",
-          "translation_pl": "o (godzinie)",
-          "card_refs": [
-           "c5"
-          ],
-          "feedback_pl": "um + biernik: um acht Uhr.",
-          "audio_text": "um"
-         },
-         {
-          "id": 9,
-          "prompt": "von",
-          "bucket": "celownik",
-          "translation_pl": "od",
-          "card_refs": [
-           "c2",
-           "c5"
-          ],
-          "feedback_pl": "von + celownik: von der Stadt, vom Finanzamt.",
-          "audio_text": "von"
-         },
-         {
-          "id": 10,
-          "prompt": "gegen",
-          "bucket": "biernik",
-          "translation_pl": "przeciw, około",
-          "card_refs": [
-           "c5"
-          ],
-          "feedback_pl": "gegen + biernik: gegen den Plan.",
-          "audio_text": "gegen"
-         },
-         {
-          "id": 11,
-          "prompt": "nach",
-          "bucket": "celownik",
-          "translation_pl": "po, do",
-          "card_refs": [
-           "c3",
-           "c5"
-          ],
-          "feedback_pl": "nach + celownik: nach dem Termin.",
-          "audio_text": "nach"
-         },
-         {
-          "id": 12,
-          "prompt": "zu",
-          "bucket": "celownik",
-          "translation_pl": "do",
-          "card_refs": [
-           "c3",
-           "c5"
-          ],
-          "feedback_pl": "zu + celownik: zum Bürgeramt, zur Post.",
-          "audio_text": "zu"
-         }
-        ]
-       },
-       {
-        "id": "e2",
         "hide_translation_pl": true,
         "catalog_id": "G2",
         "type": "choose_form",
@@ -21987,6 +22039,207 @@ window.LEKCJE = {
           ],
           "feedback_pl": "Przed meiner nie skracasz: zu meiner Freundin.",
           "audio_text": "Am Abend gehe ich zu meiner Freundin."
+         }
+        ]
+       },
+       {
+        "id": "e2",
+        "catalog_id": "G4",
+        "type": "case_chooser",
+        "tier": 1,
+        "title": "Biernik czy celownik?",
+        "instruction": {
+         "pl": "Wybierz rodzajnik. Spójrz na przyimek.",
+         "de": "Wähle den Artikel. Achte auf die Präposition."
+        },
+        "estimated_minutes": 4,
+        "wrapper": null,
+        "items": [
+         {
+          "id": 1,
+          "noun": "der Bus",
+          "sentence": "Ich fahre mit ___ Bus zum Amt.",
+          "options": [
+           "der",
+           "den",
+           "dem"
+          ],
+          "answer": "dem",
+          "hint_pl": "mit – po polsku „czym?”, po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "Jadę autobusem do urzędu.",
+          "feedback_pl": "Po mit zawsze celownik: der Bus → mit dem Bus.",
+          "card_refs": [
+           "c2",
+           "c5"
+          ],
+          "audio_text": "Ich fahre mit dem Bus zum Amt."
+         },
+         {
+          "id": 2,
+          "noun": "die Kollegin",
+          "sentence": "Der Kaffee ist für ___ Kollegin.",
+          "options": [
+           "der",
+           "die",
+           "den"
+          ],
+          "answer": "die",
+          "hint_pl": "für – po polsku „dla kogo?”, po niemiecku zawsze biernik (Akkusativ)",
+          "translation_pl": "Kawa jest dla koleżanki z pracy.",
+          "feedback_pl": "Po für zawsze biernik: für die Kollegin.",
+          "card_refs": [
+           "c5"
+          ],
+          "audio_text": "Der Kaffee ist für die Kollegin."
+         },
+         {
+          "id": 3,
+          "noun": "der Termin",
+          "sentence": "Nach ___ Termin trinken wir einen Kaffee.",
+          "options": [
+           "den",
+           "der",
+           "dem"
+          ],
+          "answer": "dem",
+          "hint_pl": "nach – po (czym?), po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "Po wizycie pijemy kawę.",
+          "feedback_pl": "Po nach zawsze celownik: der Termin → nach dem Termin.",
+          "card_refs": [
+           "c3",
+           "c5"
+          ],
+          "audio_text": "Nach dem Termin trinken wir einen Kaffee."
+         },
+         {
+          "id": 4,
+          "noun": "die Schweiz",
+          "sentence": "Mein Chef kommt aus ___ Schweiz.",
+          "options": [
+           "die",
+           "der",
+           "dem"
+          ],
+          "answer": "der",
+          "hint_pl": "aus – skąd? z czego?, po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "Mój szef pochodzi ze Szwajcarii.",
+          "feedback_pl": "Po aus zawsze celownik: die Schweiz → aus der Schweiz.",
+          "card_refs": [
+           "c2",
+           "c5"
+          ],
+          "audio_text": "Mein Chef kommt aus der Schweiz."
+         },
+         {
+          "id": 5,
+          "noun": "der Park",
+          "sentence": "Wir gehen durch ___ Park.",
+          "options": [
+           "den",
+           "dem",
+           "der"
+          ],
+          "answer": "den",
+          "hint_pl": "durch – przez co?, po niemiecku zawsze biernik (Akkusativ)",
+          "translation_pl": "Idziemy przez park.",
+          "feedback_pl": "Po durch zawsze biernik: der Park → durch den Park.",
+          "card_refs": [
+           "c5"
+          ],
+          "audio_text": "Wir gehen durch den Park."
+         },
+         {
+          "id": 6,
+          "noun": "ein Monat",
+          "sentence": "Ich wohne seit ___ Monat in Graz.",
+          "options": [
+           "ein",
+           "einen",
+           "einem"
+          ],
+          "answer": "einem",
+          "hint_pl": "seit – od kiedy? od jak dawna?, po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "Od miesiąca mieszkam w Grazu.",
+          "feedback_pl": "Po seit zawsze celownik: ein Monat → seit einem Monat.",
+          "card_refs": [
+           "c3",
+           "c5"
+          ],
+          "audio_text": "Ich wohne seit einem Monat in Graz."
+         },
+         {
+          "id": 7,
+          "noun": "der Ausweis",
+          "sentence": "Ohne ___ Ausweis geht es nicht.",
+          "options": [
+           "dem",
+           "den",
+           "der"
+          ],
+          "answer": "den",
+          "hint_pl": "ohne – bez czego?, po niemiecku zawsze biernik (Akkusativ)",
+          "translation_pl": "Bez dowodu się nie da.",
+          "feedback_pl": "Po ohne zawsze biernik: der Ausweis → ohne den Ausweis.",
+          "card_refs": [
+           "c5"
+          ],
+          "audio_text": "Ohne den Ausweis geht es nicht."
+         },
+         {
+          "id": 8,
+          "noun": "die Firma",
+          "sentence": "Der Brief ist von ___ Firma.",
+          "options": [
+           "die",
+           "der",
+           "den"
+          ],
+          "answer": "der",
+          "hint_pl": "von – od kogo? od czego?, po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "List jest od firmy.",
+          "feedback_pl": "Po von zawsze celownik: die Firma → von der Firma.",
+          "card_refs": [
+           "c2",
+           "c5"
+          ],
+          "audio_text": "Der Brief ist von der Firma."
+         },
+         {
+          "id": 9,
+          "noun": "die Beamtin",
+          "sentence": "Ich spreche mit ___ Beamtin.",
+          "options": [
+           "den",
+           "die",
+           "der"
+          ],
+          "answer": "der",
+          "hint_pl": "mit – z kim?, po niemiecku zawsze celownik (Dativ)",
+          "translation_pl": "Rozmawiam z urzędniczką.",
+          "feedback_pl": "Po mit zawsze celownik: die Beamtin → mit der Beamtin.",
+          "card_refs": [
+           "c2",
+           "c5"
+          ],
+          "audio_text": "Ich spreche mit der Beamtin."
+         },
+         {
+          "id": 10,
+          "noun": "der Plan",
+          "sentence": "Ich bin gegen ___ Plan.",
+          "options": [
+           "der",
+           "dem",
+           "den"
+          ],
+          "answer": "den",
+          "hint_pl": "gegen – przeciw komu? czemu?, ale po niemiecku zawsze biernik (Akkusativ)",
+          "translation_pl": "Jestem przeciwko temu planowi.",
+          "feedback_pl": "Po gegen zawsze biernik, choć po polsku jest celownik: gegen den Plan.",
+          "card_refs": [
+           "c5"
+          ],
+          "audio_text": "Ich bin gegen den Plan."
          }
         ]
        }
@@ -22174,171 +22427,6 @@ window.LEKCJE = {
       "exercises": [
        {
         "id": "e1",
-        "catalog_id": "G2",
-        "type": "choose_form",
-        "tier": 1,
-        "title": "weil czy denn?",
-        "instruction": {
-         "pl": "Wybierz weil albo denn. Spójrz, gdzie stoi czasownik.",
-         "de": "weil oder denn?"
-        },
-        "estimated_minutes": 3,
-        "wrapper": null,
-        "items": [
-         {
-          "id": 1,
-          "sentence": "Ich mache eine Ausbildung, ___ ich Tischler werden will.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Uczę się zawodu, bo chcę zostać stolarzem.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "Czasownik will stoi na końcu, więc pasuje tylko weil.",
-          "audio_text": "Ich mache eine Ausbildung, weil ich Tischler werden will."
-         },
-         {
-          "id": 2,
-          "sentence": "Anna besucht einen Deutschkurs, ___ sie möchte in Wien studieren.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "denn",
-          "translation_pl": "Anna chodzi na kurs niemieckiego, bo chce studiować w Wiedniu.",
-          "card_refs": [
-           "c4"
-          ],
-          "feedback_pl": "möchte stoi zaraz po podmiocie (2. pozycja), więc pasuje denn.",
-          "audio_text": "Anna besucht einen Deutschkurs, denn sie möchte in Wien studieren."
-         },
-         {
-          "id": 3,
-          "sentence": "Ich bin sehr zufrieden, ___ ich die Prüfung geschafft habe.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Jestem bardzo zadowolony, bo zdałem egzamin.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "habe na samym końcu: to szyk po weil.",
-          "audio_text": "Ich bin sehr zufrieden, weil ich die Prüfung geschafft habe."
-         },
-         {
-          "id": 4,
-          "sentence": "Wir lernen jeden Abend, ___ der Test ist schon am Montag.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "denn",
-          "translation_pl": "Uczymy się każdego wieczoru, bo test jest już w poniedziałek.",
-          "card_refs": [
-           "c4"
-          ],
-          "feedback_pl": "ist stoi na 2. pozycji, zaraz po der Test: to szyk po denn.",
-          "audio_text": "Wir lernen jeden Abend, denn der Test ist schon am Montag."
-         },
-         {
-          "id": 5,
-          "sentence": "Tom jobbt in einer Kneipe, ___ er Geld für das Studium braucht.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Tom dorabia w knajpie, bo potrzebuje pieniędzy na studia.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "braucht na końcu: to szyk po weil.",
-          "audio_text": "Tom jobbt in einer Kneipe, weil er Geld für das Studium braucht."
-         },
-         {
-          "id": 6,
-          "sentence": "Ich kann heute nicht kommen, ___ ich muss lernen.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "denn",
-          "translation_pl": "Nie mogę dziś przyjść, bo muszę się uczyć.",
-          "card_refs": [
-           "c4"
-          ],
-          "feedback_pl": "muss stoi zaraz po ich, na 2. pozycji: pasuje denn. Z weil byłoby: weil ich lernen muss.",
-          "audio_text": "Ich kann heute nicht kommen, denn ich muss lernen."
-         },
-         {
-          "id": 7,
-          "sentence": "Sie macht eine Weiterbildung, ___ sie mehr Geld verdienen möchte.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Ona robi kurs doskonalący, bo chce więcej zarabiać.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "möchte stoi na samym końcu: to szyk po weil.",
-          "audio_text": "Sie macht eine Weiterbildung, weil sie mehr Geld verdienen möchte."
-         },
-         {
-          "id": 8,
-          "sentence": "Ich habe das Zeugnis nicht, ___ ich es verloren habe.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Nie mam świadectwa, bo je zgubiłem.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "Perfekt w zdaniu z weil: habe na samym końcu, za verloren.",
-          "audio_text": "Ich habe das Zeugnis nicht, weil ich es verloren habe."
-         },
-         {
-          "id": 9,
-          "sentence": "Mein Bruder geht ins Ausland, ___ er hat dort eine Stelle gefunden.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "denn",
-          "translation_pl": "Mój brat wyjeżdża za granicę, bo znalazł tam pracę.",
-          "card_refs": [
-           "c4"
-          ],
-          "feedback_pl": "hat stoi na 2. pozycji, zaraz po er: szyk po denn.",
-          "audio_text": "Mein Bruder geht ins Ausland, denn er hat dort eine Stelle gefunden."
-         },
-         {
-          "id": 10,
-          "sentence": "Ich war beim Vorstellungsgespräch nervös, ___ ich wenig geschlafen habe.",
-          "options": [
-           "weil",
-           "denn"
-          ],
-          "answer": "weil",
-          "translation_pl": "Na rozmowie kwalifikacyjnej byłem zdenerwowany, bo mało spałem.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "habe na samym końcu: to szyk po weil.",
-          "audio_text": "Ich war beim Vorstellungsgespräch nervös, weil ich wenig geschlafen habe."
-         }
-        ]
-       },
-       {
-        "id": "e2",
         "catalog_id": "G5",
         "type": "sentence_builder",
         "tier": 2,
@@ -22529,6 +22617,140 @@ window.LEKCJE = {
           ],
           "feedback_pl": "Perfekt z sein: ist na samym końcu, za gefahren.",
           "audio_text": "Weil sie nach Berlin gefahren ist."
+         }
+        ]
+       },
+       {
+        "id": "e2",
+        "catalog_id": "G10",
+        "type": "answer_by_model",
+        "tier": 4,
+        "title": "Warum? Weil…",
+        "instruction": {
+         "pl": "Odpowiedz na pytanie zdaniem z weil, tak jak we wzorze.",
+         "de": "Antworte mit weil wie im Beispiel."
+        },
+        "estimated_minutes": 5,
+        "wrapper": null,
+        "model": {
+         "question": "Warum lernst du Deutsch?",
+         "cue": "Ich will in Berlin arbeiten.",
+         "answer": "Weil ich in Berlin arbeiten will."
+        },
+        "items": [
+         {
+          "id": 1,
+          "question": "Warum kommst du nicht?",
+          "cue": "Ich bin krank.",
+          "answer": "Weil ich krank bin.",
+          "accepted": [
+           "Weil ich krank bin.",
+           "Ich komme nicht, weil ich krank bin.",
+           "Weil ich krank bin, komme ich nicht."
+          ],
+          "translation_pl": "Dlaczego nie przyjdziesz?",
+          "feedback_pl": "Po weil odmieniony czasownik (bin) idzie na koniec.",
+          "card_refs": [
+           "c2",
+           "c4"
+          ],
+          "audio_text": "Weil ich krank bin."
+         },
+         {
+          "id": 2,
+          "question": "Warum fährt Anna mit dem Bus?",
+          "cue": "Sie hat kein Auto.",
+          "answer": "Weil sie kein Auto hat.",
+          "accepted": [
+           "Weil sie kein Auto hat.",
+           "Anna fährt mit dem Bus, weil sie kein Auto hat.",
+           "Sie fährt mit dem Bus, weil sie kein Auto hat.",
+           "Weil Anna kein Auto hat.",
+           "Weil sie kein Auto hat, fährt Anna mit dem Bus.",
+           "Weil Anna kein Auto hat, fährt sie mit dem Bus."
+          ],
+          "translation_pl": "Dlaczego Anna jeździ autobusem?",
+          "feedback_pl": "Po weil odmieniony czasownik (hat) idzie na koniec.",
+          "card_refs": [
+           "c2",
+           "c4"
+          ],
+          "audio_text": "Weil sie kein Auto hat."
+         },
+         {
+          "id": 3,
+          "question": "Warum gehst du schon?",
+          "cue": "Ich muss früh aufstehen.",
+          "answer": "Weil ich früh aufstehen muss.",
+          "accepted": [
+           "Weil ich früh aufstehen muss.",
+           "Ich gehe schon, weil ich früh aufstehen muss.",
+           "Weil ich früh aufstehen muss, gehe ich schon."
+          ],
+          "translation_pl": "Dlaczego już idziesz?",
+          "feedback_pl": "Dwa czasowniki: odmieniony (muss) stoi na samym końcu, za bezokolicznikiem.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil ich früh aufstehen muss."
+         },
+         {
+          "id": 4,
+          "question": "Warum zieht ihr um?",
+          "cue": "Die Wohnung ist zu klein.",
+          "answer": "Weil die Wohnung zu klein ist.",
+          "accepted": [
+           "Weil die Wohnung zu klein ist.",
+           "Wir ziehen um, weil die Wohnung zu klein ist.",
+           "Weil die Wohnung zu klein ist, ziehen wir um."
+          ],
+          "translation_pl": "Dlaczego się przeprowadzacie?",
+          "feedback_pl": "Po weil odmieniony czasownik (ist) idzie na koniec.",
+          "card_refs": [
+           "c2",
+           "c4"
+          ],
+          "audio_text": "Weil die Wohnung zu klein ist."
+         },
+         {
+          "id": 5,
+          "question": "Warum ist Tom müde?",
+          "cue": "Er hat schlecht geschlafen.",
+          "answer": "Weil er schlecht geschlafen hat.",
+          "accepted": [
+           "Weil er schlecht geschlafen hat.",
+           "Tom ist müde, weil er schlecht geschlafen hat.",
+           "Er ist müde, weil er schlecht geschlafen hat.",
+           "Weil Tom schlecht geschlafen hat.",
+           "Weil er schlecht geschlafen hat, ist Tom müde.",
+           "Weil Tom schlecht geschlafen hat, ist er müde."
+          ],
+          "translation_pl": "Dlaczego Tom jest zmęczony?",
+          "feedback_pl": "W Perfekcie na samym końcu stoi haben albo sein: geschlafen hat.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil er schlecht geschlafen hat."
+         },
+         {
+          "id": 6,
+          "question": "Warum machst du den Kurs?",
+          "cue": "Ich möchte besser Deutsch sprechen.",
+          "answer": "Weil ich besser Deutsch sprechen möchte.",
+          "accepted": [
+           "Weil ich besser Deutsch sprechen möchte.",
+           "Ich mache den Kurs, weil ich besser Deutsch sprechen möchte.",
+           "Weil ich Deutsch besser sprechen möchte.",
+           "Ich mache den Kurs, weil ich Deutsch besser sprechen möchte.",
+           "Ich mache ihn, weil ich besser Deutsch sprechen möchte.",
+           "Weil ich besser Deutsch sprechen möchte, mache ich den Kurs."
+          ],
+          "translation_pl": "Dlaczego robisz ten kurs?",
+          "feedback_pl": "Dwa czasowniki: odmieniony (möchte) stoi na samym końcu.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil ich besser Deutsch sprechen möchte."
          }
         ]
        }
@@ -26548,181 +26770,150 @@ window.LEKCJE = {
        },
        {
         "id": "e2",
-        "catalog_id": "G7",
-        "type": "gap_fill",
-        "tier": 3,
-        "title": "Wpisz formę",
+        "catalog_id": "G10",
+        "type": "answer_by_model",
+        "tier": 4,
+        "title": "Porównaj według wzoru",
         "instruction": {
-         "pl": "Wpisz słowo z nawiasu: formę podstawową, stopień wyższy albo najwyższy.",
-         "de": "Schreib die richtige Form."
+         "pl": "Odpowiedz całym zdaniem z als, tak jak we wzorze.",
+         "de": "Antworte mit als wie im Beispiel."
         },
-        "estimated_minutes": 4,
+        "estimated_minutes": 5,
         "wrapper": null,
+        "model": {
+         "question": "Was ist billiger: der Bus oder der Zug?",
+         "cue": "der Bus",
+         "answer": "Der Bus ist billiger als der Zug."
+        },
         "items": [
          {
           "id": 1,
-          "sentence": "Das Handy ist so ___ wie der Laptop.",
-          "base_form": "teuer",
-          "answer": "teuer",
+          "question": "Was ist schneller: die Bahn oder der Bus?",
+          "cue": "die Bahn",
+          "answer": "Die Bahn ist schneller als der Bus.",
           "accepted": [
-           "teuer"
+           "Die Bahn ist schneller als der Bus."
           ],
-          "translation_pl": "Telefon jest tak drogi jak laptop.",
+          "translation_pl": "Co jest szybsze: kolej czy autobus?",
+          "feedback_pl": "Rzeczy się różnią → stopień wyższy + als: schneller als.",
           "card_refs": [
-           "c3"
+           "c2"
           ],
-          "feedback_pl": "so … wie → forma podstawowa: so teuer wie.",
-          "audio_text": "Das Handy ist so teuer wie der Laptop."
+          "audio_text": "Die Bahn ist schneller als der Bus."
          },
          {
           "id": 2,
-          "sentence": "Online ist das Ticket ___ als am Schalter.",
-          "base_form": "günstig",
-          "answer": "günstiger",
+          "question": "Was ist teurer: das Handy oder der Laptop?",
+          "cue": "der Laptop",
+          "answer": "Der Laptop ist teurer als das Handy.",
           "accepted": [
-           "günstiger"
+           "Der Laptop ist teurer als das Handy."
           ],
-          "translation_pl": "Online bilet jest tańszy niż w kasie.",
+          "translation_pl": "Co jest droższe: telefon czy laptop?",
+          "feedback_pl": "Stopień wyższy + als: teurer als.",
           "card_refs": [
            "c2"
           ],
-          "feedback_pl": "als → stopień wyższy: günstiger als.",
-          "audio_text": "Online ist das Ticket günstiger als am Schalter."
+          "audio_text": "Der Laptop ist teurer als das Handy."
          },
          {
           "id": 3,
-          "sentence": "Ich zahle ___ mit Karte als bar.",
-          "base_form": "gern",
-          "answer": "lieber",
+          "question": "Wer ist älter: Anna oder Tom?",
+          "cue": "Tom",
+          "answer": "Tom ist älter als Anna.",
           "accepted": [
-           "lieber"
+           "Tom ist älter als Anna."
           ],
-          "translation_pl": "Wolę płacić kartą niż gotówką.",
+          "translation_pl": "Kto jest starszy: Anna czy Tom?",
+          "feedback_pl": "Stopień wyższy + als: älter als.",
           "card_refs": [
-           "c4"
+           "c2"
           ],
-          "feedback_pl": "gern → lieber (wolę).",
-          "audio_text": "Ich zahle lieber mit Karte als bar."
+          "audio_text": "Tom ist älter als Anna."
          },
          {
           "id": 4,
-          "sentence": "Am ___ zahle ich mit dem Handy.",
-          "base_form": "gern",
-          "answer": "liebsten",
+          "question": "Was ist größer: die Küche oder das Bad?",
+          "cue": "die Küche",
+          "answer": "Die Küche ist größer als das Bad.",
           "accepted": [
-           "liebsten"
+           "Die Küche ist größer als das Bad."
           ],
-          "translation_pl": "Najchętniej płacę telefonem.",
+          "translation_pl": "Co jest większe: kuchnia czy łazienka?",
+          "feedback_pl": "Stopień wyższy + als: größer als.",
           "card_refs": [
-           "c4"
+           "c2"
           ],
-          "feedback_pl": "gern → am liebsten (najchętniej).",
-          "audio_text": "Am liebsten zahle ich mit dem Handy."
+          "audio_text": "Die Küche ist größer als das Bad."
          },
          {
           "id": 5,
-          "sentence": "Der Bus ist nicht so ___ wie der Zug.",
-          "base_form": "schnell",
-          "answer": "schnell",
+          "question": "Was ist besser: das Hotel oder die Ferienwohnung?",
+          "cue": "die Ferienwohnung",
+          "answer": "Die Ferienwohnung ist besser als das Hotel.",
           "accepted": [
-           "schnell"
+           "Die Ferienwohnung ist besser als das Hotel."
           ],
-          "translation_pl": "Autobus nie jest tak szybki jak pociąg.",
+          "translation_pl": "Co jest lepsze: hotel czy mieszkanie wakacyjne?",
+          "feedback_pl": "Stopień wyższy + als: besser als.",
           "card_refs": [
-           "c3"
+           "c2"
           ],
-          "feedback_pl": "nicht so … wie → forma podstawowa.",
-          "audio_text": "Der Bus ist nicht so schnell wie der Zug."
+          "audio_text": "Die Ferienwohnung ist besser als das Hotel."
          },
          {
           "id": 6,
-          "sentence": "Meine Schwester ist zwei Jahre ___ als ich.",
-          "base_form": "jung",
-          "answer": "jünger",
+          "question": "Was trinkst du lieber: Tee oder Kaffee?",
+          "cue": "Tee",
+          "answer": "Ich trinke lieber Tee als Kaffee.",
           "accepted": [
-           "jünger"
+           "Ich trinke lieber Tee als Kaffee.",
+           "Ich trinke Tee lieber als Kaffee.",
+           "Tee trinke ich lieber als Kaffee."
           ],
-          "translation_pl": "Moja siostra jest o dwa lata młodsza ode mnie.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "als → stopień wyższy: jung → jünger, z przegłosem.",
-          "audio_text": "Meine Schwester ist zwei Jahre jünger als ich."
-         },
-         {
-          "id": 7,
-          "sentence": "Die Jacke ist genauso ___ wie die Schuhe.",
-          "base_form": "billig",
-          "answer": "billig",
-          "accepted": [
-           "billig"
-          ],
-          "translation_pl": "Kurtka jest tak samo tania jak buty.",
-          "card_refs": [
-           "c3"
-          ],
-          "feedback_pl": "genauso … wie → forma podstawowa.",
-          "audio_text": "Die Jacke ist genauso billig wie die Schuhe."
-         },
-         {
-          "id": 8,
-          "sentence": "Das Essen in der Kantine ist ___ als im Restaurant.",
-          "base_form": "billig",
-          "answer": "billiger",
-          "accepted": [
-           "billiger"
-          ],
-          "translation_pl": "Jedzenie w stołówce jest tańsze niż w restauracji.",
-          "card_refs": [
-           "c2"
-          ],
-          "feedback_pl": "als → stopień wyższy: billiger als.",
-          "audio_text": "Das Essen in der Kantine ist billiger als im Restaurant."
-         },
-         {
-          "id": 9,
-          "sentence": "Ich trinke ___ Tee als Kaffee.",
-          "base_form": "gern",
-          "answer": "lieber",
-          "accepted": [
-           "lieber"
-          ],
-          "translation_pl": "Wolę pić herbatę niż kawę.",
+          "translation_pl": "Co wolisz pić: herbatę czy kawę?",
+          "feedback_pl": "Wolisz → lieber … als: lieber Tee als Kaffee.",
           "card_refs": [
            "c4"
           ],
-          "feedback_pl": "gern → lieber … als.",
           "audio_text": "Ich trinke lieber Tee als Kaffee."
          },
          {
-          "id": 10,
-          "sentence": "Was isst du am ___?",
-          "base_form": "gern",
-          "answer": "liebsten",
+          "id": 7,
+          "question": "Wie zahlst du lieber: mit Karte oder bar?",
+          "cue": "mit Karte",
+          "answer": "Ich zahle lieber mit Karte als bar.",
           "accepted": [
-           "liebsten"
+           "Ich zahle lieber mit Karte als bar.",
+           "Mit Karte zahle ich lieber als bar.",
+           "Ich zahle mit Karte lieber als bar."
           ],
-          "translation_pl": "Co najchętniej jesz?",
+          "translation_pl": "Jak wolisz płacić: kartą czy gotówką?",
+          "feedback_pl": "Wolisz → lieber … als: lieber mit Karte als bar.",
           "card_refs": [
            "c4"
           ],
-          "feedback_pl": "gern → am liebsten.",
-          "audio_text": "Was isst du am liebsten?"
+          "audio_text": "Ich zahle lieber mit Karte als bar."
          },
          {
-          "id": 11,
-          "sentence": "In der Stadt sind die Wohnungen ___ als auf dem Land.",
-          "base_form": "teuer",
-          "answer": "teurer",
+          "id": 8,
+          "question": "Wo arbeitest du lieber: im Büro oder zu Hause?",
+          "cue": "zu Hause",
+          "answer": "Ich arbeite lieber zu Hause als im Büro.",
           "accepted": [
-           "teurer"
+           "Ich arbeite lieber zu Hause als im Büro.",
+           "Ich arbeite zu Hause lieber als im Büro.",
+           "Ich arbeite lieber zuhause als im Büro.",
+           "Ich arbeite zuhause lieber als im Büro.",
+           "Zu Hause arbeite ich lieber als im Büro.",
+           "Zuhause arbeite ich lieber als im Büro."
           ],
-          "translation_pl": "W mieście mieszkania są droższe niż na wsi.",
+          "translation_pl": "Gdzie wolisz pracować: w biurze czy w domu?",
+          "feedback_pl": "Wolisz → lieber … als: lieber zu Hause als im Büro.",
           "card_refs": [
-           "c2"
+           "c4"
           ],
-          "feedback_pl": "als → stopień wyższy: teuer → teurer.",
-          "audio_text": "In der Stadt sind die Wohnungen teurer als auf dem Land."
+          "audio_text": "Ich arbeite lieber zu Hause als im Büro."
          }
         ]
        }
@@ -27111,198 +27302,216 @@ window.LEKCJE = {
        },
        {
         "id": "e2",
-        "hide_translation_pl": true,
-        "catalog_id": "G2",
-        "type": "choose_form",
+        "catalog_id": "G4",
+        "type": "case_chooser",
         "tier": 1,
         "title": "Celownik czy biernik?",
         "instruction": {
-         "pl": "Wybierz rodzajnik, który pasuje do zdania.",
-         "de": "Welcher Artikel passt?"
+         "pl": "Wybierz rodzajnik. Zapytaj: gdzie czy dokąd?",
+         "de": "Wähle den Artikel. Frag: Wo oder wohin?"
         },
         "estimated_minutes": 4,
         "wrapper": null,
+        "hide_translation_pl": true,
         "items": [
          {
           "id": 1,
+          "noun": "die Brücke",
           "sentence": "Fahren Sie über ___ Brücke.",
           "options": [
+           "der",
            "die",
-           "der"
+           "den"
           ],
           "answer": "die",
+          "hint_pl": "jedziesz przez most – ruch: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "Proszę przejechać przez most.",
+          "feedback_pl": "Ruch przez most → biernik: über die Brücke.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "Ruch przez most → biernik: über die Brücke.",
           "audio_text": "Fahren Sie über die Brücke."
          },
          {
           "id": 2,
+          "noun": "das Café",
           "sentence": "Die Apotheke ist zwischen der Bank und ___ Café.",
           "options": [
-           "dem",
-           "das"
+           "das",
+           "den",
+           "dem"
           ],
           "answer": "dem",
+          "hint_pl": "apteka gdzieś jest: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Apteka jest między bankiem a kawiarnią.",
+          "feedback_pl": "Gdzie jest? → celownik: das Café → dem Café.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "Gdzie jest? → celownik: das Café → dem Café.",
           "audio_text": "Die Apotheke ist zwischen der Bank und dem Café."
          },
          {
           "id": 3,
+          "noun": "das Kino",
           "sentence": "Wir treffen uns um acht vor ___ Kino.",
           "options": [
            "dem",
-           "das"
+           "das",
+           "den"
           ],
           "answer": "dem",
+          "hint_pl": "spotykamy się w jednym miejscu: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Spotykamy się o ósmej przed kinem.",
+          "feedback_pl": "Gdzie się spotykamy? → celownik: vor dem Kino.",
           "card_refs": [
            "c2"
           ],
-          "feedback_pl": "Gdzie się spotykamy? → celownik: vor dem Kino.",
           "audio_text": "Wir treffen uns um acht vor dem Kino."
          },
          {
           "id": 4,
+          "noun": "der Markt",
           "sentence": "Am Samstag gehe ich auf ___ Markt.",
           "options": [
-           "den",
-           "dem"
+           "dem",
+           "der",
+           "den"
           ],
           "answer": "den",
+          "hint_pl": "idę dokądś – ruch: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "W sobotę idę na targ.",
+          "feedback_pl": "Dokąd idę? → biernik: der Markt → den Markt.",
           "card_refs": [
            "c1"
           ],
-          "feedback_pl": "Dokąd idę? → biernik: der Markt → den Markt.",
           "audio_text": "Am Samstag gehe ich auf den Markt."
          },
          {
           "id": 5,
+          "noun": "die Haltestelle",
           "sentence": "Ich warte an ___ Haltestelle.",
           "options": [
+           "die",
            "der",
-           "die"
+           "dem"
           ],
           "answer": "der",
+          "hint_pl": "czekam w jednym miejscu: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Czekam na przystanku.",
+          "feedback_pl": "Gdzie czekam? → celownik: die Haltestelle → der Haltestelle.",
           "card_refs": [
            "c2"
           ],
-          "feedback_pl": "Gdzie czekam? → celownik: die Haltestelle → der Haltestelle.",
           "audio_text": "Ich warte an der Haltestelle."
          },
          {
           "id": 6,
+          "noun": "der See",
           "sentence": "Am Sonntag fahren wir an ___ See.",
           "options": [
            "den",
-           "dem"
+           "dem",
+           "der"
           ],
           "answer": "den",
+          "hint_pl": "jedziemy dokądś – ruch: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "W niedzielę jedziemy nad jezioro.",
+          "feedback_pl": "Dokąd jedziemy? → biernik: an den See.",
           "card_refs": [
            "c2",
            "c4"
           ],
-          "feedback_pl": "Dokąd jedziemy? → biernik: an den See.",
           "audio_text": "Am Sonntag fahren wir an den See."
          },
          {
           "id": 7,
+          "noun": "der Supermarkt",
           "sentence": "Der Parkplatz ist hinter ___ Supermarkt.",
           "options": [
-           "dem",
-           "den"
+           "den",
+           "der",
+           "dem"
           ],
           "answer": "dem",
+          "hint_pl": "parking gdzieś jest: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Parking jest za supermarketem.",
+          "feedback_pl": "Gdzie jest? → celownik: hinter dem Supermarkt.",
           "card_refs": [
            "c2"
           ],
-          "feedback_pl": "Gdzie jest? → celownik: hinter dem Supermarkt.",
           "audio_text": "Der Parkplatz ist hinter dem Supermarkt."
          },
          {
           "id": 8,
+          "noun": "die Bäckerei",
           "sentence": "Über ___ Bäckerei wohnt mein Kollege.",
           "options": [
+           "die",
            "der",
-           "die"
+           "den"
           ],
           "answer": "der",
+          "hint_pl": "kolega gdzieś mieszka: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Nad piekarnią mieszka mój kolega.",
+          "feedback_pl": "Gdzie mieszka? → celownik: die Bäckerei → der Bäckerei.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "Gdzie mieszka? → celownik: die Bäckerei → der Bäckerei.",
           "audio_text": "Über der Bäckerei wohnt mein Kollege."
          },
          {
           "id": 9,
+          "noun": "das Rathaus",
           "sentence": "Die Post ist neben ___ Rathaus.",
           "options": [
+           "das",
            "dem",
-           "das"
+           "den"
           ],
           "answer": "dem",
+          "hint_pl": "poczta gdzieś jest: wo? (gdzie?) → celownik (Dativ)",
           "translation_pl": "Poczta jest obok ratusza.",
+          "feedback_pl": "Gdzie jest? → celownik: neben dem Rathaus.",
           "card_refs": [
            "c3"
           ],
-          "feedback_pl": "Gdzie jest? → celownik: neben dem Rathaus.",
           "audio_text": "Die Post ist neben dem Rathaus."
          },
          {
           "id": 10,
+          "noun": "das Hotel",
           "sentence": "Der Taxifahrer bringt uns direkt vor ___ Hotel.",
           "options": [
-           "das",
-           "dem"
+           "dem",
+           "den",
+           "das"
           ],
           "answer": "das",
+          "hint_pl": "zawozi nas dokądś – ruch: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "Taksówkarz zawozi nas pod sam hotel.",
-          "card_refs": [
-           "c2"
-          ],
           "feedback_pl": "Dokąd nas zawozi? → biernik: das Hotel zostaje das.",
+          "card_refs": [
+           "c1",
+           "c5"
+          ],
           "audio_text": "Der Taxifahrer bringt uns direkt vor das Hotel."
          },
          {
           "id": 11,
-          "sentence": "Am Abend sitzen wir ___ Fluss.",
-          "options": [
-           "am",
-           "an den"
-          ],
-          "answer": "am",
-          "translation_pl": "Wieczorem siedzimy nad rzeką.",
-          "card_refs": [
-           "c2",
-           "c4"
-          ],
-          "feedback_pl": "Gdzie siedzimy? → celownik: an dem → am Fluss.",
-          "audio_text": "Am Abend sitzen wir am Fluss."
-         },
-         {
-          "id": 12,
+          "noun": "das Haus",
           "sentence": "Fahren Sie bitte hinter ___ Haus, dort ist der Parkplatz.",
           "options": [
+           "dem",
            "das",
-           "dem"
+           "den"
           ],
           "answer": "das",
+          "hint_pl": "wjeżdżasz dokądś – ruch: wohin? (dokąd?) → biernik (Akkusativ)",
           "translation_pl": "Proszę wjechać za dom, tam jest parking.",
+          "feedback_pl": "Dokąd wjechać? → biernik: hinter das Haus.",
           "card_refs": [
            "c4"
           ],
-          "feedback_pl": "Dokąd wjechać? → biernik: hinter das Haus.",
           "audio_text": "Fahren Sie bitte hinter das Haus, dort ist der Parkplatz."
          }
         ]
@@ -28540,7 +28749,7 @@ window.LEKCJE = {
      "sub": "Boss level",
      "goal": "Po lekcji sprawdzisz, czy łączysz Perfekt, celownik, weil/dass i końcówki przymiotnika.",
      "can_do": "Umiesz powiedzieć, co zrobiłeś i dlaczego: Ich bin mit dem Zug gefahren, weil ich kein Auto habe.",
-     "min": 12,
+     "min": 16,
      "lesson": {
       "id": "powtorka-a2",
       "title": "Powtórka A2",
@@ -28551,7 +28760,7 @@ window.LEKCJE = {
        "mobile",
        "desktop"
       ],
-      "estimated_minutes": 12,
+      "estimated_minutes": 16,
       "theory_cards": [
        {
         "id": "c1",
@@ -29101,6 +29310,136 @@ window.LEKCJE = {
           ],
           "feedback_pl": "Biernik rodzaju męskiego po einen: -en → einen großen Balkon.",
           "audio_text": "Wir haben einen großen Balkon."
+         }
+        ]
+       },
+       {
+        "id": "e3",
+        "catalog_id": "G10",
+        "type": "answer_by_model",
+        "tier": 4,
+        "title": "Powtórka: Warum? Weil…",
+        "instruction": {
+         "pl": "Odpowiedz na pytanie zdaniem z weil, tak jak we wzorze.",
+         "de": "Antworte mit weil wie im Beispiel."
+        },
+        "estimated_minutes": 5,
+        "wrapper": "boss_level",
+        "model": {
+         "question": "Warum lernst du Deutsch?",
+         "cue": "Ich will in Wien arbeiten.",
+         "answer": "Weil ich in Wien arbeiten will."
+        },
+        "items": [
+         {
+          "id": 1,
+          "question": "Warum bist du müde?",
+          "cue": "Ich habe wenig geschlafen.",
+          "answer": "Weil ich wenig geschlafen habe.",
+          "accepted": [
+           "Weil ich wenig geschlafen habe.",
+           "Ich bin müde, weil ich wenig geschlafen habe.",
+           "Weil ich wenig geschlafen habe, bin ich müde."
+          ],
+          "translation_pl": "Dlaczego jesteś zmęczony?",
+          "feedback_pl": "Po weil odmieniony czasownik na końcu: geschlafen habe.",
+          "card_refs": [
+           "c3",
+           "c1"
+          ],
+          "audio_text": "Weil ich wenig geschlafen habe."
+         },
+         {
+          "id": 2,
+          "question": "Warum fährst du mit dem Bus?",
+          "cue": "Ich habe kein Auto.",
+          "answer": "Weil ich kein Auto habe.",
+          "accepted": [
+           "Weil ich kein Auto habe.",
+           "Ich fahre mit dem Bus, weil ich kein Auto habe.",
+           "Weil ich kein Auto habe, fahre ich mit dem Bus."
+          ],
+          "translation_pl": "Dlaczego jeździsz autobusem?",
+          "feedback_pl": "Po weil odmieniony czasownik (habe) stoi na końcu.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil ich kein Auto habe."
+         },
+         {
+          "id": 3,
+          "question": "Warum gehst du zum Arzt?",
+          "cue": "Ich bin krank.",
+          "answer": "Weil ich krank bin.",
+          "accepted": [
+           "Weil ich krank bin.",
+           "Ich gehe zum Arzt, weil ich krank bin.",
+           "Weil ich krank bin, gehe ich zum Arzt."
+          ],
+          "translation_pl": "Dlaczego idziesz do lekarza?",
+          "feedback_pl": "Po weil odmieniony czasownik (bin) stoi na końcu.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil ich krank bin."
+         },
+         {
+          "id": 4,
+          "question": "Warum ist Anna nicht da?",
+          "cue": "Sie ist nach Wien gefahren.",
+          "answer": "Weil sie nach Wien gefahren ist.",
+          "accepted": [
+           "Weil sie nach Wien gefahren ist.",
+           "Anna ist nicht da, weil sie nach Wien gefahren ist.",
+           "Sie ist nicht da, weil sie nach Wien gefahren ist.",
+           "Weil Anna nach Wien gefahren ist.",
+           "Weil sie nach Wien gefahren ist, ist Anna nicht da.",
+           "Weil Anna nach Wien gefahren ist, ist sie nicht da."
+          ],
+          "translation_pl": "Dlaczego Anny nie ma?",
+          "feedback_pl": "Perfekt z sein po weil: gefahren ist na końcu.",
+          "card_refs": [
+           "c3",
+           "c1"
+          ],
+          "audio_text": "Weil sie nach Wien gefahren ist."
+         },
+         {
+          "id": 5,
+          "question": "Warum zieht ihr um?",
+          "cue": "Wir brauchen ein Kinderzimmer.",
+          "answer": "Weil wir ein Kinderzimmer brauchen.",
+          "accepted": [
+           "Weil wir ein Kinderzimmer brauchen.",
+           "Wir ziehen um, weil wir ein Kinderzimmer brauchen.",
+           "Weil wir ein Kinderzimmer brauchen, ziehen wir um."
+          ],
+          "translation_pl": "Dlaczego się przeprowadzacie?",
+          "feedback_pl": "Po weil odmieniony czasownik (brauchen) stoi na końcu.",
+          "card_refs": [
+           "c3"
+          ],
+          "audio_text": "Weil wir ein Kinderzimmer brauchen."
+         },
+         {
+          "id": 6,
+          "question": "Warum rufst du den Vermieter an?",
+          "cue": "Der neue Kühlschrank ist kaputt.",
+          "answer": "Weil der neue Kühlschrank kaputt ist.",
+          "accepted": [
+           "Weil der neue Kühlschrank kaputt ist.",
+           "Ich rufe den Vermieter an, weil der neue Kühlschrank kaputt ist.",
+           "Ich rufe ihn an, weil der neue Kühlschrank kaputt ist.",
+           "Weil der neue Kühlschrank kaputt ist, rufe ich den Vermieter an.",
+           "Weil der neue Kühlschrank kaputt ist, rufe ich ihn an."
+          ],
+          "translation_pl": "Dlaczego dzwonisz do właściciela mieszkania?",
+          "feedback_pl": "Po weil odmieniony czasownik (ist) stoi na końcu.",
+          "card_refs": [
+           "c3",
+           "c4"
+          ],
+          "audio_text": "Weil der neue Kühlschrank kaputt ist."
          }
         ]
        }
