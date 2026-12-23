@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="Heft">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Darmowe lekcje gramatyki i fiszki do nauki niemieckiego dla Polaków, od A1 do B2.">
+<meta name="description" content="Darmowe lekcje gramatyki i fiszki do nauki niemieckiego dla Polaków, od A1 do C1.">
 <title>Heft · Nauka niemieckiego dla efektów, nie streaku</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -364,16 +364,19 @@ a.btn,a.tab,a.more{text-decoration:none;color:inherit}
 .fhint{position:absolute;bottom:18px;left:0;right:0}
 .speak{position:absolute;top:8px;right:8px}
 .word{font:800 clamp(30px,8vw,40px)/1.15 var(--fz-font-display);letter-spacing:-.5px;overflow-wrap:anywhere}
+.word.long{font-size:25px}
 .forms{font:500 15px/1.4 var(--fz-font-body);color:var(--fz-color-text-secondary)}
 .plr{display:flex;align-items:baseline;justify-content:center;gap:8px;font:700 17px var(--fz-font-body)}
 .fdiv{display:block;width:min(220px,70%);height:2px;background:var(--fz-color-border-subtle);margin:4px 0}
 .exs{font:400 17px/1.45 var(--fz-font-body);color:var(--fz-color-text-secondary)}
+.exs b{font-weight:700;color:var(--fz-color-text)}
 .fpl{font:500 13px var(--fz-font-body);color:var(--fz-color-text-tertiary)}
 .foot.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (min-width:900px){
   .lesson .foot.answers{display:flex}
   .lesson .foot.answers .btn{min-width:160px}
   .word{font-size:56px}
+  .word.long{font-size:44px}
   .stage{min-height:420px}
 }
 @media (max-width:899px){.sgrid{display:flex;flex-direction:column}}
@@ -696,7 +699,7 @@ addEventListener("resize",()=>{const p=document.getElementById("ppath");if(p)bin
 function vHome(){const ts=levelTopics(),passed=ts.reduce((n,t)=>n+t.lessons.filter(x=>prog(x.lesson.id).status==="pass").length,0),c=contInfo(),f=fiszkiStats();
   return `<section class="screen browse">${hdr("start")}<div class="body top"><div class="khome"><div><h1 class="t1">Cześć! Co dziś ćwiczymy?</h1><p class="muted" style="margin:6px 0 0">${c?`Dokończ ${esc(c.t.title)} (ok. ${minutesLeft(c.x,c.p.pos)} min) albo wybierz coś nowego.`:"Wybierz sekcję i zaczynamy."}</p>${rhythm()}</div>${`<div class="kwrap">${accChip()}${accPop()}</div>`}</div>${c?contCard(c):""}${pathPanel()}
   <div class="home-sec"><div class="card scard"><div class="row"><span class="ic">${I("school")}</span><div><div class="cap brand">Gramatyka</div><h2 class="t1">Lekcje</h2></div></div><p class="muted">Krótka teoria na kartach, potem ćwiczenia. Jedna lekcja to ok. 10 minut.</p><div class="chips"><span class="chip">${lvChip(S.level)}</span><span class="chip">${ts.length} ${plural(ts.length,"temat","tematy","tematów")}</span><span class="chip">${passed} ${plural(passed,"zaliczona","zaliczone","zaliczonych")}</span></div><a class="btn primary" href="#/sciezka">Otwórz Moją ścieżkę</a></div>
-  <div class="card scard"><div class="row"><span class="ic bank">${I("cards")}</span><div><div class="cap brand">Słownictwo</div><h2 class="t1">Bank słów</h2></div></div><p class="muted">Fiszki ze słówkami od A1 do B2. Nieznane słowa wracają, aż je zapamiętasz.</p><div class="chips"><span class="chip">${f.cards} ${plural(f.cards,"fiszka","fiszki","fiszek")}</span><span class="chip">${f.levels} ${plural(f.levels,"poziom","poziomy","poziomów")}</span></div><a class="btn primary" href="#/slowa">Ucz się słówek</a></div></div>
+  <div class="card scard"><div class="row"><span class="ic bank">${I("cards")}</span><div><div class="cap brand">Słownictwo</div><h2 class="t1">Bank słów</h2></div></div><p class="muted">Fiszki ze słówkami od A1 do C1. Nieznane słowa wracają, aż je zapamiętasz.</p><div class="chips"><span class="chip">${f.cards} ${plural(f.cards,"fiszka","fiszki","fiszek")}</span><span class="chip">${f.levels} ${plural(f.levels,"poziom","poziomy","poziomów")}</span></div><a class="btn primary" href="#/slowa">Ucz się słówek</a></div></div>
   ${legal()}</div></section>`}
 function vPath(){
   if(D)return vSplit();
@@ -892,13 +895,15 @@ function startStudy(l,x,ids){const saved=getKnown(l.id,x.id),all=x.cards.map((_,
   S.st={lv:l,set:x,known,all,deck:shuffleR(ids),pos:0,flipped:false,seen:false,rk:0,rt:ids.length,done:false}}
 function saveKnown(st){try{localStorage.setItem(knownKey(st.lv.id,st.set.id),JSON.stringify([...st.known].map(i=>st.set.cards[i].de)))}catch(e){}afterChange()}
 function curCard(){const st=S.st;return st.set.cards[st.deck[st.pos]]}
-function spokenOf(c){const d=splitDe(c.de),w=(c.art?c.art+" ":"")+d.word;return c.ex?w+". "+c.ex:w}
+const mark=s=>esc(s).replace(/\*([^*]+)\*/g,"<b>$1</b>"); /* *…* w przykładzie = pogrubione wyrażenie */
+const longW=(c,t)=>c.ex_pl&&t.length>17?"long":""; /* fiszki z przykładem z przodu: długie hasło mniejszą czcionką */
+function spokenOf(c){const d=splitDe(c.de),w=(c.art?c.art+" ":"")+d.word;return c.ex?w+". "+c.ex.replace(/\*/g,""):w}
 function vStudy(){const st=S.st;if(st.done)return vRoundDone();
   const l=st.lv,x=st.set,c=curCard(),d=splitDe(c.de),n=st.deck.length,last=st.pos>=n-1,en=st.seen?"":"disabled";
   return `<section class="screen lesson"><header class="lbar"><button class="x" data-a="nav" data-v="/slowa/${l.id}" aria-label="Wróć do zestawów">${I("x")}</button>${bar(st.pos,n)}<b>${st.pos+1}/${n}</b></header><div class="body"><div class="studymeta"><span class="cap">${esc(l.name)} · Zestaw ${esc(x.id)}${D?": "+esc(x.title):""}</span><button class="chipbtn" data-a="reshuffle" ${last?"disabled":""}>Wylosuj inne słówko</button></div>
   <div class="stage"><div class="fc ${st.flipped?"flipped":""}" id="fc" data-a="flip" role="button" tabindex="0" aria-label="Odwróć fiszkę">
-  <div class="face front"><span class="cap lang">PL</span><div class="word">${esc(c.pl)}</div><span class="foot-n fhint">${D?"Kliknij albo naciśnij spację, aby odwrócić":"Dotknij, aby odwrócić"}</span></div>
-  <div class="face rev"><span class="cap lang">DE</span><button class="audio speak" data-a="say" data-v="${esc(spokenOf(c))}" aria-label="Posłuchaj">${I("vol")}</button><div class="word">${c.art?`<span class="art-${esc(c.art)}">${esc(c.art)}</span> `:""}${esc(d.word)}</div>${d.forms?`<div class="forms">${esc(d.forms)}</div>`:""}${c.plural?`<div class="plr"><small class="cap">l.mn.</small><span><span class="art-die">die</span> ${esc(c.plural)}</span></div>`:""}${c.ex?`<span class="fdiv"></span><div class="exs">${esc(c.ex)}</div>`:""}<div class="fpl">${esc(c.pl)}</div></div>
+  <div class="face front"><span class="cap lang">PL</span><div class="word ${longW(c,c.pl)}">${esc(c.pl)}</div>${c.pl_note?`<div class="forms">${esc(c.pl_note)}</div>`:""}${c.ex_pl?`<span class="fdiv"></span><div class="exs">${mark(c.ex_pl)}</div>`:""}<span class="foot-n fhint">${D?"Kliknij albo naciśnij spację, aby odwrócić":"Dotknij, aby odwrócić"}</span></div>
+  <div class="face rev"><span class="cap lang">DE</span><button class="audio speak" data-a="say" data-v="${esc(spokenOf(c))}" aria-label="Posłuchaj">${I("vol")}</button><div class="word ${longW(c,d.word)}">${c.art?`<span class="art-${esc(c.art)}">${esc(c.art)}</span> `:""}${esc(d.word)}</div>${d.forms?`<div class="forms">${esc(d.forms)}</div>`:""}${c.plural?`<div class="plr"><small class="cap">l.mn.</small><span><span class="art-die">die</span> ${esc(c.plural)}</span></div>`:""}${c.ex?`<span class="fdiv"></span><div class="exs">${mark(c.ex)}</div>`:""}<div class="fpl">${esc(c.pl)}</div></div>
   </div></div></div>
   <div class="foot answers"><span class="keys"><kbd>Spacja</kbd> odwróć · <kbd>←</kbd><kbd>→</kbd> odpowiedź · <kbd>S</kbd> wymowa</span><button class="btn" data-a="ans" data-v="0" ${en}>Jeszcze nie</button><button class="btn primary" data-a="ans" data-v="1" ${en}>Umiem</button></div></section>`}
 function vRoundDone(){const st=S.st,missing=st.all.filter(i=>!st.known.has(i)),m=missing.length;

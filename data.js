@@ -8376,6 +8376,7 @@ window.FISZKI = {
     {
      "id": "7",
      "title": "Nowe mieszkanie, nowe szczęście",
+     "img": "img/a2-2/7.png",
      "cards": [
       {
        "pl": "męczący; wyczerpujący",
@@ -8677,6 +8678,7 @@ window.FISZKI = {
     {
      "id": "8",
      "title": "Dzieciństwo – cyfrowe?",
+     "img": "img/a2-2/8.png",
      "cards": [
       {
        "pl": "zmieniać (się)",
@@ -8993,6 +8995,7 @@ window.FISZKI = {
     {
      "id": "9",
      "title": "Kochane pieniądze",
+     "img": "img/a2-2/9.png",
      "cards": [
       {
        "pl": "abonament; prenumerata",
@@ -9328,6 +9331,7 @@ window.FISZKI = {
     {
      "id": "10",
      "title": "Z punktu A do punktu B",
+     "img": "img/a2-2/10.png",
      "cards": [
       {
        "pl": "skręcać",
@@ -9625,6 +9629,7 @@ window.FISZKI = {
     {
      "id": "11",
      "title": "Połamania nóg!",
+     "img": "img/a2-2/11.png",
      "cards": [
       {
        "pl": "alergia",
@@ -9959,6 +9964,7 @@ window.FISZKI = {
     {
      "id": "12",
      "title": "Podróże",
+     "img": "img/a2-2/12.png",
      "cards": [
       {
        "pl": "przygoda",
@@ -10315,6 +10321,7 @@ window.FISZKI = {
     {
      "id": "1",
      "title": "Na nowym miejscu",
+     "img": "img/b1-1/1.png",
      "cards": [
       {
        "pl": "dostawca (np. prądu, usług telefonicznych); operator",
@@ -10642,6 +10649,7 @@ window.FISZKI = {
     {
      "id": "2",
      "title": "Pracować, żeby żyć",
+     "img": "img/b1-1/2.png",
      "cards": [
       {
        "pl": "jednak; aczkolwiek",
@@ -11026,6 +11034,7 @@ window.FISZKI = {
     {
      "id": "3",
      "title": "Przestrzeń do życia",
+     "img": "img/b1-1/3.png",
      "cards": [
       {
        "pl": "rozpraszać; odwracać uwagę",
@@ -11342,6 +11351,7 @@ window.FISZKI = {
     {
      "id": "4",
      "title": "Migracja",
+     "img": "img/b1-1/4.png",
      "cards": [
       {
        "pl": "aktualny; obecny",
@@ -11657,6 +11667,7 @@ window.FISZKI = {
     {
      "id": "5",
      "title": "Na zdrowie!",
+     "img": "img/b1-1/5.png",
      "cards": [
       {
        "pl": "chudnąć",
@@ -11986,6 +11997,7 @@ window.FISZKI = {
     {
      "id": "6",
      "title": "Kupować, kupować, kupować",
+     "img": "img/b1-1/6.png",
      "cards": [
       {
        "pl": "alternatywa",
@@ -12320,6 +12332,7 @@ window.FISZKI = {
     {
      "id": "7",
      "title": "Niemcy – druga ojczyzna?",
+     "img": "img/b1-2/7.png",
      "cards": [
       {
        "pl": "wysyłać (np. wniosek, list)",
@@ -12660,6 +12673,7 @@ window.FISZKI = {
     {
      "id": "8",
      "title": "Nowe miejsce pracy",
+     "img": "img/b1-2/8.png",
      "cards": [
       {
        "pl": "zależny (od kogoś, czegoś)",
@@ -13320,6 +13334,7 @@ window.FISZKI = {
     {
      "id": "9",
      "title": "Codzienność w biurze",
+     "img": "img/b1-2/9.png",
      "cards": [
       {
        "pl": "wyłączać (kręcąc, np. wodę, gaz, ogrzewanie)",
@@ -13592,6 +13607,7 @@ window.FISZKI = {
     {
      "id": "10",
      "title": "Zdrowe odżywianie",
+     "img": "img/b1-2/10.png",
      "cards": [
       {
        "pl": "chudnąć",
@@ -14034,6 +14050,7 @@ window.FISZKI = {
     {
      "id": "11",
      "title": "Dobrze ubezpieczeni!",
+     "img": "img/b1-2/11.png",
      "cards": [
       {
        "pl": "pokrywać (np. szkody); obejmować",
@@ -14547,6 +14564,7 @@ window.FISZKI = {
     {
      "id": "1",
      "title": "Nowy zawód",
+     "img": "img/b2-1/1.png",
      "cards": [
       {
        "pl": "(prawie) wszyscy",
@@ -14804,6 +14822,7 @@ window.FISZKI = {
     {
      "id": "2",
      "title": "U doradcy zawodowego",
+     "img": "img/b2-1/2.png",
      "cards": [
       {
        "pl": "(nie)zorganizowany",
@@ -15017,6 +15036,7 @@ window.FISZKI = {
     {
      "id": "3",
      "title": "W poszukiwaniu pracy",
+     "img": "img/b2-1/3.png",
      "cards": [
       {
        "pl": "przebieg pracy; tok pracy",
@@ -15250,6 +15270,7 @@ window.FISZKI = {
     {
      "id": "4",
      "title": "Oferty pracy i podania o pracę",
+     "img": "img/b2-1/4.png",
      "cards": [
       {
        "pl": "wymaganie; wymóg",
@@ -15438,6 +15459,7 @@ window.FISZKI = {
     {
      "id": "5",
      "title": "Rozmowa ze współpracownikami",
+     "img": "img/b2-1/5.png",
      "cards": [
       {
        "pl": "mydło antybakteryjne",
@@ -15645,6 +15667,7 @@ window.FISZKI = {
     {
      "id": "6",
      "title": "Kontakty z klientami",
+     "img": "img/b2-1/6.png",
      "cards": [
       {
        "pl": "być (nie)zadowolonym z",
@@ -15833,6 +15856,7 @@ window.FISZKI = {
     {
      "id": "7",
      "title": "Codzienność zawodowa w Niemczech",
+     "img": "img/b2-1/7.png",
      "cards": [
       {
        "pl": "odpowiedni; stosowny",
@@ -16038,6 +16062,7 @@ window.FISZKI = {
     {
      "id": "8",
      "title": "Dokumenty aplikacyjne",
+     "img": "img/b2-1/8.png",
      "cards": [
       {
        "pl": "od czasu do czasu",
@@ -16298,6 +16323,7 @@ window.FISZKI = {
     {
      "id": "9",
      "title": "Praca i rodzina",
+     "img": "img/b2-1/9.png",
      "cards": [
       {
        "pl": "40-godzinny tydzień pracy",
@@ -16496,6 +16522,7 @@ window.FISZKI = {
     {
      "id": "10",
      "title": "W podróży służbowej",
+     "img": "img/b2-2/10.png",
      "cards": [
       {
        "pl": "wyjazd (odjazd)",
@@ -16721,6 +16748,7 @@ window.FISZKI = {
     {
      "id": "11",
      "title": "Rozmowy handlowe i small talk",
+     "img": "img/b2-2/11.png",
      "cards": [
       {
        "pl": "odmowa; odwołanie",
@@ -16970,6 +16998,7 @@ window.FISZKI = {
     {
      "id": "12",
      "title": "Oferty i negocjacje",
+     "img": "img/b2-2/12.png",
      "cards": [
       {
        "pl": "z zakładu (koszty transportu ponosi kupujący)",
@@ -17165,6 +17194,7 @@ window.FISZKI = {
     {
      "id": "13",
      "title": "Zamawianie i płacenie",
+     "img": "img/b2-2/13.png",
      "cards": [
       {
        "pl": "(podzielone) przez",
@@ -17377,6 +17407,7 @@ window.FISZKI = {
     {
      "id": "14",
      "title": "Konflikty i reklamacje",
+     "img": "img/b2-2/14.png",
      "cards": [
       {
        "pl": "wymaganie; wymóg",
@@ -17569,6 +17600,7 @@ window.FISZKI = {
     {
      "id": "15",
      "title": "Planowanie spotkania",
+     "img": "img/b2-2/15.png",
      "cards": [
       {
        "pl": "porządek obrad; agenda",
@@ -17805,6 +17837,7 @@ window.FISZKI = {
     {
      "id": "16",
      "title": "Przepisy w miejscu pracy",
+     "img": "img/b2-2/16.png",
      "cards": [
       {
        "pl": "osłona; pokrywa",
@@ -18050,6 +18083,7 @@ window.FISZKI = {
     {
      "id": "17",
      "title": "Wszystko o umowie o pracę",
+     "img": "img/b2-2/17.png",
      "cards": [
       {
        "pl": "upływ okresu wypowiedzenia",
@@ -18284,6 +18318,1888 @@ window.FISZKI = {
        "pl": "praca tymczasowa (przez agencję)",
        "de": "Zeitarbeit",
        "art": "die"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "name": "C1",
+   "lessons": [
+    {
+     "id": "1",
+     "title": "Definiowanie pojęć",
+     "cards": [
+      {
+       "pl": "pojęcie, termin",
+       "ex_pl": "„Inflacja” to *pojęcie* z ekonomii.",
+       "de": "Begriff",
+       "art": "der",
+       "plural": "Begriffe",
+       "ex": "„Inflation“ ist ein *Begriff* aus der Wirtschaft."
+      },
+      {
+       "pl": "z definicji, zgodnie z definicją",
+       "ex_pl": "*Z definicji* pełnoletni jest ten, kto ukończył 18 lat.",
+       "de": "definitionsgemäß",
+       "ex": "*Definitionsgemäß* ist volljährig, wer das 18. Lebensjahr vollendet hat."
+      },
+      {
+       "pl": "mamy do czynienia z czymś",
+       "pl_note": "gdy mówimy, czym coś jest",
+       "ex_pl": "W przypadku tego tekstu *mamy do czynienia z* wywiadem.",
+       "de": "es handelt sich um (+ Akk.)",
+       "ex": "Bei diesem Text *handelt es sich um* ein Interview."
+      },
+      {
+       "pl": "w znaczeniu, w rozumieniu",
+       "ex_pl": "Słowa „praca” używa się tu *w znaczeniu* pracy zarobkowej.",
+       "de": "im Sinne von (+ Dat.)",
+       "ex": "Das Wort „Arbeit“ wird hier *im Sinne von* Erwerbsarbeit verwendet."
+      },
+      {
+       "pl": "klasa, gromada",
+       "pl_note": "w klasyfikacji, np. zwierząt",
+       "ex_pl": "Żaby należą do *gromady* płazów.",
+       "de": "Klasse",
+       "art": "die",
+       "plural": "Klassen",
+       "ex": "Frösche gehören zur *Klasse* der Amphibien."
+      },
+      {
+       "pl": "mówić o czymś",
+       "pl_note": "używać danego określenia",
+       "ex_pl": "Gdy ceny stale rosną, *mówi się o* inflacji.",
+       "de": "sprechen von (+ Dat.)",
+       "ex": "Wenn die Preise ständig steigen, *spricht man von* Inflation."
+      },
+      {
+       "pl": "co oznacza…?",
+       "ex_pl": "*Co oznacza* wyrażenie „praca zmianowa”?",
+       "de": "Was bedeutet …?",
+       "ex": "*Was bedeutet* der Ausdruck „Schichtarbeit“?"
+      },
+      {
+       "pl": "co rozumie się przez…?",
+       "ex_pl": "*Co rozumie się przez* zrównoważony rozwój?",
+       "de": "Was versteht man unter …? (+ Dat.)",
+       "ex": "*Was versteht man unter* nachhaltiger Entwicklung?"
+      },
+      {
+       "pl": "jak brzmi…?",
+       "ex_pl": "*Jak brzmi* pełna nazwa tej ustawy?",
+       "de": "Wie lautet …?",
+       "ex": "*Wie lautet* der vollständige Name dieses Gesetzes?"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "title": "Wprowadzenie do tematu",
+     "cards": [
+      {
+       "pl": "omawiać",
+       "pl_note": "o tekście, wykładzie",
+       "ex_pl": "Artykuł *omawia* przyczyny braku mieszkań.",
+       "de": "behandeln",
+       "ex": "Der Artikel *behandelt* die Ursachen des Wohnungsmangels."
+      },
+      {
+       "pl": "przedstawiać, wykładać",
+       "pl_note": "myśli, poglądy",
+       "ex_pl": "Chcę *przedstawić* swoje przemyślenia na temat pracy zdalnej.",
+       "de": "darlegen",
+       "ex": "Ich möchte meine Gedanken zum Thema Homeoffice *darlegen*."
+      },
+      {
+       "pl": "stawiać pytanie, podnosić kwestię",
+       "pl_note": "do dyskusji",
+       "ex_pl": "Autorka *stawia pytanie*, czy zakupy online szkodzą małym sklepom.",
+       "de": "eine Frage aufwerfen",
+       "ex": "Die Autorin *wirft die Frage auf*, ob Onlineshopping kleinen Geschäften schadet."
+      },
+      {
+       "pl": "przedstawiać coś w zarysie, dawać przegląd czegoś",
+       "ex_pl": "Na początku *przedstawię w zarysie* historię firmy.",
+       "de": "einen Überblick geben über (+ Akk.)",
+       "ex": "Am Anfang *gebe* ich *einen Überblick über* die Geschichte der Firma."
+      },
+      {
+       "pl": "chodzi o pytanie, czy…",
+       "ex_pl": "W tekście *chodzi o pytanie, czy* miasta powinny zakazać samochodów.",
+       "de": "es geht um die Frage, ob …",
+       "ex": "In dem Text *geht es um die Frage, ob* Städte Autos verbieten sollten."
+      },
+      {
+       "pl": "przedmiot, temat",
+       "pl_note": "rozmowy, badań",
+       "ex_pl": "*Przedmiotem* rozmowy była nowa umowa.",
+       "de": "Gegenstand",
+       "art": "der",
+       "plural": "Gegenstände",
+       "ex": "*Gegenstand* des Gesprächs war der neue Vertrag."
+      },
+      {
+       "pl": "być głównym punktem, skupiać uwagę",
+       "ex_pl": "*Głównym punktem* konferencji *jest* ochrona klimatu.",
+       "de": "im Fokus stehen",
+       "ex": "*Im Fokus* der Konferenz *steht* der Klimaschutz."
+      },
+      {
+       "pl": "być w centrum",
+       "ex_pl": "*W centrum* debaty *jest* pytanie, ile kosztuje opieka.",
+       "de": "im Mittelpunkt stehen",
+       "ex": "*Im Mittelpunkt* der Debatte *steht* die Frage, wie viel die Pflege kostet."
+      },
+      {
+       "pl": "być na pierwszym planie",
+       "ex_pl": "W tej pracy *na pierwszym planie jest* bezpieczeństwo.",
+       "de": "im Vordergrund stehen",
+       "ex": "Bei dieser Arbeit *steht* die Sicherheit *im Vordergrund*."
+      },
+      {
+       "pl": "kluczowe pytanie",
+       "ex_pl": "*Kluczowe pytanie* brzmi: kto za to zapłaci?",
+       "de": "Kernfrage",
+       "art": "die",
+       "plural": "Kernfragen",
+       "ex": "Die *Kernfrage* lautet: Wer bezahlt das?"
+      },
+      {
+       "pl": "główna teza",
+       "ex_pl": "*Główna teza* artykułu znajduje się już we wstępie.",
+       "de": "Kernthese",
+       "art": "die",
+       "plural": "Kernthesen",
+       "ex": "Die *Kernthese* des Artikels steht schon in der Einleitung."
+      },
+      {
+       "pl": "brzmieć",
+       "pl_note": "o temacie, pytaniu",
+       "ex_pl": "Temat mojej prezentacji *brzmi*: „Życie bez samochodu”.",
+       "de": "lauten",
+       "ex": "Das Thema meiner Präsentation *lautet*: „Leben ohne Auto“."
+      },
+      {
+       "pl": "zajmować się czymś, traktować o czymś",
+       "pl_note": "o tekście, autorze",
+       "ex_pl": "Artykuł *zajmuje się* skutkami pracy zdalnej.",
+       "de": "sich befassen mit (+ Dat.)",
+       "ex": "Der Artikel *befasst sich mit* den Folgen der Arbeit im Homeoffice."
+      },
+      {
+       "pl": "zajmować się czymś",
+       "pl_note": "także na co dzień",
+       "ex_pl": "Od roku *zajmuję się* tematem zdrowego odżywiania.",
+       "de": "sich beschäftigen mit (+ Dat.)",
+       "ex": "Seit einem Jahr *beschäftige* ich *mich mit* dem Thema gesunde Ernährung."
+      },
+      {
+       "pl": "mówić o czymś",
+       "pl_note": "omawiać temat",
+       "ex_pl": "Dziś *mówię o* bezpieczeństwie w internecie.",
+       "de": "sprechen über (+ Akk.)",
+       "ex": "Ich *spreche* heute *über* Sicherheit im Internet."
+      },
+      {
+       "pl": "poruszać temat",
+       "ex_pl": "Film *porusza temat* samotności w dużych miastach.",
+       "de": "thematisieren",
+       "ex": "Der Film *thematisiert* die Einsamkeit in Großstädten."
+      },
+      {
+       "pl": "przedstawiać, prezentować",
+       "pl_note": "temat, osobę",
+       "ex_pl": "W referacie *przedstawię* niemiecki system szkolny.",
+       "de": "vorstellen",
+       "ex": "In meinem Referat *stelle* ich das deutsche Schulsystem *vor*."
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "title": "Struktura wypowiedzi",
+     "cards": [
+      {
+       "pl": "najpierw, jako pierwsze",
+       "ex_pl": "*Najpierw* chcę się krótko przedstawić.",
+       "de": "als Erstes (auch: zunächst, zuerst)",
+       "ex": "*Als Erstes* möchte ich mich kurz vorstellen."
+      },
+      {
+       "pl": "jako następne, w następnej kolejności",
+       "ex_pl": "*W następnej kolejności* omówię koszty.",
+       "de": "als Nächstes",
+       "ex": "*Als Nächstes* bespreche ich die Kosten."
+      },
+      {
+       "pl": "potem, zaraz po tym",
+       "ex_pl": "Pokażę wyniki, a *zaraz po tym* odpowiem na Państwa pytania.",
+       "de": "anschließend (auch: im Anschluss daran)",
+       "ex": "Ich zeige die Ergebnisse und beantworte *anschließend* Ihre Fragen."
+      },
+      {
+       "pl": "aspekt, strona zagadnienia",
+       "ex_pl": "Ważnym *aspektem* jest też cena.",
+       "de": "Aspekt",
+       "art": "der",
+       "plural": "Aspekte",
+       "ex": "Ein wichtiger *Aspekt* ist auch der Preis."
+      },
+      {
+       "pl": "uwzględniać, brać pod uwagę",
+       "ex_pl": "W planie *uwzględniliśmy* wszystkie życzenia.",
+       "de": "berücksichtigen",
+       "ex": "Im Plan haben wir alle Wünsche *berücksichtigt*."
+      },
+      {
+       "pl": "zanim",
+       "ex_pl": "*Zanim* zacznę, chcę podziękować organizatorom.",
+       "de": "bevor",
+       "ex": "*Bevor* ich beginne, möchte ich den Organisatoren danken."
+      },
+      {
+       "pl": "przedstawiać, wyjaśniać",
+       "pl_note": "powody, wnioski",
+       "ex_pl": "W drugiej części *przedstawię* powody tej decyzji.",
+       "de": "darlegen",
+       "ex": "Im zweiten Teil *lege* ich die Gründe für diese Entscheidung *dar*."
+      },
+      {
+       "pl": "kolejny punkt",
+       "ex_pl": "*Kolejnym punktem* są godziny pracy.",
+       "de": "ein weiterer Punkt",
+       "ex": "*Ein weiterer Punkt* sind die Arbeitszeiten."
+      },
+      {
+       "pl": "omawiać coś bliżej, odnosić się do czegoś",
+       "ex_pl": "Później *omówię bliżej* koszty leczenia.",
+       "de": "eingehen auf (+ Akk.)",
+       "ex": "Später *gehe* ich näher *auf* die Behandlungskosten *ein*."
+      },
+      {
+       "pl": "tytułem wstępu, na wstępie",
+       "ex_pl": "*Tytułem wstępu* podam kilka liczb.",
+       "de": "einleitend",
+       "ex": "*Einleitend* nenne ich einige Zahlen."
+      },
+      {
+       "pl": "po pierwsze…, po drugie…",
+       "ex_pl": "*Po pierwsze* jest za drogo, *po drugie* jest za późno.",
+       "de": "erstens …, zweitens …",
+       "ex": "*Erstens* ist es zu teuer, *zweitens* ist es zu spät."
+      },
+      {
+       "pl": "w pierwszej części",
+       "ex_pl": "*W pierwszej części* referatu opisuję problem.",
+       "de": "im ersten Teil (+ Gen.)",
+       "ex": "*Im ersten Teil* des Referats beschreibe ich das Problem."
+      },
+      {
+       "pl": "w dalszej części, poniżej",
+       "ex_pl": "*W dalszej części* pokażę trzy możliwe rozwiązania.",
+       "de": "im Folgenden",
+       "ex": "*Im Folgenden* zeige ich drei mögliche Lösungen."
+      },
+      {
+       "pl": "w pierwszym kroku",
+       "ex_pl": "*W pierwszym kroku* zbieramy wszystkie pomysły.",
+       "de": "in einem ersten Schritt (auch: in einem zweiten / letzten Schritt)",
+       "ex": "*In einem ersten Schritt* sammeln wir alle Ideen."
+      },
+      {
+       "pl": "przechodzić do czegoś",
+       "pl_note": "do kolejnego punktu",
+       "ex_pl": "Teraz *przechodzę do* najważniejszego pytania.",
+       "de": "kommen zu (+ Dat.)",
+       "ex": "Nun *komme* ich *zur* wichtigsten Frage."
+      },
+      {
+       "pl": "przechodzić dalej, do czegoś innego",
+       "pl_note": "zmiana tematu; czasownik rozdzielnie złożony",
+       "ex_pl": "*Przejdźmy* teraz *do* tematu wynagrodzeń.",
+       "de": "übergehen zu (+ Dat.)",
+       "ex": "*Gehen* wir nun *zum* Thema Gehalt *über*."
+      },
+      {
+       "pl": "oddawać, przekazywać",
+       "pl_note": "treść, cudze słowa",
+       "ex_pl": "Proszę *oddać* treść tekstu własnymi słowami.",
+       "de": "wiedergeben",
+       "ex": "*Geben* Sie den Inhalt des Textes mit eigenen Worten *wieder*."
+      },
+      {
+       "pl": "na początku",
+       "ex_pl": "*Na początku* prezentacji pokażę krótki film.",
+       "de": "zu Beginn (+ Gen.)",
+       "ex": "*Zu Beginn* der Präsentation zeige ich einen kurzen Film."
+      },
+      {
+       "pl": "prowadzić do pytania",
+       "ex_pl": "*Prowadzi* nas to *do pytania*, kto ponosi odpowiedzialność.",
+       "de": "zu einer Frage führen",
+       "ex": "Das *führt* uns *zu der Frage*, wer die Verantwortung trägt."
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "title": "Zakończenie i wnioski",
+     "cards": [
+      {
+       "pl": "zamykać, kończyć",
+       "pl_note": "temat, rozmowę",
+       "ex_pl": "Na tym chcę *zakończyć* ten punkt.",
+       "de": "abschließen",
+       "ex": "Damit möchte ich diesen Punkt *abschließen*."
+      },
+      {
+       "pl": "na zakończenie",
+       "pl_note": "końcowo, podsumowująco",
+       "ex_pl": "*Na zakończenie* raz jeszcze wymienię najważniejsze zalety.",
+       "de": "abschließend",
+       "ex": "*Abschließend* nenne ich noch einmal die wichtigsten Vorteile."
+      },
+      {
+       "pl": "jasno pokazywać, uwidaczniać",
+       "ex_pl": "Te liczby *jasno pokazują*, jak duży jest problem.",
+       "de": "deutlich machen",
+       "ex": "Diese Zahlen *machen deutlich*, wie groß das Problem ist."
+      },
+      {
+       "pl": "wniosek końcowy, podsumowanie",
+       "ex_pl": "Moje *podsumowanie*: wysiłek się opłacił.",
+       "de": "Fazit",
+       "art": "das",
+       "plural": "Fazits",
+       "ex": "Mein *Fazit*: Die Mühe hat sich gelohnt."
+      },
+      {
+       "pl": "pytanie",
+       "ex_pl": "Czy mają Państwo jeszcze *pytania* do mojej prezentacji?",
+       "de": "Frage",
+       "art": "die",
+       "plural": "Fragen",
+       "ex": "Haben Sie noch *Fragen* zu meiner Präsentation?"
+      },
+      {
+       "pl": "prowadzić do czegoś, skutkować czymś",
+       "ex_pl": "Stres często *prowadzi do* problemów ze snem.",
+       "de": "führen zu (+ Dat.)",
+       "ex": "Stress *führt* oft *zu* Schlafproblemen."
+      },
+      {
+       "pl": "opinia, zdanie",
+       "ex_pl": "Jaka jest Państwa *opinia* na ten temat?",
+       "de": "Meinung",
+       "art": "die",
+       "plural": "Meinungen",
+       "ex": "Was ist Ihre *Meinung* zu diesem Thema?"
+      },
+      {
+       "pl": "pozostawać otwartym, bez odpowiedzi",
+       "pl_note": "o pytaniu",
+       "ex_pl": "Jedno pytanie *pozostało otwarte*.",
+       "de": "offenbleiben",
+       "ex": "Eine Frage ist *offengeblieben*."
+      },
+      {
+       "pl": "wynikać z czegoś",
+       "ex_pl": "*Z* ankiety *wynika* jasny obraz.",
+       "de": "sich ergeben aus (+ Dat.)",
+       "ex": "*Aus* der Umfrage *ergibt sich* ein klares Bild."
+      },
+      {
+       "pl": "dochodzić do wniosku, że…",
+       "ex_pl": "Eksperci *doszli do wniosku, że* most jest bezpieczny.",
+       "de": "zu dem Schluss kommen, dass …",
+       "ex": "Die Experten sind *zu dem Schluss gekommen, dass* die Brücke sicher ist."
+      },
+      {
+       "pl": "na końcu, jako ostatnie",
+       "ex_pl": "*Na końcu* pokażę, co się zmieni w przyszłym roku.",
+       "de": "zuletzt",
+       "ex": "*Zuletzt* zeige ich, was sich nächstes Jahr ändert."
+      },
+      {
+       "pl": "na koniec",
+       "pl_note": "ostatni punkt, np. podziękowania",
+       "ex_pl": "*Na koniec* chcę wszystkim podziękować.",
+       "de": "zum Schluss (auch: zum Abschluss)",
+       "ex": "*Zum Schluss* möchte ich mich bei allen bedanken."
+      },
+      {
+       "pl": "podsumowując",
+       "ex_pl": "*Podsumowując*, można powiedzieć, że projekt się udał.",
+       "de": "zusammenfassend",
+       "ex": "*Zusammenfassend* lässt sich sagen, dass das Projekt gelungen ist."
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "title": "Argumenty za i przeciw, przykłady",
+     "cards": [
+      {
+       "pl": "przytaczać, podawać",
+       "pl_note": "argumenty, powody",
+       "ex_pl": "Autorka *przytacza* trzy powody.",
+       "de": "anführen",
+       "ex": "Die Autorin *führt* drei Gründe *an*."
+      },
+      {
+       "pl": "argument",
+       "ex_pl": "Najsilniejszym *argumentem* za tym rozwiązaniem jest cena.",
+       "de": "Argument",
+       "art": "das",
+       "plural": "Argumente",
+       "ex": "Das stärkste *Argument* für diese Lösung ist der Preis."
+      },
+      {
+       "pl": "argumentacja, tok rozumowania",
+       "ex_pl": "Jego *argumentacja* nie jest przekonująca.",
+       "de": "Argumentation",
+       "art": "die",
+       "plural": "Argumentationen",
+       "ex": "Seine *Argumentation* ist nicht überzeugend."
+      },
+      {
+       "pl": "zwolennik",
+       "ex_pl": "*Zwolennicy* reformy liczą na więcej miejsc pracy.",
+       "de": "Befürworter",
+       "art": "der",
+       "plural": "Befürworter",
+       "ex": "Die *Befürworter* der Reform hoffen auf mehr Arbeitsplätze."
+      },
+      {
+       "pl": "przykład",
+       "ex_pl": "Dobrym *przykładem* na to jest Kopenhaga.",
+       "de": "Beispiel",
+       "art": "das",
+       "plural": "Beispiele",
+       "ex": "Ein gutes *Beispiel* dafür ist Kopenhagen."
+      },
+      {
+       "pl": "stawać się wyraźnym, uwidaczniać się na czymś",
+       "ex_pl": "Problem *uwidacznia się na* przykładzie dużych miast.",
+       "de": "deutlich werden an (+ Dat.)",
+       "ex": "Das Problem *wird am* Beispiel der Großstädte *deutlich*."
+      },
+      {
+       "pl": "zarzut, zastrzeżenie",
+       "ex_pl": "Najważniejszy *zarzut* dotyczy kosztów projektu.",
+       "de": "Einwand",
+       "art": "der",
+       "plural": "Einwände",
+       "ex": "Der wichtigste *Einwand* betrifft die Kosten des Projekts."
+      },
+      {
+       "pl": "zgłaszać zastrzeżenie, oponować",
+       "ex_pl": "Krytycy *zgłaszają zastrzeżenie*, że budowa potrwa za długo.",
+       "de": "einwenden (gegen + Akk.)",
+       "ex": "Kritiker *wenden ein*, dass der Bau zu lange dauert."
+      },
+      {
+       "pl": "wbrew założeniu, że…",
+       "ex_pl": "*Wbrew założeniu, że* młodzi nie czytają, sprzedaż książek rośnie.",
+       "de": "entgegen der Annahme, dass …",
+       "ex": "*Entgegen der Annahme, dass* junge Leute nicht lesen, steigen die Buchverkäufe."
+      },
+      {
+       "pl": "kontrargument",
+       "ex_pl": "Na każdy argument jest jakiś *kontrargument*.",
+       "de": "Gegenargument",
+       "art": "das",
+       "plural": "Gegenargumente",
+       "ex": "Zu jedem Argument gibt es ein *Gegenargument*."
+      },
+      {
+       "pl": "główny argument",
+       "ex_pl": "*Głównym argumentem* przeciwko budowie jest hałas.",
+       "de": "Hauptargument",
+       "art": "das",
+       "plural": "Hauptargumente",
+       "ex": "Das *Hauptargument* gegen den Bau ist der Lärm."
+      },
+      {
+       "pl": "wada, minus",
+       "ex_pl": "*Wadą* tego mieszkania jest brak balkonu.",
+       "de": "Nachteil",
+       "art": "der",
+       "plural": "Nachteile",
+       "ex": "Ein *Nachteil* dieser Wohnung ist der fehlende Balkon."
+      },
+      {
+       "pl": "być widocznym po czymś",
+       "ex_pl": "Zmiana *jest widoczna po* rosnących cenach.",
+       "de": "sich zeigen an (+ Dat.)",
+       "ex": "Die Veränderung *zeigt sich an* den steigenden Preisen."
+      },
+      {
+       "pl": "przemawiać za czymś",
+       "ex_pl": "*Za* tym mieszkaniem *przemawia* dobra lokalizacja.",
+       "de": "sprechen für (+ Akk.)",
+       "ex": "*Für* diese Wohnung *spricht* die gute Lage."
+      },
+      {
+       "pl": "przemawiać przeciwko czemuś",
+       "ex_pl": "*Przeciwko* temu planowi *przemawiają* wysokie koszty.",
+       "de": "sprechen gegen (+ Akk.)",
+       "ex": "*Gegen* diesen Plan *sprechen* die hohen Kosten."
+      },
+      {
+       "pl": "popierać, wzmacniać",
+       "pl_note": "tezę danymi, przykładami",
+       "ex_pl": "Autor *popiera* swoją tezę aktualnymi danymi.",
+       "de": "stützen (auch: untermauern)",
+       "ex": "Der Autor *stützt* seine These mit aktuellen Daten."
+      },
+      {
+       "pl": "zostać pominiętym, nie zostać wspomnianym",
+       "ex_pl": "W raporcie zagrożenia *zostały pominięte*.",
+       "de": "unerwähnt bleiben",
+       "ex": "Im Bericht *blieben* die Risiken *unerwähnt*."
+      },
+      {
+       "pl": "unaoczniać, wyjaśniać obrazowo",
+       "ex_pl": "Wykres *unaocznia* różnicę między miastem a wsią.",
+       "de": "verdeutlichen",
+       "ex": "Die Grafik *verdeutlicht* den Unterschied zwischen Stadt und Land."
+      },
+      {
+       "pl": "zaleta, korzyść",
+       "ex_pl": "Dużą *zaletą* pracy zdalnej jest oszczędność czasu.",
+       "de": "Vorteil",
+       "art": "der",
+       "plural": "Vorteile",
+       "ex": "Ein großer *Vorteil* des Homeoffice ist die Zeitersparnis."
+      },
+      {
+       "pl": "obalać",
+       "pl_note": "tezę, argument",
+       "ex_pl": "Nowe badanie *obala* tę teorię.",
+       "de": "widerlegen",
+       "ex": "Eine neue Studie *widerlegt* diese Theorie."
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "title": "Własne zdanie i podkreślanie",
+     "cards": [
+      {
+       "pl": "stać na stanowisku, że…",
+       "ex_pl": "*Stoję na stanowisku, że* edukacja powinna być bezpłatna.",
+       "de": "auf dem Standpunkt stehen, dass …",
+       "ex": "Ich *stehe auf dem Standpunkt, dass* Bildung kostenlos sein sollte."
+      },
+      {
+       "pl": "podkreślać, akcentować",
+       "ex_pl": "Lekarka *podkreśla*, jak ważny jest sen.",
+       "de": "betonen",
+       "ex": "Die Ärztin *betont*, wie wichtig Schlaf ist."
+      },
+      {
+       "pl": "wychodzić z założenia, że…",
+       "ex_pl": "*Wychodzę z założenia, że* wszyscy znają zasady.",
+       "de": "davon ausgehen, dass …",
+       "ex": "Ich *gehe davon aus, dass* alle die Regeln kennen."
+      },
+      {
+       "pl": "być zdania, że…",
+       "ex_pl": "*Jestem zdania, że* bilety są za drogie.",
+       "de": "der Meinung sein, dass … (auch: der Ansicht / Auffassung / Überzeugung sein)",
+       "ex": "Ich *bin der Meinung, dass* die Fahrkarten zu teuer sind."
+      },
+      {
+       "pl": "najważniejszą kwestią jest…",
+       "ex_pl": "*Najważniejszą kwestią jest* dla mnie bezpieczeństwo.",
+       "de": "der wichtigste Punkt ist …",
+       "ex": "*Der wichtigste Punkt ist* für mich die Sicherheit."
+      },
+      {
+       "pl": "odgrywać ważną rolę",
+       "ex_pl": "Przy wyborze pracy *ważną rolę odgrywa* atmosfera.",
+       "de": "eine wichtige Rolle spielen",
+       "ex": "Bei der Jobwahl *spielt* die Atmosphäre *eine wichtige Rolle*."
+      },
+      {
+       "pl": "reprezentować stanowisko",
+       "ex_pl": "W tej sprawie *reprezentuję* inne *stanowisko*.",
+       "de": "einen Standpunkt vertreten",
+       "ex": "In dieser Sache *vertrete* ich *einen* anderen *Standpunkt*."
+      },
+      {
+       "pl": "uwydatniać, szczególnie wyróżniać",
+       "ex_pl": "W przemówieniu szef *szczególnie wyróżnił* pracę zespołu.",
+       "de": "hervorheben",
+       "ex": "In seiner Rede *hob* der Chef die Arbeit des Teams besonders *hervor*."
+      },
+      {
+       "pl": "w pierwszym rzędzie, głównie",
+       "ex_pl": "Kurs jest *w pierwszym rzędzie* dla początkujących.",
+       "de": "in erster Linie",
+       "ex": "Der Kurs ist *in erster Linie* für Anfänger gedacht."
+      },
+      {
+       "pl": "moim zdaniem",
+       "ex_pl": "*Moim zdaniem* to dobry pomysł.",
+       "de": "meiner Meinung nach (auch: meiner Ansicht nach)",
+       "ex": "*Meiner Meinung nach* ist das eine gute Idee."
+      },
+      {
+       "pl": "istotny, ważny",
+       "ex_pl": "To pytanie jest *istotne* na egzaminie.",
+       "de": "relevant (auch: wichtig, bedeutsam)",
+       "ex": "Diese Frage ist für die Prüfung *relevant*."
+      },
+      {
+       "pl": "decydować się ostatecznie, deklarować się",
+       "ex_pl": "Nie chcę jeszcze *ostatecznie decydować się* na termin.",
+       "de": "sich festlegen (auf + Akk.)",
+       "ex": "Ich möchte *mich* noch nicht auf einen Termin *festlegen*."
+      },
+      {
+       "pl": "zajmować stanowisko wobec czegoś",
+       "ex_pl": "Szefowa nie chciała *zająć stanowiska wobec* zarzutów.",
+       "de": "Stellung beziehen zu (+ Dat.)",
+       "ex": "Die Chefin wollte *zu* den Vorwürfen nicht *Stellung beziehen*."
+      },
+      {
+       "pl": "przekonywać kogoś",
+       "ex_pl": "Ten argument mnie nie *przekonuje*.",
+       "de": "überzeugen (+ Akk.)",
+       "ex": "Dieses Argument *überzeugt* mich nicht."
+      },
+      {
+       "pl": "mieć szczególne znaczenie",
+       "ex_pl": "Znajomość języków *ma* w tym zawodzie *szczególne znaczenie*.",
+       "de": "von besonderer Bedeutung sein",
+       "ex": "Sprachkenntnisse *sind* in diesem Beruf *von besonderer Bedeutung*."
+      },
+      {
+       "pl": "przede wszystkim, zwłaszcza",
+       "ex_pl": "Z tej oferty korzystają *przede wszystkim* starsi ludzie.",
+       "de": "vor allem",
+       "ex": "*Vor allem* ältere Menschen nutzen dieses Angebot."
+      },
+      {
+       "pl": "wydawać się komuś ważnym",
+       "ex_pl": "To pytanie *wydaje* mi *się* szczególnie *ważne*.",
+       "de": "wichtig erscheinen (+ Dat.)",
+       "ex": "Diese Frage *erscheint* mir besonders *wichtig*."
+      },
+      {
+       "pl": "wyrażać, dawać czemuś wyraz",
+       "ex_pl": "W liście Anna *wyraża* swoją wdzięczność.",
+       "de": "zum Ausdruck bringen",
+       "ex": "In dem Brief *bringt* Anna ihre Dankbarkeit *zum Ausdruck*."
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "title": "Łączenie informacji i porównania",
+     "cards": [
+      {
+       "pl": "pod koniec, na końcu",
+       "ex_pl": "*Pod koniec* miesiąca zostaje mi mało pieniędzy.",
+       "de": "am Ende (+ Gen.)",
+       "ex": "*Am Ende* des Monats bleibt mir wenig Geld."
+      },
+      {
+       "pl": "z powodu, na skutek",
+       "ex_pl": "*Z powodu* złej pogody lot został odwołany.",
+       "de": "aufgrund (+ Gen. / von + Dat.)",
+       "ex": "*Aufgrund* des schlechten Wetters wurde der Flug gestrichen."
+      },
+      {
+       "pl": "całkowicie przeciwny, skrajnie różny",
+       "ex_pl": "Ich poglądy są *całkowicie przeciwne*.",
+       "de": "diametral entgegengesetzt",
+       "ex": "Ihre Ansichten sind *diametral entgegengesetzt*."
+      },
+      {
+       "pl": "w przeciwieństwie do",
+       "ex_pl": "*W przeciwieństwie do* mojego brata lubię wcześnie wstawać.",
+       "de": "im Gegensatz zu (+ Dat.)",
+       "ex": "*Im Gegensatz zu* meinem Bruder stehe ich gern früh auf."
+      },
+      {
+       "pl": "pod kątem, z uwagi na",
+       "ex_pl": "Sprawdzamy umowę *pod kątem* nowych przepisów.",
+       "de": "im Hinblick auf (+ Akk.)",
+       "ex": "Wir prüfen den Vertrag *im Hinblick auf* die neuen Vorschriften."
+      },
+      {
+       "pl": "w ramach",
+       "ex_pl": "*W ramach* projektu powstały dwa przedszkola.",
+       "de": "im Rahmen (+ Gen. / von + Dat.)",
+       "ex": "*Im Rahmen* des Projekts entstanden zwei Kindergärten."
+      },
+      {
+       "pl": "w porównaniu z",
+       "ex_pl": "*W porównaniu z* Monachium czynsze są tu niskie.",
+       "de": "im Vergleich zu (+ Dat.)",
+       "ex": "*Im Vergleich zu* München sind die Mieten hier niedrig."
+      },
+      {
+       "pl": "w związku z",
+       "ex_pl": "*W związku z* wypadkiem policja szuka świadków.",
+       "de": "im Zusammenhang mit (+ Dat.; auch: in Zusammenhang mit)",
+       "ex": "*Im Zusammenhang mit* dem Unfall sucht die Polizei Zeugen."
+      },
+      {
+       "pl": "w zależności od",
+       "ex_pl": "Cena zmienia się *w zależności od* pory roku.",
+       "de": "in Abhängigkeit von (+ Dat.)",
+       "ex": "Der Preis ändert sich *in Abhängigkeit von* der Jahreszeit."
+      },
+      {
+       "pl": "wchodzić w grę, wchodzić w rachubę",
+       "ex_pl": "Na to stanowisko *wchodzą w grę* dwie osoby.",
+       "de": "in Betracht kommen",
+       "ex": "Für diese Stelle *kommen* zwei Personen *in Betracht*."
+      },
+      {
+       "pl": "co do, w odniesieniu do",
+       "ex_pl": "*Co do* ceny jesteśmy zgodni.",
+       "de": "in Bezug auf (+ Akk.)",
+       "ex": "*In Bezug auf* den Preis sind wir uns einig."
+      },
+      {
+       "pl": "z reguły, zazwyczaj",
+       "ex_pl": "*Z reguły* odpowiadamy w ciągu dwóch dni.",
+       "de": "in der Regel",
+       "ex": "*In der Regel* antworten wir innerhalb von zwei Tagen."
+      },
+      {
+       "pl": "w tym przypadku",
+       "ex_pl": "*W tym przypadku* proszę zadzwonić do ubezpieczyciela.",
+       "de": "in diesem Fall",
+       "ex": "Rufen Sie *in diesem Fall* die Versicherung an."
+      },
+      {
+       "pl": "w tym kontekście",
+       "ex_pl": "*W tym kontekście* chcę wspomnieć o nowej ustawie.",
+       "de": "in diesem Zusammenhang",
+       "ex": "*In diesem Zusammenhang* möchte ich das neue Gesetz erwähnen."
+      },
+      {
+       "pl": "mniej więcej",
+       "ex_pl": "Obie oferty są *mniej więcej* takie same.",
+       "de": "mehr oder weniger",
+       "ex": "Die beiden Angebote sind *mehr oder weniger* gleich."
+      },
+      {
+       "pl": "odnosić się do, nawiązywać do",
+       "ex_pl": "Mój e-mail *odnosi się do* Państwa ogłoszenia.",
+       "de": "sich beziehen auf (+ Akk.)",
+       "ex": "Meine E-Mail *bezieht sich auf* Ihre Anzeige."
+      },
+      {
+       "pl": "nakładać się na coś",
+       "pl_note": "częściowo",
+       "ex_pl": "Mój urlop częściowo *nakłada się na* urlop koleżanki.",
+       "de": "sich überlappen mit (+ Dat.)",
+       "ex": "Mein Urlaub *überlappt sich* teilweise *mit* dem meiner Kollegin."
+      },
+      {
+       "pl": "pokrywać się z czymś, kolidować z czymś",
+       "ex_pl": "Zebranie *pokrywa się z* moją wizytą u lekarza.",
+       "de": "sich überschneiden mit (+ Dat.)",
+       "ex": "Die Besprechung *überschneidet sich mit* meinem Arzttermin."
+      },
+      {
+       "pl": "zarówno…, jak i…",
+       "ex_pl": "On mówi *zarówno* po niemiecku, *jak i* po angielsku.",
+       "de": "sowohl … als auch …",
+       "ex": "Er spricht *sowohl* Deutsch *als auch* Englisch."
+      },
+      {
+       "pl": "z uwzględnieniem",
+       "ex_pl": "Planujemy urlop *z uwzględnieniem* ferii szkolnych.",
+       "de": "unter Berücksichtigung (+ Gen. / von + Dat.)",
+       "ex": "Wir planen den Urlaub *unter Berücksichtigung* der Schulferien."
+      },
+      {
+       "pl": "przy założeniu, że…",
+       "ex_pl": "*Przy założeniu, że* ceny nie wzrosną, pieniędzy wystarczy.",
+       "de": "unter der Annahme, dass …",
+       "ex": "*Unter der Annahme, dass* die Preise nicht steigen, reicht das Geld."
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Opis wykresu: dane i rodzaje",
+     "cards": [
+      {
+       "pl": "informować o czymś, udzielać informacji",
+       "ex_pl": "Tabela *informuje o* godzinach otwarcia.",
+       "de": "Auskunft geben über (+ Akk.)",
+       "ex": "Die Tabelle *gibt Auskunft über* die Öffnungszeiten."
+      },
+      {
+       "pl": "wybierać, dobierać",
+       "pl_note": "np. uczestników",
+       "ex_pl": "Uczestników *wybrano* losowo.",
+       "de": "auswählen",
+       "ex": "Die Teilnehmer wurden zufällig *ausgewählt*."
+      },
+      {
+       "pl": "poziomy wykres słupkowy",
+       "pl_note": "słupki leżą",
+       "ex_pl": "*Poziomy wykres słupkowy* porównuje pięć krajów.",
+       "de": "Balkendiagramm",
+       "art": "das",
+       "plural": "Balkendiagramme",
+       "ex": "Das *Balkendiagramm* vergleicht fünf Länder."
+      },
+      {
+       "pl": "ankietować, pytać w ankiecie",
+       "ex_pl": "Na potrzeby badania *przeankietowano* 500 rodziców.",
+       "de": "befragen",
+       "ex": "Für die Studie wurden 500 Eltern *befragt*."
+      },
+      {
+       "pl": "uwzględniać",
+       "ex_pl": "Wykres *uwzględnia* tylko duże firmy.",
+       "de": "berücksichtigen",
+       "ex": "Die Grafik *berücksichtigt* nur große Firmen."
+      },
+      {
+       "pl": "dane źródłowe, podstawa danych",
+       "ex_pl": "*Danymi źródłowymi* są wyniki ankiety z 2024 roku.",
+       "de": "Datengrundlage",
+       "art": "die",
+       "plural": "Datengrundlagen",
+       "ex": "*Datengrundlage* sind die Ergebnisse einer Umfrage von 2024."
+      },
+      {
+       "pl": "dawać przegląd czegoś",
+       "ex_pl": "Wykres *daje przegląd* najpopularniejszych zawodów.",
+       "de": "einen Überblick geben über (+ Akk.)",
+       "ex": "Das Schaubild *gibt einen Überblick über* die beliebtesten Berufe."
+      },
+      {
+       "pl": "zaczerpnąć, wziąć z czegoś",
+       "pl_note": "dane ze źródła",
+       "ex_pl": "Dane *zaczerpnięto* z raportu rocznego.",
+       "de": "entnehmen (+ Dat.)",
+       "ex": "Die Daten sind dem Jahresbericht *entnommen*."
+      },
+      {
+       "pl": "zmiany w czasie, rozwój",
+       "ex_pl": "Wykres pokazuje *zmiany* liczby ludności.",
+       "de": "Entwicklung",
+       "art": "die",
+       "plural": "Entwicklungen",
+       "ex": "Das Diagramm zeigt die *Entwicklung* der Bevölkerungszahl."
+      },
+      {
+       "pl": "wykres warstwowy",
+       "pl_note": "wypełnione pola pod linią",
+       "ex_pl": "*Wykres warstwowy* pokazuje, skąd pochodzi nasz prąd.",
+       "de": "Flächendiagramm",
+       "art": "das",
+       "plural": "Flächendiagramme",
+       "ex": "Das *Flächendiagramm* zeigt, woher unser Strom kommt."
+      },
+      {
+       "pl": "przedmiot, temat",
+       "pl_note": "wykresu, badania",
+       "ex_pl": "*Przedmiotem* wykresu są ceny mieszkań.",
+       "de": "Gegenstand",
+       "art": "der",
+       "plural": "Gegenstände",
+       "ex": "*Gegenstand* der Grafik sind die Wohnungspreise."
+      },
+      {
+       "pl": "na zlecenie",
+       "ex_pl": "Ankietę przeprowadzono *na zlecenie* miasta.",
+       "de": "im Auftrag (+ Gen. / von + Dat.)",
+       "ex": "Die Umfrage wurde *im Auftrag* der Stadt durchgeführt."
+      },
+      {
+       "pl": "wykres kołowy",
+       "ex_pl": "Na *wykresie kołowym* widać podział budżetu.",
+       "de": "Kreisdiagramm",
+       "art": "das",
+       "plural": "Kreisdiagramme",
+       "ex": "Im *Kreisdiagramm* sieht man die Aufteilung des Budgets."
+      },
+      {
+       "pl": "wykres liniowy",
+       "ex_pl": "*Wykres liniowy* pokazuje temperaturę w ciągu roku.",
+       "de": "Liniendiagramm",
+       "art": "das",
+       "plural": "Liniendiagramme",
+       "ex": "Das *Liniendiagramm* zeigt die Temperatur im Laufe des Jahres."
+      },
+      {
+       "pl": "wykres kolumnowy, pionowy słupkowy",
+       "pl_note": "słupki stoją",
+       "ex_pl": "*Wykres kolumnowy* pokazuje sprzedaż w poszczególnych miesiącach.",
+       "de": "Säulendiagramm",
+       "art": "das",
+       "plural": "Säulendiagramme",
+       "ex": "Das *Säulendiagramm* zeigt die Verkaufszahlen der einzelnen Monate."
+      },
+      {
+       "pl": "obrazować, przedstawiać",
+       "ex_pl": "Wykres *obrazuje* wzrost cen od 2020 roku.",
+       "de": "veranschaulichen (auch: zeigen)",
+       "ex": "Die Grafik *veranschaulicht* den Preisanstieg seit 2020."
+      },
+      {
+       "pl": "publikować",
+       "ex_pl": "Wyniki *opublikowano* w maju.",
+       "de": "veröffentlichen",
+       "ex": "Die Ergebnisse wurden im Mai *veröffentlicht*."
+      },
+      {
+       "pl": "rozkład, podział",
+       "ex_pl": "Wykres pokazuje *rozkład* wydatków w procentach.",
+       "de": "Verteilung",
+       "art": "die",
+       "plural": "Verteilungen",
+       "ex": "Die Grafik zeigt die *Verteilung* der Ausgaben in Prozent."
+      },
+      {
+       "pl": "wartość",
+       "ex_pl": "Najwyższą *wartość* zmierzono w lipcu.",
+       "de": "Wert",
+       "art": "der",
+       "plural": "Werte",
+       "ex": "Der höchste *Wert* wurde im Juli gemessen."
+      },
+      {
+       "pl": "oś x",
+       "pl_note": "pozioma",
+       "ex_pl": "Na *osi x* znajdują się miesiące.",
+       "de": "x-Achse",
+       "art": "die",
+       "plural": "x-Achsen",
+       "ex": "Auf der *x-Achse* stehen die Monate."
+      },
+      {
+       "pl": "oś y",
+       "pl_note": "pionowa",
+       "ex_pl": "Na *osi y* znajdują się ceny w euro.",
+       "de": "y-Achse",
+       "art": "die",
+       "plural": "y-Achsen",
+       "ex": "Auf der *y-Achse* stehen die Preise in Euro."
+      },
+      {
+       "pl": "mieć za przedmiot, dotyczyć czegoś",
+       "ex_pl": "Badanie *dotyczy* zwyczajów zakupowych.",
+       "de": "zum Gegenstand haben",
+       "ex": "Die Studie *hat* das Kaufverhalten *zum Gegenstand*."
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Opis wykresu: zmiany i ilości",
+     "cards": [
+      {
+       "pl": "wzrastać, iść w górę",
+       "pl_note": "o liczbach, cenach",
+       "ex_pl": "Liczba turystów wyraźnie *wzrasta*.",
+       "de": "ansteigen",
+       "ex": "Die Zahl der Touristen *steigt* deutlich *an*."
+      },
+      {
+       "pl": "odsetek, udział",
+       "ex_pl": "*Odsetek* kobiet w firmie wynosi 40 procent.",
+       "de": "Anteil",
+       "art": "der",
+       "plural": "Anteile",
+       "ex": "Der *Anteil* der Frauen in der Firma beträgt 40 Prozent."
+      },
+      {
+       "pl": "liczba",
+       "pl_note": "osób lub rzeczy, które da się policzyć",
+       "ex_pl": "*Liczba* miejsc jest ograniczona.",
+       "de": "Anzahl",
+       "art": "die",
+       "ex": "Die *Anzahl* der Plätze ist begrenzt."
+      },
+      {
+       "pl": "nasilenie, stopień nasilenia",
+       "pl_note": "zjawiska",
+       "ex_pl": "Zjawisko ma największe *nasilenie* w miastach.",
+       "de": "Ausprägung",
+       "art": "die",
+       "plural": "Ausprägungen",
+       "ex": "Das Phänomen hat in den Städten seine stärkste *Ausprägung*."
+      },
+      {
+       "pl": "część czegoś",
+       "ex_pl": "*Część* pracowników pracuje z domu.",
+       "de": "ein Teil (+ Gen.)",
+       "ex": "*Ein Teil* der Mitarbeiter arbeitet von zu Hause aus."
+      },
+      {
+       "pl": "odnotowywać wzrost",
+       "ex_pl": "Firma *odnotowała* niewielki *wzrost* liczby klientów.",
+       "de": "einen Zuwachs verzeichnen (an + Dat.)",
+       "ex": "Die Firma *verzeichnete einen* leichten *Zuwachs* an Kunden."
+      },
+      {
+       "pl": "szczyt, punkt kulminacyjny",
+       "ex_pl": "W sierpniu sezon osiąga swój *szczyt*.",
+       "de": "Höhepunkt",
+       "art": "der",
+       "plural": "Höhepunkte",
+       "ex": "Im August erreicht die Saison ihren *Höhepunkt*."
+      },
+      {
+       "pl": "mieć tendencję spadkową",
+       "ex_pl": "Liczba wypadków *ma tendencję spadkową*.",
+       "de": "rückläufig sein",
+       "ex": "Die Zahl der Unfälle *ist rückläufig*."
+      },
+      {
+       "pl": "spadać, maleć",
+       "ex_pl": "Bezrobocie *spada* od trzech lat.",
+       "de": "sinken (auch: sich verringern)",
+       "ex": "Die Arbeitslosigkeit *sinkt* seit drei Jahren."
+      },
+      {
+       "pl": "stać w miejscu, nie zmieniać się",
+       "ex_pl": "Od dwóch lat płace *stoją w miejscu*.",
+       "de": "stagnieren",
+       "ex": "Seit zwei Jahren *stagnieren* die Löhne."
+      },
+      {
+       "pl": "rosnąć",
+       "pl_note": "też o ludziach i roślinach",
+       "ex_pl": "Miasto *rośnie* z roku na rok.",
+       "de": "wachsen",
+       "ex": "Die Stadt *wächst* von Jahr zu Jahr."
+      },
+      {
+       "pl": "jak duży jest…? / jak duże są…?",
+       "ex_pl": "*Jak duża jest* różnica między tymi grupami?",
+       "de": "Wie groß ist / sind …?",
+       "ex": "*Wie groß ist* der Unterschied zwischen diesen Gruppen?"
+      },
+      {
+       "pl": "ile wynosi…? / ile wynoszą…?",
+       "ex_pl": "*Ile wynosi* kaucja za mieszkanie?",
+       "de": "Wie hoch ist / sind …?",
+       "ex": "*Wie hoch ist* die Kaution für die Wohnung?"
+      },
+      {
+       "pl": "liczba",
+       "pl_note": "w statystyce i w matematyce",
+       "ex_pl": "*Liczba* studentów znów wzrosła.",
+       "de": "Zahl",
+       "art": "die",
+       "plural": "Zahlen",
+       "ex": "Die *Zahl* der Studierenden ist wieder gestiegen."
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "title": "Relacjonowanie tekstu",
+     "cards": [
+      {
+       "pl": "podawać, oświadczać",
+       "pl_note": "informację",
+       "ex_pl": "Kierowca *podał*, że nie widział sygnalizacji.",
+       "de": "angeben",
+       "ex": "Der Fahrer *gab an*, dass er die Ampel nicht gesehen habe."
+      },
+      {
+       "pl": "zauważać, dodawać uwagę",
+       "ex_pl": "Recenzent *zauważa*, że brakuje źródeł.",
+       "de": "anmerken",
+       "ex": "Der Rezensent *merkt an*, dass Quellen fehlen."
+      },
+      {
+       "pl": "stać na stanowisku, że…",
+       "ex_pl": "Związek zawodowy *stoi na stanowisku, że* płace są za niskie.",
+       "de": "auf dem Standpunkt stehen, dass …",
+       "ex": "Die Gewerkschaft *steht auf dem Standpunkt, dass* die Löhne zu niedrig sind."
+      },
+      {
+       "pl": "ubolewać, żałować",
+       "ex_pl": "Firma *ubolewa*, że musi zamknąć oddział.",
+       "de": "bedauern",
+       "ex": "Die Firma *bedauert*, dass sie die Filiale schließen muss."
+      },
+      {
+       "pl": "twierdzić",
+       "pl_note": "często bez dowodu",
+       "ex_pl": "Sąsiad *twierdzi*, że nic nie słyszał.",
+       "de": "behaupten",
+       "ex": "Der Nachbar *behauptet*, nichts gehört zu haben."
+      },
+      {
+       "pl": "wysuwać twierdzenie, że…",
+       "ex_pl": "Autor *wysuwa twierdzenie, że* czytamy coraz mniej.",
+       "de": "die Behauptung aufstellen, dass …",
+       "ex": "Der Autor *stellt die Behauptung auf, dass* wir immer weniger lesen."
+      },
+      {
+       "pl": "reprezentować pogląd, że…",
+       "ex_pl": "Autorka *reprezentuje pogląd, że* prace domowe są zbędne.",
+       "de": "die Meinung vertreten, dass … (auch: die Ansicht / Auffassung vertreten)",
+       "ex": "Die Autorin *vertritt die Meinung, dass* Hausaufgaben überflüssig sind."
+      },
+      {
+       "pl": "zgodnie z",
+       "pl_note": "przepisem, umową",
+       "ex_pl": "*Zgodnie z* umową płacimy pod koniec miesiąca.",
+       "de": "gemäß (+ Dat.)",
+       "ex": "*Gemäß* dem Vertrag zahlen wir am Monatsende."
+      },
+      {
+       "pl": "główna myśl, główny przekaz",
+       "ex_pl": "*Główna myśl* tekstu kryje się w ostatnim zdaniu.",
+       "de": "Hauptaussage",
+       "art": "die",
+       "plural": "Hauptaussagen",
+       "ex": "Die *Hauptaussage* des Textes steckt im letzten Satz."
+      },
+      {
+       "pl": "krytycznie analizować, kwestionować",
+       "ex_pl": "Powinniśmy *krytycznie analizować* informacje z internetu.",
+       "de": "hinterfragen",
+       "ex": "Wir sollten Informationen aus dem Internet *hinterfragen*."
+      },
+      {
+       "pl": "krytykować",
+       "ex_pl": "Pacjenci *krytykują* długi czas oczekiwania.",
+       "de": "kritisieren",
+       "ex": "Die Patienten *kritisieren* die langen Wartezeiten."
+      },
+      {
+       "pl": "według, jak podaje",
+       "pl_note": "źródło informacji",
+       "ex_pl": "*Według* policji nikt nie został ranny.",
+       "de": "laut (+ Dat. / Gen.)",
+       "ex": "*Laut* Polizei wurde niemand verletzt."
+      },
+      {
+       "pl": "chwalić",
+       "ex_pl": "Nauczycielka *chwali* postępy klasy.",
+       "de": "loben",
+       "ex": "Die Lehrerin *lobt* die Fortschritte der Klasse."
+      },
+      {
+       "pl": "według, zdaniem",
+       "pl_note": "autora, naukowca",
+       "ex_pl": "*Według* Freuda sny mają ukryte znaczenie.",
+       "de": "nach (+ Dat.)",
+       "ex": "*Nach* Freud haben Träume eine verborgene Bedeutung."
+      },
+      {
+       "pl": "wypowiadać się na temat",
+       "ex_pl": "Dyrektorka nie *wypowiedziała się* jeszcze *na temat* nowych planów.",
+       "de": "sich äußern zu (+ Dat.)",
+       "ex": "Die Direktorin hat *sich* noch nicht *zu* den neuen Plänen *geäußert*."
+      },
+      {
+       "pl": "tak twierdzi…, jak mówi…",
+       "pl_note": "po cytacie",
+       "ex_pl": "„Nic się nie zmieni” – *tak twierdzi* minister.",
+       "de": "so",
+       "ex": "„Es wird sich nichts ändern“, *so* der Minister."
+      },
+      {
+       "pl": "jak",
+       "pl_note": "jak ktoś pisze, jak widać",
+       "ex_pl": "*Jak* pisze autorka, problem nie jest nowy.",
+       "de": "wie",
+       "ex": "*Wie* die Autorin schreibt, ist das Problem nicht neu."
+      },
+      {
+       "pl": "wyrażać wątpliwości co do czegoś",
+       "ex_pl": "Ekspert *wyraził wątpliwości co do* tych liczb.",
+       "de": "Zweifel äußern an (+ Dat.)",
+       "ex": "Der Experte *äußerte Zweifel an* diesen Zahlen."
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "title": "Studia i polecenia w zadaniach",
+     "cards": [
+      {
+       "pl": "zadanie",
+       "ex_pl": "Drugie *zadanie* było trudniejsze niż pierwsze.",
+       "de": "Aufgabe",
+       "art": "die",
+       "plural": "Aufgaben",
+       "ex": "Die zweite *Aufgabe* war schwieriger als die erste."
+      },
+      {
+       "pl": "proszę obliczyć wartość…",
+       "ex_pl": "*Proszę obliczyć wartość* y.",
+       "de": "Berechnen Sie den Wert …",
+       "ex": "*Berechnen Sie den Wert* von y."
+      },
+      {
+       "pl": "proszę obliczyć…",
+       "ex_pl": "*Proszę obliczyć* średnią z pięciu ocen.",
+       "de": "Berechnen Sie …",
+       "ex": "*Berechnen Sie* den Durchschnitt der fünf Noten."
+      },
+      {
+       "pl": "proszę wyznaczyć, proszę określić…",
+       "ex_pl": "*Proszę wyznaczyć* środek okręgu.",
+       "de": "Bestimmen Sie …",
+       "ex": "*Bestimmen Sie* den Mittelpunkt des Kreises."
+      },
+      {
+       "pl": "zadawać pytanie",
+       "ex_pl": "Czy mogę *zadać* krótkie *pytanie*?",
+       "de": "eine Frage stellen",
+       "ex": "Darf ich *eine* kurze *Frage stellen*?"
+      },
+      {
+       "pl": "przedmiot",
+       "pl_note": "w szkole, na studiach",
+       "ex_pl": "Statystyka jest dla wielu trudnym *przedmiotem*.",
+       "de": "Fach",
+       "art": "das",
+       "plural": "Fächer",
+       "ex": "Statistik ist für viele ein schwieriges *Fach*."
+      },
+      {
+       "pl": "slajd",
+       "ex_pl": "Na tym *slajdzie* widzą Państwo nasze wyniki.",
+       "de": "Folie",
+       "art": "die",
+       "plural": "Folien",
+       "ex": "Auf dieser *Folie* sehen Sie unsere Ergebnisse."
+      },
+      {
+       "pl": "proszę sformułować…",
+       "ex_pl": "*Proszę sformułować* pytanie do tekstu.",
+       "de": "Formulieren Sie …",
+       "ex": "*Formulieren Sie* eine Frage zum Text."
+      },
+      {
+       "pl": "proszę podać przykład…",
+       "ex_pl": "*Proszę podać przykład* zawodu medycznego.",
+       "de": "Geben Sie ein Beispiel für … (+ Akk.)",
+       "ex": "*Geben Sie ein Beispiel für* einen medizinischen Beruf."
+      },
+      {
+       "pl": "proszę podać…",
+       "ex_pl": "*Proszę podać* wynik w centymetrach.",
+       "de": "Geben Sie … an.",
+       "ex": "*Geben Sie* das Ergebnis in Zentimetern *an*."
+      },
+      {
+       "pl": "kolokwium, egzamin pisemny",
+       "ex_pl": "Jutro piszę *kolokwium* z matematyki.",
+       "de": "Klausur",
+       "art": "die",
+       "plural": "Klausuren",
+       "ex": "Morgen schreibe ich eine *Klausur* in Mathematik."
+      },
+      {
+       "pl": "proszę zaznaczyć krzyżykiem…",
+       "ex_pl": "*Proszę zaznaczyć krzyżykiem* dwie poprawne odpowiedzi.",
+       "de": "Kreuzen Sie … an.",
+       "ex": "*Kreuzen Sie* die zwei richtigen Antworten *an*."
+      },
+      {
+       "pl": "rozwiązanie",
+       "ex_pl": "Razem na pewno znajdziemy *rozwiązanie*.",
+       "de": "Lösung",
+       "art": "die",
+       "plural": "Lösungen",
+       "ex": "Gemeinsam finden wir bestimmt eine *Lösung*."
+      },
+      {
+       "pl": "proszę wymienić…",
+       "ex_pl": "*Proszę wymienić* trzy powody tej decyzji.",
+       "de": "Nennen Sie …",
+       "ex": "*Nennen Sie* drei Gründe für diese Entscheidung."
+      },
+      {
+       "pl": "proszę naszkicować, przedstawić w zarysie…",
+       "ex_pl": "*Proszę przedstawić w zarysie* przebieg eksperymentu.",
+       "de": "Skizzieren Sie …",
+       "ex": "*Skizzieren Sie* den Ablauf des Experiments."
+      },
+      {
+       "pl": "test",
+       "ex_pl": "*Test* trwa 45 minut.",
+       "de": "Test",
+       "art": "der",
+       "plural": "Tests",
+       "ex": "Der *Test* dauert 45 Minuten."
+      },
+      {
+       "pl": "wykład",
+       "pl_note": "na uczelni",
+       "ex_pl": "*Wykład* zaczyna się o dziesiątej.",
+       "de": "Vorlesung",
+       "art": "die",
+       "plural": "Vorlesungen",
+       "ex": "Die *Vorlesung* beginnt um zehn Uhr."
+      },
+      {
+       "pl": "proszę narysować…",
+       "ex_pl": "*Proszę narysować* trójkąt.",
+       "de": "Zeichnen Sie …",
+       "ex": "*Zeichnen Sie* ein Dreieck."
+      },
+      {
+       "pl": "proszę wykazać, że…",
+       "ex_pl": "*Proszę wykazać, że* obie liczby są równe.",
+       "de": "Zeigen Sie, dass …",
+       "ex": "*Zeigen Sie, dass* beide Zahlen gleich sind."
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "title": "Praca naukowa",
+     "cards": [
+      {
+       "pl": "akapit",
+       "ex_pl": "W drugim *akapicie* autor opisuje swoją podróż.",
+       "de": "Absatz",
+       "art": "der",
+       "plural": "Absätze",
+       "ex": "Im zweiten *Absatz* beschreibt der Autor seine Reise."
+      },
+      {
+       "pl": "część, fragment, odcinek",
+       "pl_note": "większa część tekstu",
+       "ex_pl": "Rozdział dzieli się na trzy *części*.",
+       "de": "Abschnitt",
+       "art": "der",
+       "plural": "Abschnitte",
+       "ex": "Das Kapitel gliedert sich in drei *Abschnitte*."
+      },
+      {
+       "pl": "uwaga, przypis",
+       "ex_pl": "Mam jeszcze krótką *uwagę* do tego tekstu.",
+       "de": "Anmerkung",
+       "art": "die",
+       "plural": "Anmerkungen",
+       "ex": "Ich habe noch eine kurze *Anmerkung* zu diesem Text."
+      },
+      {
+       "pl": "budowa, struktura",
+       "pl_note": "tekstu, pracy",
+       "ex_pl": "*Struktura* pracy jest jasna i logiczna.",
+       "de": "Aufbau",
+       "art": "der",
+       "ex": "Der *Aufbau* der Arbeit ist klar und logisch."
+      },
+      {
+       "pl": "stwierdzenie, wypowiedź",
+       "ex_pl": "To *stwierdzenie* jest fałszywe.",
+       "de": "Aussage",
+       "art": "die",
+       "plural": "Aussagen",
+       "ex": "Diese *Aussage* ist falsch."
+      },
+      {
+       "pl": "przedstawienie, opracowanie, ujęcie",
+       "ex_pl": "Książka zawiera jasne *przedstawienie* problemu.",
+       "de": "Darstellung",
+       "art": "die",
+       "plural": "Darstellungen",
+       "ex": "Das Buch enthält eine klare *Darstellung* des Problems."
+      },
+      {
+       "pl": "wykres, diagram",
+       "ex_pl": "*Wykres* znajduje się na stronie 12.",
+       "de": "Diagramm",
+       "art": "das",
+       "plural": "Diagramme",
+       "ex": "Das *Diagramm* befindet sich auf Seite 12."
+      },
+      {
+       "pl": "wprowadzenie",
+       "ex_pl": "Kurs zaczyna się od *wprowadzenia* do programu.",
+       "de": "Einführung",
+       "art": "die",
+       "plural": "Einführungen",
+       "ex": "Der Kurs beginnt mit einer *Einführung* in das Programm."
+      },
+      {
+       "pl": "podział",
+       "ex_pl": "*Podział* na trzy grupy ułatwia pracę.",
+       "de": "Einteilung",
+       "art": "die",
+       "plural": "Einteilungen",
+       "ex": "Die *Einteilung* in drei Gruppen erleichtert die Arbeit."
+      },
+      {
+       "pl": "dygresja",
+       "pl_note": "w tekście, wykładzie",
+       "ex_pl": "W krótkiej *dygresji* autorka opisuje historię miasta.",
+       "de": "Exkurs",
+       "art": "der",
+       "plural": "Exkurse",
+       "ex": "In einem kurzen *Exkurs* beschreibt die Autorin die Geschichte der Stadt."
+      },
+      {
+       "pl": "podstawowe pojęcie",
+       "ex_pl": "Najpierw wyjaśniamy *podstawowe pojęcia* prawa pracy.",
+       "de": "Grundbegriff",
+       "art": "der",
+       "plural": "Grundbegriffe",
+       "ex": "Zuerst erklären wir die *Grundbegriffe* des Arbeitsrechts."
+      },
+      {
+       "pl": "rozdział",
+       "ex_pl": "Ostatni *rozdział* zawiera wyniki.",
+       "de": "Kapitel",
+       "art": "das",
+       "plural": "Kapitel",
+       "ex": "Das letzte *Kapitel* enthält die Ergebnisse."
+      },
+      {
+       "pl": "metoda",
+       "ex_pl": "Ta *metoda* oszczędza dużo czasu.",
+       "de": "Methode",
+       "art": "die",
+       "plural": "Methoden",
+       "ex": "Diese *Methode* spart viel Zeit."
+      },
+      {
+       "pl": "pisownia",
+       "ex_pl": "Obie *pisownie* tego słowa są poprawne.",
+       "de": "Schreibweise",
+       "art": "die",
+       "plural": "Schreibweisen",
+       "ex": "Beide *Schreibweisen* dieses Wortes sind richtig."
+      },
+      {
+       "pl": "statystyka",
+       "ex_pl": "Według *statystyki* żyjemy coraz dłużej.",
+       "de": "Statistik",
+       "art": "die",
+       "plural": "Statistiken",
+       "ex": "Laut *Statistik* leben wir immer länger."
+      },
+      {
+       "pl": "materiał",
+       "pl_note": "do nauczenia się",
+       "ex_pl": "*Materiał* na egzamin jest bardzo obszerny.",
+       "de": "Stoff",
+       "art": "der",
+       "ex": "Der *Stoff* für die Prüfung ist sehr umfangreich."
+      },
+      {
+       "pl": "tabela",
+       "ex_pl": "W *tabeli* są ceny wszystkich biletów.",
+       "de": "Tabelle",
+       "art": "die",
+       "plural": "Tabellen",
+       "ex": "In der *Tabelle* stehen die Preise aller Fahrkarten."
+      },
+      {
+       "pl": "ćwiczenie, zadanie do przećwiczenia",
+       "ex_pl": "Przed testem robię kilka *ćwiczeń*.",
+       "de": "Übungsaufgabe",
+       "art": "die",
+       "plural": "Übungsaufgaben",
+       "ex": "Vor dem Test mache ich einige *Übungsaufgaben*."
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "title": "Słownictwo naukowe, część 1",
+     "cards": [
+      {
+       "pl": "zależeć od",
+       "ex_pl": "Cena *zależy od* wielkości pokoju.",
+       "de": "abhängen von (+ Dat.)",
+       "ex": "Der Preis *hängt von* der Größe des Zimmers *ab*."
+      },
+      {
+       "pl": "zależny od, uzależniony od",
+       "ex_pl": "Sukces jest *zależny od* wielu czynników.",
+       "de": "abhängig von (+ Dat.)",
+       "ex": "Der Erfolg ist *abhängig von* vielen Faktoren."
+      },
+      {
+       "pl": "spadek, zmniejszenie się",
+       "ex_pl": "Badacze zaobserwowali *spadek* liczby ptaków.",
+       "de": "Abnahme",
+       "art": "die",
+       "plural": "Abnahmen",
+       "ex": "Die Forscher beobachteten eine *Abnahme* der Zahl der Vögel."
+      },
+      {
+       "pl": "dodawanie",
+       "ex_pl": "W pierwszej klasie dzieci uczą się *dodawania*.",
+       "de": "Addition",
+       "art": "die",
+       "plural": "Additionen",
+       "ex": "In der ersten Klasse lernen die Kinder die *Addition*."
+      },
+      {
+       "pl": "aktywność",
+       "ex_pl": "*Aktywność* fizyczna pomaga przy stresie.",
+       "de": "Aktivität",
+       "art": "die",
+       "plural": "Aktivitäten",
+       "ex": "Körperliche *Aktivität* hilft bei Stress."
+      },
+      {
+       "pl": "użycie, zastosowanie",
+       "ex_pl": "Przy prawidłowym *użyciu* krem jest nieszkodliwy.",
+       "de": "Anwendung",
+       "art": "die",
+       "plural": "Anwendungen",
+       "ex": "Bei richtiger *Anwendung* ist die Creme unschädlich."
+      },
+      {
+       "pl": "znajdować zastosowanie",
+       "ex_pl": "Ta technika *znajduje zastosowanie* w medycynie.",
+       "de": "Anwendung finden",
+       "ex": "Diese Technik *findet* in der Medizin *Anwendung*."
+      },
+      {
+       "pl": "zewnętrzny",
+       "ex_pl": "*Zewnętrzna* ściana domu jest wilgotna.",
+       "de": "äußere (äußerer, äußeres)",
+       "ex": "Die *äußere* Wand des Hauses ist feucht."
+      },
+      {
+       "pl": "nasilenie, postać",
+       "pl_note": "cechy, choroby",
+       "ex_pl": "Choroba występuje w różnym *nasileniu*.",
+       "de": "Ausprägung",
+       "art": "die",
+       "plural": "Ausprägungen",
+       "ex": "Die Krankheit kommt in unterschiedlicher *Ausprägung* vor."
+      },
+      {
+       "pl": "element składowy, moduł, klocek",
+       "ex_pl": "Dobry sen to ważny *element* zdrowego życia.",
+       "de": "Baustein",
+       "art": "der",
+       "plural": "Bausteine",
+       "ex": "Guter Schlaf ist ein wichtiger *Baustein* eines gesunden Lebens."
+      },
+      {
+       "pl": "przyspieszenie",
+       "ex_pl": "Wszyscy liczą na *przyspieszenie* procedury.",
+       "de": "Beschleunigung",
+       "art": "die",
+       "plural": "Beschleunigungen",
+       "ex": "Alle hoffen auf eine *Beschleunigung* des Verfahrens."
+      },
+      {
+       "pl": "składnik, część składowa",
+       "ex_pl": "Ćwiczenia są stałym *składnikiem* terapii.",
+       "de": "Bestandteil",
+       "art": "der",
+       "plural": "Bestandteile",
+       "ex": "Übungen sind ein fester *Bestandteil* der Therapie."
+      },
+      {
+       "pl": "oznaczenie, wyznaczenie, określenie",
+       "pl_note": "np. wartości",
+       "ex_pl": "Test służy do *oznaczenia* grupy krwi.",
+       "de": "Bestimmung",
+       "art": "die",
+       "plural": "Bestimmungen",
+       "ex": "Der Test dient zur *Bestimmung* der Blutgruppe."
+      },
+      {
+       "pl": "tworzenie się, powstawanie",
+       "pl_note": "np. substancji",
+       "ex_pl": "Wilgoć sprzyja *powstawaniu* pleśni.",
+       "de": "Bildung",
+       "art": "die",
+       "ex": "Feuchtigkeit begünstigt die *Bildung* von Schimmel."
+      },
+      {
+       "pl": "więź, przywiązanie",
+       "ex_pl": "Dziecko ma silną *więź* z babcią.",
+       "de": "Bindung",
+       "art": "die",
+       "plural": "Bindungen",
+       "ex": "Das Kind hat eine starke *Bindung* zu seiner Oma."
+      },
+      {
+       "pl": "chemiczny",
+       "ex_pl": "W piwnicy nie wolno przechowywać środków *chemicznych*.",
+       "de": "chemisch",
+       "ex": "Im Keller darf man keine *chemischen* Mittel lagern."
+      },
+      {
+       "pl": "zbierać dane",
+       "pl_note": "w badaniu",
+       "ex_pl": "Instytut co roku *zbiera dane* o mieszkańcach.",
+       "de": "Daten erheben",
+       "ex": "Das Institut *erhebt* jedes Jahr *Daten* über die Einwohner."
+      },
+      {
+       "pl": "usterka, defekt",
+       "ex_pl": "Z powodu *usterki* winda nie działa.",
+       "de": "Defekt",
+       "art": "der",
+       "plural": "Defekte",
+       "ex": "Wegen eines *Defekts* funktioniert der Aufzug nicht."
+      },
+      {
+       "pl": "gęstość",
+       "ex_pl": "*Gęstość* zabudowy w centrum jest duża.",
+       "de": "Dichte",
+       "art": "die",
+       "plural": "Dichten",
+       "ex": "Die *Dichte* der Bebauung im Zentrum ist hoch."
+      },
+      {
+       "pl": "efekt, skutek",
+       "ex_pl": "Kurs miał pozytywny *efekt*.",
+       "de": "Effekt",
+       "art": "der",
+       "plural": "Effekte",
+       "ex": "Der Kurs hatte einen positiven *Effekt*."
+      },
+      {
+       "pl": "cecha, właściwość",
+       "ex_pl": "Cierpliwość to ważna *cecha* w tym zawodzie.",
+       "de": "Eigenschaft",
+       "art": "die",
+       "plural": "Eigenschaften",
+       "ex": "Geduld ist in diesem Beruf eine wichtige *Eigenschaft*."
+      },
+      {
+       "pl": "w dziedzinie, w obszarze",
+       "ex_pl": "Firma działa *w dziedzinie* opieki nad seniorami.",
+       "de": "im Bereich (+ Gen.)",
+       "ex": "Die Firma ist *im Bereich* der Altenpflege tätig."
+      },
+      {
+       "pl": "korzystać z czegoś",
+       "pl_note": "z oferty, pomocy, prawa",
+       "ex_pl": "Pacjenci mogą bezpłatnie *korzystać z* porady.",
+       "de": "in Anspruch nehmen",
+       "ex": "Patienten können die Beratung kostenlos *in Anspruch nehmen*."
+      },
+      {
+       "pl": "niezależnie od, bez względu na",
+       "ex_pl": "Oferta jest dla wszystkich, *niezależnie od* wieku.",
+       "de": "unabhängig von (+ Dat.)",
+       "ex": "Das Angebot gilt für alle, *unabhängig vom* Alter."
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "title": "Słownictwo naukowe, część 2",
+     "cards": [
+      {
+       "pl": "jednostka",
+       "pl_note": "miary",
+       "ex_pl": "Kilogram to *jednostka* masy.",
+       "de": "Einheit",
+       "art": "die",
+       "plural": "Einheiten",
+       "ex": "Das Kilogramm ist eine *Einheit* der Masse."
+      },
+      {
+       "pl": "nastąpić, wydarzyć się",
+       "pl_note": "o zdarzeniu, skutku",
+       "ex_pl": "Poprawa *nastąpiła* po tygodniu.",
+       "de": "eintreten",
+       "ex": "Die Besserung *trat* nach einer Woche *ein*."
+      },
+      {
+       "pl": "elektryczny",
+       "ex_pl": "Rower *elektryczny* kosztuje więcej.",
+       "de": "elektrisch",
+       "ex": "Ein *elektrisches* Fahrrad kostet mehr."
+      },
+      {
+       "pl": "element",
+       "ex_pl": "Muzyka to ważny *element* święta.",
+       "de": "Element",
+       "art": "das",
+       "plural": "Elemente",
+       "ex": "Musik ist ein wichtiges *Element* des Festes."
+      },
+      {
+       "pl": "energia",
+       "ex_pl": "Słońce dostarcza nam czystej *energii*.",
+       "de": "Energie",
+       "art": "die",
+       "plural": "Energien",
+       "ex": "Die Sonne liefert uns saubere *Energie*."
+      },
+      {
+       "pl": "rozwój",
+       "ex_pl": "Zabawa jest ważna dla *rozwoju* dziecka.",
+       "de": "Entwicklung",
+       "art": "die",
+       "plural": "Entwicklungen",
+       "ex": "Spielen ist wichtig für die *Entwicklung* des Kindes."
+      },
+      {
+       "pl": "otrzymywać, uzyskiwać",
+       "ex_pl": "Jeśli zmieszamy niebieski i żółty, *otrzymamy* zielony.",
+       "de": "erhalten",
+       "ex": "Mischt man Blau und Gelb, so *erhält* man Grün."
+      },
+      {
+       "pl": "ustalać",
+       "pl_note": "przyczynę, wartość",
+       "ex_pl": "Policja *ustala* przyczynę pożaru.",
+       "de": "ermitteln",
+       "ex": "Die Polizei *ermittelt* die Ursache des Brandes."
+      },
+      {
+       "pl": "wyliczać, obliczać",
+       "ex_pl": "Program *wylicza* miesięczną ratę.",
+       "de": "errechnen",
+       "ex": "Das Programm *errechnet* die monatliche Rate."
+      },
+      {
+       "pl": "dochodzi do czegoś",
+       "pl_note": "o zdarzeniu",
+       "ex_pl": "Na tym skrzyżowaniu często *dochodzi do* wypadków.",
+       "de": "es kommt zu (+ Dat.)",
+       "ex": "An dieser Kreuzung *kommt es* oft *zu* Unfällen."
+      },
+      {
+       "pl": "czynnik",
+       "ex_pl": "Cena jest decydującym *czynnikiem*.",
+       "de": "Faktor",
+       "art": "der",
+       "plural": "Faktoren",
+       "ex": "Der Preis ist der entscheidende *Faktor*."
+      },
+      {
+       "pl": "barwnik",
+       "ex_pl": "Te żelki nie zawierają sztucznych *barwników*.",
+       "de": "Farbstoff",
+       "art": "der",
+       "plural": "Farbstoffe",
+       "ex": "Diese Gummibärchen enthalten keine künstlichen *Farbstoffe*."
+      },
+      {
+       "pl": "obowiązywać kogoś, dotyczyć kogoś",
+       "ex_pl": "Ta zasada *obowiązuje* wszystkich mieszkańców.",
+       "de": "gelten für (+ Akk.)",
+       "ex": "Diese Regel *gilt für* alle Bewohner."
+      },
+      {
+       "pl": "równowaga",
+       "ex_pl": "Na lodzie łatwo stracić *równowagę*.",
+       "de": "Gleichgewicht",
+       "art": "das",
+       "plural": "Gleichgewichte",
+       "ex": "Auf dem Eis verliert man leicht das *Gleichgewicht*."
+      },
+      {
+       "pl": "równanie",
+       "pl_note": "matematyczne",
+       "ex_pl": "To *równanie* ma dwa rozwiązania.",
+       "de": "Gleichung",
+       "art": "die",
+       "plural": "Gleichungen",
+       "ex": "Diese *Gleichung* hat zwei Lösungen."
+      },
+      {
+       "pl": "graficzny, graficznie",
+       "ex_pl": "Wyniki przedstawiono *graficznie*.",
+       "de": "grafisch",
+       "ex": "Die Ergebnisse sind *grafisch* dargestellt."
+      },
+      {
+       "pl": "harmonijny, zgodny",
+       "ex_pl": "Współpraca w zespole jest *harmonijna*.",
+       "de": "harmonisch",
+       "ex": "Die Zusammenarbeit im Team ist *harmonisch*."
+      },
+      {
+       "pl": "częstość, częstotliwość",
+       "ex_pl": "*Częstość* wypadków zależy od pogody.",
+       "de": "Häufigkeit",
+       "art": "die",
+       "plural": "Häufigkeiten",
+       "ex": "Die *Häufigkeit* der Unfälle hängt vom Wetter ab."
+      },
+      {
+       "pl": "opór, zahamowanie",
+       "ex_pl": "Ona nie ma *oporów*, żeby mówić po niemiecku.",
+       "de": "Hemmung",
+       "art": "die",
+       "plural": "Hemmungen",
+       "ex": "Sie hat keine *Hemmungen*, Deutsch zu sprechen."
+      },
+      {
+       "pl": "wystarczająco, wystarczający",
+       "ex_pl": "Skutki nie są jeszcze *wystarczająco* zbadane.",
+       "de": "hinreichend",
+       "ex": "Die Folgen sind noch nicht *hinreichend* erforscht."
+      },
+      {
+       "pl": "w ostatnich latach",
+       "ex_pl": "*W ostatnich latach* czynsze mocno wzrosły.",
+       "de": "in den letzten Jahren",
+       "ex": "*In den letzten Jahren* sind die Mieten stark gestiegen."
+      },
+      {
+       "pl": "w postaci, w formie",
+       "ex_pl": "Lek jest dostępny *w postaci* tabletek.",
+       "de": "in Form von (+ Dat.)",
+       "ex": "Das Medikament gibt es *in Form von* Tabletten."
+      },
+      {
+       "pl": "w szczególności, zwłaszcza",
+       "ex_pl": "Choroba dotyka *w szczególności* dzieci.",
+       "de": "insbesondere",
+       "ex": "Die Krankheit betrifft *insbesondere* Kinder."
+      },
+      {
+       "pl": "sedno, istota, jądro",
+       "ex_pl": "To jest *sedno* problemu.",
+       "de": "Kern",
+       "art": "der",
+       "plural": "Kerne",
+       "ex": "Das ist der *Kern* des Problems."
+      },
+      {
+       "pl": "komponent, składnik",
+       "ex_pl": "System składa się z trzech *komponentów*.",
+       "de": "Komponente",
+       "art": "die",
+       "plural": "Komponenten",
+       "ex": "Das System besteht aus drei *Komponenten*."
+      },
+      {
+       "pl": "stały, niezmienny",
+       "ex_pl": "Temperatura w pokoju jest *stała*.",
+       "de": "konstant",
+       "ex": "Die Temperatur im Raum ist *konstant*."
+      },
+      {
+       "pl": "za pomocą, przy pomocy",
+       "ex_pl": "*Za pomocą* zdjęć wyjaśnia przebieg pracy.",
+       "de": "mithilfe von (+ Dat.; auch: mit Hilfe von)",
+       "ex": "*Mithilfe von* Fotos erklärt er den Arbeitsablauf."
+      },
+      {
+       "pl": "obliczać według wzoru",
+       "ex_pl": "Składkę *oblicza się według* prostego *wzoru*.",
+       "de": "nach einer Formel berechnen",
+       "ex": "Der Beitrag wird *nach einer* einfachen *Formel berechnet*."
       }
      ]
     }
